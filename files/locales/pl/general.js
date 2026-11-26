@@ -801,7 +801,7 @@ window.i18nData.pl.general = {
 		desc:  "__this.name@signpost/desc__"
 	},
 	smugglers: {
-		label: "Kontrabanda",
+		label: "Kontrabanda__?this.name: - _\\_this.name@monster_\\_ ____?this.level: (Level _\\_this.level_\\_)__",
 		desc:  "Miejsce ukrycia ładunku kontrabandy."
 	},
 	spoils: {

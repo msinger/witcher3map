@@ -790,7 +790,7 @@ window.i18nData.zh.general = {
 		desc:  "__this.name@signpost/desc__"
 	},
 	smugglers: {
-		label: "走私品",
+		label: "走私品__?this.name:－_\\_this.name@monster_\\_ ____?this.level:（Level _\\_this.level_\\_）__",
 		desc:  "走私品藏在這裡。"
 	},
 	spoils: {

@@ -505,12 +505,10 @@
 		             [59.812,121.906],
 		             [210.938,89.063]]
 	}, {
-		coords:      [[171.719,83.500],
-		             [143.125,81.563],
+		coords:      [[143.125,81.563],
 		             [127.469,115.656],
 		             [76.063,155.531],
 		             [135.906,173.437],
-		             [154.656,96.125],
 		             [175.406,105.125],
 		             [193.343,146.406]],
 		guarded:     true
@@ -519,6 +517,16 @@
 		underground: true,
 		entrances:   "sunstone_cave",
 		notBefore:   "mainquest.sunstone"
+	}, {
+		coords:      [171.719,83.500],   // {5h-21h: 7x, 21h-5h: 10x} Siren (L13) (in sk_poe_038)
+		guarded:     true,
+		name:        "siren",
+		level:       "#13"
+	}, {
+		coords:      [154.656,96.125],   // 4x-6x Drowner (L18) (in sk_poe_200)
+		guarded:     true,
+		name:        "drowneddead",
+		level:       "#18"
 	}],
 	// ----------------- Hollow Trees -------------------
 	hollow: [{
@@ -627,6 +635,542 @@
 		id:          "jonas",
 		extraLabel:  ["s:innkeep.theNewPort.label", "s:innkeep.jonas.label"],
 		sells:       ["gwent", "food", "drinks"]
+	}],
+	// ----------------- Monsters -----------------------
+	monster: [{
+		coords:      [62.563,122.563],  // 7x Siren (L13) (in lw_sk_poe_153)
+		name:        "siren",
+		level:       "#13",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[65.750,117.250], [65.750,127.563], [57.063,127.563], [57.063,117.250]]
+		}]
+	}, {
+		coords:      [68.813,95.281],   // 6x Siren (L13) (in lw_sk_poe_155)
+		name:        "siren",
+		level:       "#13",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[75.156,95.719], [70.063,101.500], [64.313,95.563], [69.438,90.094]]
+		}]
+	}, {
+		coords:      [174.906,86.813],  // {5h-19h: 6x-8x, 19h-5h: 8x-10x} Siren (L13) (in sk_poe_037)
+		name:        "siren",
+		level:       "#13",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[177.250,85.781], [176.625,89.250], [171.625,87.719], [173.375,84.688]]
+		}]
+	}, {
+		coords:      [165.672,52.469],  // 4x Siren (L13) (in sk_poe_044)
+		name:        "siren",
+		level:       "#13",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[166.734,51.578], [166.734,53.453], [164.469,53.453], [164.469,51.578]]
+		}]
+	}, {
+		coords:      [166.797,48.938],  // 6x Siren (L13) (in sk_poe_046)
+		name:        "siren",
+		level:       "#13",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[167.719,47.891], [167.719,50.063], [165.953,50.063], [165.953,47.891]]
+		}]
+	}, {
+		coords:      [187.500,67.031],  // {6h-18h: 6x-8x, 18h-6h: 10x-12x} Siren (L13) (in sk_poe_052)
+		name:        "siren",
+		level:       "#13",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[185.469,70.734], [183.969,65.547], [185.375,63.594], [187.797,63.172], [190.250,66.344],
+			        [189.781,70.234], [186.766,71.344]]
+		}]
+	}, {
+		coords:      [186.031,74.906],  // 6x Drowner (L10) (in sk_poe_061)
+		name:        "drowner",
+		level:       "#10",
+		underwater:  true,
+		areas: [{
+			name: "monster.spawn",
+			coords: [[186.703,74.234], [186.703,75.656], [185.375,75.656], [185.375,74.234]]
+		}]
+	}, {
+		coords:      [180.625,188.219], // 7x Siren (L13) (in sk_poe_065)
+		name:        "siren",
+		level:       "#13",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[183.156,186.156], [182.906,190.000], [178.156,190.250], [178.281,185.906]]
+		}]
+	}, {
+		coords:      [199.578,182.844], // 5x Siren (L13) (in sk_poe_069)
+		name:        "siren",
+		level:       "#13",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[199.203,181.172], [201.156,182.984], [199.953,184.688], [197.781,183.063]]
+		}]
+	}, {
+		coords:      [191.297,196.203], // 6x Drowner (L10) (in sk_poe_076)
+		name:        "drowner",
+		level:       "#10",
+		underwater:  true,
+		areas: [{
+			name: "monster.spawn",
+			coords: [[192.391,195.188], [192.391,197.297], [190.219,197.297], [190.219,195.188]]
+		}]
+	}, {
+		coords:      [150.586,209.469], // 10x Siren (L13) (in sk_poe_079)
+		name:        "siren",
+		level:       "#13",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[152.258,208.258], [153.016,209.414], [152.234,211.492], [150.531,211.984], [149.023,210.664],
+			        [149.117,209.164], [150.617,207.727]]
+		}]
+	}, {
+		coords:      [155.031,190.625], // 7x Siren (L13) (in sk_poe_081)
+		name:        "siren",
+		level:       "#13",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[158.375,189.313], [158.375,193.906], [151.844,193.906], [151.844,189.313]]
+		}]
+	}, {
+		coords:      [123.500,198.563], // 7x Siren (L13) (in sk_poe_098)
+		name:        "siren",
+		level:       "#13",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[132.469,193.781], [130.344,201.531], [128.625,203.531], [117.063,203.813], [116.844,195.094]]
+		}]
+	}, {
+		coords:      [100.188,193.250], // 9x Siren (L13) (in sk_poe_115)
+		name:        "siren",
+		level:       "#13",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[102.344,191.844], [100.875,195.094], [97.438,193.406], [99.094,190.031]]
+		}]
+	}, {
+		coords:      [83.750,198.313],  // {5h-21h: 7x, 21h-5h: 9x} Siren (L13) (in sk_poe_116)
+		name:        "siren",
+		level:       "#13",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[91.000,198.813], [85.625,206.000], [77.000,199.563], [82.438,191.875]]
+		}]
+	}, {
+		disabled:    true, // Broken, because it checks for the fact 'br202_won', which is never set anywhere.
+		coords:      [87.313,180.500],  // 7x Siren (L13) (in sk_poe_118)
+		name:        "siren",
+		level:       "#13",
+		fromTime:    "#22",
+		toTime:      "#6",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[88.813,179.031], [88.813,182.219], [85.875,182.219], [85.875,179.031]]
+		}]
+	}, {
+		coords:      [84.344,185.406],  // 7x Siren (L13) (in sk_poe_119)
+		name:        "siren",
+		level:       "#13",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[84.938,182.656], [87.563,186.125], [83.125,188.844], [80.938,184.906]]
+		}]
+	}, {
+		coords:      [56.000,200.656],  // 7x Siren (L13) (in sk_poe_127)
+		name:        "siren",
+		level:       "#13",
+		once:        true,
+		areas: [{
+			name: "monster.spawn",
+			coords: [[56.859,198.672], [58.281,202.063], [55.406,203.563], [53.688,199.391]]
+		}]
+	}, {
+		coords:      [67.516,192.063],  // 8x Siren (L13) (in sk_poe_136)
+		name:        "siren",
+		level:       "#13",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[68.813,190.422], [68.813,193.906], [66.188,193.906], [66.188,190.422]]
+		}]
+	}, {
+		coords:      [69.156,182.094],  // {5h-21h: 5x, 21h-5h: 8x} Siren (L13) (in sk_poe_146)
+		name:        "siren",
+		level:       "#13",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[71.781,179.844], [71.656,185.438], [66.344,184.969], [66.688,179.219]]
+		}]
+	}, {
+		coords:      [70.906,169.188],  // {5h-21h: 4x, 21h-5h: 6x} Siren (L13) (in sk_poe_151)
+		name:        "siren",
+		level:       "#13",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[75.844,163.281], [74.531,175.531], [66.313,174.719], [68.063,162.781]]
+		}]
+	}, {
+		coords:      [73.813,154.875],  // {5h-21h: 5x, 21h-5h: 7x} Siren (L13) (in sk_poe_152)
+		name:        "siren",
+		level:       "#13",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[76.563,149.250], [80.594,158.688], [71.438,161.781], [68.375,151.844]]
+		}]
+	}, {
+		coords:      [101.688,65.266],  // {5h-21h: 5x, 21h-5h: 9x} Siren (L13) (in sk_poe_173)
+		name:        "siren",
+		level:       "#13",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[101.906,63.156], [103.000,64.828], [103.547,65.828], [102.906,67.766], [101.266,66.828],
+			        [100.656,66.016], [100.125,63.906], [100.922,63.109]]
+		}]
+	}, {
+		coords:      [95.094,45.125],   // {5h-21h: 5x, 21h-5h: 7x} Siren (L13) (in sk_poe_175)
+		name:        "siren",
+		level:       "#13",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[99.281,40.938], [98.906,50.375], [90.438,49.938], [90.844,40.313]]
+		}]
+	}, {
+		coords:      [110.719,32.500],  // {5h-21h: 10x, 21h-5h: 13x} Siren (L13) (in sk_poe_176)
+		name:        "siren",
+		level:       "#13",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[116.656,27.813], [117.031,37.938], [104.875,38.438], [104.156,27.563]]
+		}]
+	}, {
+		coords:      [104.250,49.531],  // {5h-21h: 12x, 21h-5h: 15x} Siren (L13) (in sk_poe_177)
+		name:        "siren",
+		level:       "#13",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[107.531,46.906], [107.375,52.656], [100.938,52.656], [100.938,46.906]]
+		}]
+	}, {
+		coords:      [116.000,47.469],  // {5h-21h: 15x, 21h-5h: 18x} Siren (L13) (in sk_poe_178)
+		name:        "siren",
+		level:       "#13",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[119.656,44.906], [119.656,50.781], [112.656,50.781], [112.656,44.906]]
+		}]
+	}, {
+		coords:      [131.406,32.500],  // {5h-21h: 15x, 21h-5h: 18x} Siren (L13) (in sk_poe_179)
+		name:        "siren",
+		level:       "#13",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[136.063,28.875], [136.063,36.781], [126.563,36.781], [126.563,28.875]]
+		}]
+	}, {
+		coords:      [131.344,54.156],  // {5h-21h: 10x, 21h-5h: 13x} Siren (L13) (in sk_poe_180)
+		name:        "siren",
+		level:       "#13",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[137.125,49.031], [137.125,59.594], [125.063,59.594], [125.063,49.031]]
+		}]
+	}, {
+		coords:      [137.813,75.781],  // {5h-21h: 15x, 21h-5h: 18x} Siren (L13) (in sk_poe_181)
+		name:        "siren",
+		level:       "#13",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[140.875,72.375], [140.875,81.156], [132.219,81.156], [132.219,72.375]]
+		}]
+	}, {
+		coords:      [154.625,64.000],  // {5h-21h: 10x, 21h-5h: 13x} Siren (L13) (in sk_poe_182)
+		name:        "siren",
+		level:       "#13",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[158.063,61.063], [158.063,71.313], [147.813,71.313], [147.813,61.063]]
+		}]
+	}, {
+		coords:      [151.469,52.688],  // {5h-21h: 12x, 21h-5h: 15x} Siren (L13) (in sk_poe_183)
+		name:        "siren",
+		level:       "#13",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[156.625,48.281], [157.469,57.594], [146.000,57.594], [146.281,48.281]]
+		}]
+	}, {
+		coords:      [180.813,36.063],  // {5h-21h: 12x, 21h-5h: 15x} Siren (L13) (in sk_poe_184)
+		name:        "siren",
+		level:       "#13",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[187.125,30.250], [187.125,41.800], [174.750,41.800], [174.750,30.250]]
+		}]
+	}, {
+		coords:      [186.000,122.250], // {5h-21h: 12x, 21h-5h: 15x} Siren (L13) (in sk_poe_185)
+		name:        "siren",
+		level:       "#13",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[191.063,117.000], [192.313,127.375], [179.750,127.375], [180.938,116.875]]
+		}]
+	}, {
+		coords:      [164.969,128.813], // {5h-21h: 15x, 21h-5h: 18x} Siren (L13) (in sk_poe_186)
+		name:        "siren",
+		level:       "#13",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[167.625,125.531], [167.625,130.750], [161.063,130.750], [160.563,124.688]]
+		}]
+	}, {
+		coords:      [176.250,155.625], // {5h-21h: 10x, 21h-5h: 13x} Siren (L13) (in sk_poe_187)
+		name:        "siren",
+		level:       "#13",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[176.188,152.938], [179.750,154.563], [180.313,160.125], [176.813,161.813],
+			        [172.313,160.688], [172.000,155.563]]
+		}]
+	}, {
+		coords:      [180.938,182.719], // 6x Siren (L13) (in sk_poe_188)
+		name:        "siren",
+		level:       "#13",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[181.750,181.438], [181.750,184.031], [179.531,184.031], [179.531,181.438]]
+		}]
+	}, {
+		coords:      [161.156,215.906], // 7x Siren (L13) (in sk_poe_189)
+		name:        "siren",
+		level:       "#13",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[163.938,213.094], [163.938,218.906], [158.250,218.906], [158.250,213.094]]
+		}]
+	}, {
+		coords:      [179.813,197.688], // 5x Siren (L13) (in sk_poe_189)
+		name:        "siren",
+		level:       "#13",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[182.438,195.688], [182.438,199.750], [177.375,199.750], [177.375,195.688]]
+		}]
+	}, {
+		coords:      [185.781,200.188], // 6x Siren (L13) (in sk_poe_189)
+		name:        "siren",
+		level:       "#13",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[187.719,197.750], [187.719,202.688], [183.813,202.688], [183.813,197.750]]
+		}]
+	}, {
+		coords:      [169.000,198.688], // 5x Siren (L13) (in sk_poe_189)
+		name:        "siren",
+		level:       "#13",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[170.875,196.938], [170.875,200.500], [167.125,200.500], [167.125,196.938]]
+		}]
+	}, {
+		coords:      [171.656,202.656], // 5x Siren (L13) (in sk_poe_189)
+		name:        "siren",
+		level:       "#13",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[173.188,201.219], [173.188,204.219], [170.188,204.219], [170.188,201.219]]
+		}]
+	}, {
+		coords:      [166.156,202.750], // 5x Siren (L13) (in sk_poe_189)
+		name:        "siren",
+		level:       "#13",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[167.813,201.188], [167.813,204.188], [164.625,204.188], [164.625,201.188]]
+		}]
+	}, {
+		coords:      [133.688,184.750], // 6x Siren (L13) (in sk_poe_190)
+		name:        "siren",
+		level:       "#13",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[136.188,182.250], [136.188,187.513], [131.063,187.513], [131.063,182.250]]
+		}]
+	}, {
+		coords:      [134.500,192.875], // 6x Siren (L13) (in sk_poe_190)
+		name:        "siren",
+		level:       "#13",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[136.875,191.188], [136.875,197.000], [129.813,197.000], [129.813,191.188]]
+		}]
+	}, {
+		coords:      [89.125,204.438],  // 5x Siren (L13) (in sk_poe_191)
+		name:        "siren",
+		level:       "#13",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[90.563,203.125], [90.563,205.750], [87.750,205.750], [87.750,203.125]]
+		}]
+	}, {
+		coords:      [92.813,207.938],  // 6x Siren (L13) (in sk_poe_191)
+		name:        "siren",
+		level:       "#13",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[94.500,206.813], [94.500,209.188], [91.438,209.188], [91.438,206.813]]
+		}]
+	}, {
+		coords:      [83.500,169.188],  // 5x Siren (L13) (in sk_poe_192)
+		name:        "siren",
+		level:       "#13",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[84.688,167.719], [84.688,171.063], [81.875,171.063], [81.875,167.719]]
+		}]
+	}, {
+		coords:      [80.125,165.531],  // 6x Siren (L13) (in sk_poe_192)
+		name:        "siren",
+		level:       "#13",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[81.313,164.219], [81.313,166.844], [78.813,166.844], [78.813,164.219]]
+		}]
+	}, {
+		coords:      [73.375,136.875],  // 5x Siren (L13) (in sk_poe_193)
+		name:        "siren",
+		level:       "#13",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[75.313,134.313], [75.313,139.563], [71.125,139.563], [71.125,134.313]]
+		}]
+	}, {
+		coords:      [69.688,130.844],  // 6x Siren (L13) (in sk_poe_193)
+		name:        "siren",
+		level:       "#13",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[71.594,128.969], [71.594,132.938], [67.563,132.938], [67.563,128.969]]
+		}]
+	}, {
+		coords:      [66.969,137.063],  // 6x Siren (L13) (in sk_poe_193)
+		name:        "siren",
+		level:       "#13",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[68.219,134.188], [68.219,138.781], [64.094,138.781], [64.094,134.188]]
+		}]
+	}, {
+		coords:      [77.438,76.813],   // 5x Siren (L13) (in sk_poe_195)
+		name:        "siren",
+		level:       "#13",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[80.188,74.000], [80.188,79.688], [74.625,79.688], [74.625,74.000]]
+		}]
+	}, {
+		coords:      [74.188,70.094],   // 6x Siren (L13) (in sk_poe_195)
+		name:        "siren",
+		level:       "#13",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[76.281,67.875], [76.281,72.375], [71.906,72.375], [71.906,67.875]]
+		}]
+	}, {
+		coords:      [70.500,76.531],   // 6x Siren (L13) (in sk_poe_195)
+		name:        "siren",
+		level:       "#13",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[72.719,73.938], [72.719,79.344], [68.250,79.344], [68.250,73.938]]
+		}]
+	}, {
+		coords:      [93.906,50.656],   // 5x Siren (L13) (in sk_poe_196)
+		name:        "siren",
+		level:       "#13",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[96.219,49.125], [96.219,52.188], [92.031,52.188], [92.031,49.125]]
+		}]
+	}, {
+		coords:      [90.375,44.594],   // 6x Siren (L13) (in sk_poe_196)
+		name:        "siren",
+		level:       "#13",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[92.281,42.875], [92.281,46.531], [88.344,46.531], [88.344,42.875]]
+		}]
+	}, {
+		coords:      [86.875,49.875],   // 6x Siren (L13) (in sk_poe_196)
+		name:        "siren",
+		level:       "#13",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[88.688,48.125], [88.688,51.563], [84.906,51.563], [84.906,48.125]]
+		}]
+	}, {
+		coords:      [110.188,97.188],  // 5x Siren (L13) (in sk_poe_197)
+		name:        "siren",
+		level:       "#13",
+		once:        true,
+		areas: [{
+			name: "monster.spawn",
+			coords: [[112.000,95.500], [112.000,99.188], [108.063,99.188], [108.063,95.500]]
+		}]
+	}, {
+		coords:      [105.938,90.813],  // 6x Siren (L13) (in sk_poe_197)
+		name:        "siren",
+		level:       "#13",
+		once:        true,
+		areas: [{
+			name: "monster.spawn",
+			coords: [[108.625,88.625], [108.625,93.188], [103.125,93.188], [103.125,88.625]]
+		}]
+	}, {
+		coords:      [102.750,97.438],  // 6x Siren (L13) (in sk_poe_197)
+		name:        "siren",
+		level:       "#13",
+		once:        true,
+		areas: [{
+			name: "monster.spawn",
+			coords: [[104.313,94.250], [104.313,98.500], [99.438,98.500], [99.438,94.250]]
+		}]
+	}, {
+		coords:      [139.688,117.969], // 6x Siren (L13) (in sk_poe_198)
+		name:        "siren",
+		level:       "#13",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[141.094,115.688], [141.094,119.281], [137.344,119.281], [137.344,115.688]]
+		}]
+	}, {
+		coords:      [136.375,111.125], // 6x Siren (L13) (in sk_poe_198)
+		name:        "siren",
+		level:       "#13",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[137.500,108.813], [137.500,112.656], [133.281,112.656], [133.281,108.813]]
+		}]
+	}, {
+		coords:      [132.625,116.969], // 6x Siren (L13) (in sk_poe_198)
+		name:        "siren",
+		level:       "#13",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[134.250,114.844], [134.250,118.313], [129.625,118.313], [129.625,114.844]]
+		}]
+	}, {
+		coords:      [170.188,102.000], // 6x Siren (L13) (in sk_poe_199)
+		name:        "siren",
+		level:       "#13",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[173.000,102.938], [169.000,105.250], [165.375,104.938], [164.000,101.250],
+			        [165.000,97.000], [170.438,96.375], [173.813,99.000]]
+		}]
 	}],
 	// ----------------- Monster Dens -------------------
 	monsterden: [{
@@ -1376,7 +1920,10 @@
 		             [195.313,135.750],
 		             [200.063,145.437]]
 	}, {
-		coords:      [168.375,175.313],
+		coords:      [168.375,175.313],  // 5x Drowner (L10) (in sk_poe_064)
+		name:        "drowner",
+		level:       "#10",
+		underwater:  true,
 		notInGame:   true
 	}],
 	// ----------------- Spoils of War ------------------

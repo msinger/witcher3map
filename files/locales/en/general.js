@@ -1545,7 +1545,7 @@ window.i18nData.en.general = {
 		desc:  "__this.name@signpost/desc__"
 	},
 	smugglers: {
-		label: "Smugglers' Cache",
+		label: "Smugglers' Cache__?this.name: - _\\_this.name@monster_\\_ ____?this.level: (Level _\\_this.level_\\_)__",
 		desc:  "Smuggled goods have been hidden here."
 	},
 	spoils: {

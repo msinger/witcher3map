@@ -796,7 +796,7 @@ window.i18nData.ru.general = {
 		desc:  "__this.name@signpost/desc__"
 	},
 	smugglers: {
-		label: "Контрабанда",
+		label: "Контрабанда__?this.name: - _\\_this.name@monster_\\_ ____?this.level: (Level _\\_this.level_\\_)__",
 		desc:  "Здесь прятали товар контрабандисты."
 	},
 	spoils: {

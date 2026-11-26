@@ -797,7 +797,7 @@ window.i18nData.cz.general = {
 		desc:  "__this.name@signpost/desc__"
 	},
 	smugglers: {
-		label: "Pašerácká skrýš",
+		label: "Pašerácká skrýš__?this.name: - _\\_this.name@monster_\\_ ____?this.level: (Level _\\_this.level_\\_)__",
 		desc:  "Zde je ukryté pašované zboží."
 	},
 	spoils: {

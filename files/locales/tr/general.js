@@ -793,7 +793,7 @@ window.i18nData.tr.general = {
 		desc:  "__this.name@signpost/desc__"
 	},
 	smugglers: {
-		label: "Kaçakçı Zulası",
+		label: "Kaçakçı Zulası__?this.name: - _\\_this.name@monster_\\_ ____?this.level: (Level _\\_this.level_\\_)__",
 		desc:  "Kaçak mallar burada gizli."
 	},
 	spoils: {
