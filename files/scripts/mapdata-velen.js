@@ -4450,6 +4450,7 @@
 		coords:      [146.906,193.250], // 1x Bear (L12) (in _gustfields/gf_poe_05)
 		name:        "bear",
 		level:       "#12",
+		notBefore:   "sidequest.spooked",
 		areas: [{
 			name: "monster.spawn",
 			coords: [[147.313,191.156], [148.969,193.781], [146.563,195.188], [144.844,192.719]]
