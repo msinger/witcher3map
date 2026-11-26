@@ -859,7 +859,7 @@
 		portal:      true,
 		underground: true,
 		entrances:   "wandering_cave_entry",
-		notInGame:   true,
+		//notInGame:   true, // Appears on minimap only
 		routes: [{
 			name: "entrance.portal.dest.label",
 			coords: [[47.297,36.734], [42.773,44.641]]
@@ -871,7 +871,7 @@
 		portal:      true,
 		underground: true,
 		entrances:   "wandering_cave_entry",
-		notInGame:   true,
+		//notInGame:   true, // Appears on minimap only
 		routes: [{
 			name: "entrance.portal.dest.label",
 			coords: [[41.758,43.367], [51.789,42.852]]
