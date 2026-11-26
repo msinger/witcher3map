@@ -6090,7 +6090,7 @@
 		school:      "wolven",
 		items:       "armor"
 	}, {
-		coords:      [110.813,179.125],
+		coords:      [109.531,174.531],
 		id:          "enhancedWolvenBootsDiag",
 		upgrade:     "enhanced",
 		school:      "wolven",
