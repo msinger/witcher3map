@@ -51,6 +51,16 @@
 	}, {
 		coords:      [196.313,114.937],
 		notInGame:   true
+	}, {
+		coords:      [[198.063,172.602], // 1x Spear-2H (L14), 1x Club (L13), 1x Axe (L16) (in _an_skellig/an_skellig_01)
+		             [189.898,174.820],  // 1x Spear-2H (L14), 1x Club (L13), 1x Axe (L16) (in _an_skellig/an_skellig_01)
+		             [192.297,184.656]], // 1x Spear-2H (L14), 1x Club (L13), 1x Axe (L16) (in _an_skellig/an_skellig_01)
+		level:       "#13, 14 & 16",
+		notInGame:   true
+	}, {
+		coords:      [197.906,174.555],  // 1x Spear-2H (L24), 1x Axe-Shield (L24), 1x Axe-2H (L24) (in _an_skellig/an_skellig_01)
+		level:       "#24",
+		notInGame:   true
 	}],
 	// ----------------- Barbers ------------------------
 	barber: [{
@@ -1170,6 +1180,83 @@
 			name: "monster.spawn",
 			coords: [[173.000,102.938], [169.000,105.250], [165.375,104.938], [164.000,101.250],
 			        [165.000,97.000], [170.438,96.375], [173.813,99.000]]
+		}]
+	}, {
+		coords:      [194.406,184.734], // 1x Bear (L16) (in _an_skellig/an_skellig_01/bear_01)
+		name:        "bear",
+		level:       "#16",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[195.359,183.594], [195.359,185.813], [193.328,185.813], [193.328,183.891]]
+		}]
+	}, {
+		coords:      [190.063,170.234], // 4x-6x Drowned Dead (L18) (in _an_skellig/an_skellig_01/drowner_01)
+		name:        "drowneddead",
+		level:       "#18",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[191.578,169.078], [191.578,173.359], [188.250,173.359], [188.250,169.078]]
+		}]
+	}, {
+		coords:      [192.172,174.688], // 7x White Wolf (L15) (in _an_skellig/an_skellig_01/wolves_01)
+		name:        "whitewolf",
+		level:       "#15",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[191.453,173.500], [194.016,174.438], [192.734,176.922], [190.734,176.156], [190.797,174.391]]
+		}]
+	}, {
+		coords:      [195.391,171.719], // 5x-7x Ekhidna (L19) (in _an_skellig/an_skellig_01/siren_01)
+		name:        "ekhidna",
+		level:       "#19",
+		notDuring:   "sidequest.nowheres",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[197.875,171.578], [196.094,173.391], [193.109,173.141], [194.156,170.766], [196.531,169.656]]
+		}]
+	}, {
+		coords:      [189.047,183.203], // 5x-7x Harpy (L13) (in _an_skellig/an_skellig_01/harpy_01)
+		name:        "harpy",
+		level:       "#13",
+		after:       "treasurehunt.nilf",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[190.547,181.484], [191.703,185.250], [186.813,185.250], [186.813,181.484]]
+		}]
+	}, {
+		coords:      [196.859,184.563], // 1x Rabid rock troll (L16) (in _an_skellig/an_skellig_01/troll_01)
+		name:        "rabidrocktroll",
+		level:       "#16",
+		once:        true,
+		notDuring:   "sidequest.warriors",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[197.297,184.109], [197.375,184.875], [195.859,185.203], [195.922,184.547]]
+		}]
+	}, {
+		coords:      [194.547,175.484], // 1x Cyclops (L16) (in _an_skellig/an_skellig_01/cyclop_01)
+		name:        "cyclops",
+		level:       "#16",
+		once:        true,
+		areas: [{
+			name: "monster.spawn",
+			coords: [[195.641,175.078], [194.938,176.859], [193.297,176.219], [194.250,174.469]]
+		}]
+	}, {
+		coords:      [191.625,181.891], // 5x-7x Harpy (L13) (in _an_skellig/an_skellig_01/harpy_02)
+		name:        "harpy",
+		level:       "#13",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[192.328,181.047], [192.734,182.234], [191.141,182.828], [190.594,181.531]]
+		}]
+	}, {
+		coords:      [192.797,183.039], // 4x-5x Endrega Warrior (L11) (in _an_skellig/an_skellig_01/endriagas_01)
+		name:        "endrega",
+		level:       "#11",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[193.422,182.320], [193.797,183.578], [192.016,183.539], [191.820,182.695]]
 		}]
 	}],
 	// ----------------- Monster Dens -------------------

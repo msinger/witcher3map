@@ -1129,6 +1129,7 @@ window.i18nData.en.general = {
 		drowneddead:    { label: "Drowned Dead",    link: "https://witcher.fandom.com/wiki/Drowned_dead" },
 		drowner:        { label: "Drowner",         link: "https://witcher.fandom.com/wiki/Drowner" },
 		earthelemental: { label: "Earth Elemental", link: "https://witcher.fandom.com/wiki/Earth_Elemental" },
+		ekhidna:        { label: "Ekhidna",         link: "https://witcher.fandom.com/wiki/Ekhidna" },
 		ekimmara:       { label: "Ekimmara",        link: "https://witcher.fandom.com/wiki/Ekimma" },
 		endrega:        { label: "Endrega",         link: "https://witcher.fandom.com/wiki/Endrega_drone" },
 		fiend:          { label: "Fiend",           link: "https://witcher.fandom.com/wiki/Fiend" },
@@ -1165,6 +1166,7 @@ window.i18nData.en.general = {
 		venomousarachas: { label: "Venomous Arachas", link: "https://witcher.fandom.com/wiki/Venomous_arachas" },
 		waterhag:       { label: "Water Hag",       link: "https://witcher.fandom.com/wiki/Water_hag" },
 		werewolf:       { label: "Werewolf",        link: "https://witcher.fandom.com/wiki/Werewolf" },
+		whitewolf:      { label: "White Wolf",      link: "https://witcher.fandom.com/wiki/Wolf_(creature)" },
 		wight:          { label: "Wight",           link: "https://witcher.fandom.com/wiki/Wight_(creature)" }, // wicht
 		wilddog:        { label: "Wild Dog",        link: "https://witcher.fandom.com/wiki/Dog" },
 		wildhunthound:  { label: "Hound of the Wild Hunt", link: "https://witcher.fandom.com/wiki/Hound_of_the_Wild_Hunt" },

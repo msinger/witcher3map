@@ -148,10 +148,12 @@ var monster_map = {
 	bilgehag:        "waterhag",
 	devourer:        "rotfiend",
 	drowneddead:     "drowner",
+	ekhidna:         "siren",
 	mucknixer:       "drowner",
 	nekkerwarrior:   "nekker",
 	rabidrocktroll:  "rocktroll",
-	venomousarachas: "arachas"
+	venomousarachas: "arachas",
+	whitewolf:       "wolf"
 };
 
 function loadScript(url) {
