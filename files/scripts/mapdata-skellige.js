@@ -63,9 +63,6 @@
 		id:          "giantsFootCamp",
 		level:       "#12 & 14"
 	}, {
-		coords:      [196.313,114.937],
-		notInGame:   true
-	}, {
 		coords:      [[198.063,172.602], // 1x Spear-2H (L14), 1x Club (L13), 1x Axe (L16) (in _an_skellig/an_skellig_01)
 		             [189.898,174.820],  // 1x Spear-2H (L14), 1x Club (L13), 1x Axe (L16) (in _an_skellig/an_skellig_01)
 		             [192.297,184.656],  // 1x Spear-2H (L14), 1x Club (L13), 1x Axe (L16) (in _an_skellig/an_skellig_01)
@@ -82,7 +79,9 @@
 		             [122.813,224.703],  // 1x Spear-2H (L14), 1x Club (L13), 1x Axe (L16) (in _hindarsfjall/hindarsfjall_01)
 		             [121.172,222.766],  // 1x Spear-2H (L14), 1x Club (L13), 1x Axe (L16) (in _hindarsfjall/hindarsfjall_01)
 		             [132.922,219.719],  // 1x Spear-2H (L14), 1x Club (L13), 1x Axe (L16) (in _hindarsfjall/hindarsfjall_02)
-		             [121.422,218.516]], // 1x Spear-2H (L14), 1x Club (L13), 1x Axe (L16) (in _hindarsfjall/hindarsfjall_03)
+		             [121.422,218.516],  // 1x Spear-2H (L14), 1x Club (L13), 1x Axe (L16) (in _hindarsfjall/hindarsfjall_03)
+		             [194.875,102.109],  // 1x Spear-2H (L14), 1x Club (L13), 1x Axe (L16) (in _small_islands/small_islands_02)
+		             [196.313,114.937]], // 1x Spear-2H (L14), 1x Club (L13), 1x Axe (L16) (in _small_islands/small_islands_03)
 		level:       "#13, 14 & 16",
 		notInGame:   true
 	}, {
@@ -3105,6 +3104,55 @@
 			name: "monster.spawn",
 			coords: [[98.539,67.563], [99.055,66.672], [100.180,67.672], [99.672,68.594]]
 		}]
+	}, {
+		coords:      [197.750,89.547],  // 6x-8x Harpy (L19) (in _small_islands/small_islands_02/harpy_group1)
+		name:        "harpy",
+		level:       "#19",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[199.891,87.625], [200.266,92.125], [195.344,92.359], [195.125,87.766]]
+		}]
+	}, {
+		coords:      [196.328,94.719],  // 6x-8x Harpy (L19) (in _small_islands/small_islands_02/harpy_group2)
+		name:        "harpy",
+		level:       "#19",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[198.453,92.703], [198.938,95.750], [194.281,96.703], [193.766,93.641]]
+		}]
+	}, {
+		coords:      [197.906,99.469],  // 4x-6x Endrega Drone (L20) (in _small_islands/small_islands_02/endriaga_group1)
+		name:        "endrega",
+		level:       "#20",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[198.250,96.563], [201.094,99.594], [196.797,103.422], [194.219,100.219]]
+		}]
+	}, {
+		coords:      [200.859,115.578], // 4x-5x Endrega Warrior (L11) (in _small_islands/small_islands_03/endriagas_group1)
+		name:        "endrega",
+		level:       "#11",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[200.906,113.938], [202.484,115.828], [200.922,117.281], [199.391,115.422]]
+		}]
+	}, {
+		coords:      [198.609,117.313], // 1x Arachas (L11) (in _small_islands/small_islands_03/arachas_group1)
+		name:        "arachas",
+		level:       "#11",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[198.391,114.938], [201.891,119.219], [199.438,120.172], [196.766,119.047], [197.625,114.875]]
+		}]
+	}, {
+		disabled:    true,
+		coords:      [196.500,111.234], // 5x-7x Ekhidna (L19) (in _small_islands/small_islands_03/sirens_group1)
+		name:        "ekhidna",
+		level:       "#19",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[200.406,108.500], [201.328,111.719], [193.922,113.875], [192.938,110.469]]
+		}]
 	}],
 	// ----------------- Monster Dens -------------------
 	monsterden: [{
@@ -3882,7 +3930,6 @@
 		             [123.282,82.500],
 		             [123.828,93.406],
 		             [197.374,163.874],
-		             [197.188,112.375],
 		             [179.937,107.656],
 		             [170.844,211.813],
 		             [207.126,87.562],
@@ -3894,6 +3941,10 @@
 		level:       "#10",
 		underwater:  true,
 		notInGame:   true
+	}, {
+		coords:      [197.188,112.375],  // 5x-7x Siren (L13) (in water_pois/sk67_contraband_ship)
+		name:        "siren",
+		level:       "#13",
 	}],
 	// ----------------- Spoils of War ------------------
 	spoils: [{
