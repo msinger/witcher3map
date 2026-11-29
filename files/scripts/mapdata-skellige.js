@@ -51,7 +51,6 @@
 	// ----------------- Bandit Camps -------------------
 	banditcamp: [{
 		coords:      [[166.875,179.375],
-		             [167.687,65.672],
 		             [96.265,115.719],
 		             [141.281,171.562]]
 	}, {
@@ -61,6 +60,10 @@
 	}, {
 		coords:      [155.750,162.813],  // 3x Sword (L12), 2x Hammer-2H (L14), 3x Axe (L12), 2x Bow (L12) (ard_skellig/whateyards/sk10_giants_foot)
 		id:          "giantsFootCamp",
+		level:       "#12 & 14"
+	}, {
+		coords:      [167.687,65.672],   // 4x Sword (L12), 1x Hammer-2H (L14), 1x Mace-Shield (L14), 2x Bow (L12) (in spikeroog/sk111_ruined_watchtower)
+		id:          "ruinedWatchtowerCamp",
 		level:       "#12 & 14"
 	}, {
 		coords:      [[198.063,172.602], // 1x Spear-2H (L14), 1x Club (L13), 1x Axe (L16) (in _an_skellig/an_skellig_01)
@@ -3152,6 +3155,143 @@
 		areas: [{
 			name: "monster.spawn",
 			coords: [[200.406,108.500], [201.328,111.719], [193.922,113.875], [192.938,110.469]]
+		}]
+	}, {
+		coords:      [183.000,76.398],  // 4x-5x Endrega Warrior (L11) (in _spikeroog/spikeroog_01/endriagas_group2)
+		name:        "endrega",
+		level:       "#11",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[183.898,75.836], [183.977,77.094], [182.172,77.117], [181.914,76.555], [182.336,75.820]]
+		}]
+	}, {
+		coords:      [182.977,79.227],  // 5x-7x Ekhidna (L19) (in _spikeroog/spikeroog_01/sirens_group1)
+		name:        "ekhidna",
+		level:       "#19",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[183.188,77.469], [185.313,79.008], [183.758,81.875], [180.977,79.953]]
+		}]
+	}, {
+		coords:      [180.961,78.266],  // 7x White Wolf (L15) (in _spikeroog/spikeroog_01/wolves_group1)
+		name:        "whitewolf",
+		level:       "#15",
+		after:       "sidequest.arena",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[181.773,76.781], [182.195,77.648], [181.195,79.328], [180.203,79.664], [179.039,79.133],
+			        [180.578,77.617]]
+		}]
+	}, {
+		coords:      [179.469,76.609],  // 7x White Wolf (L15) (in _spikeroog/spikeroog_01/wolves_group2)
+		name:        "whitewolf",
+		level:       "#15",
+		after:       "contract.groom",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[180.188,74.828], [181.031,77.094], [178.453,78.344], [178.156,75.938]]
+		}]
+	}, {
+		coords:      [184.516,74.063],  // 4x-6x Drowned Dead (L18) (in _spikeroog/spikeroog_01/drowners_group1)
+		name:        "drowneddead",
+		level:       "#18",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[184.141,72.594], [185.297,73.016], [185.250,75.281], [184.234,75.734]]
+		}]
+	}, {
+		coords:      [180.547,81.828],  // 4x-6x Drowned Dead (L18) (in _spikeroog/spikeroog_01/drowners_group2)
+		name:        "drowneddead",
+		level:       "#18",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[181.547,81.594], [179.734,83.141], [179.219,82.094], [179.797,80.859], [180.781,81.063]]
+		}]
+	}, {
+		coords:      [171.109,66.531],  // 14x White Wolf (L15) (in _spikeroog/spikeroog_02/wolves_group1)
+		name:        "whitewolf",
+		level:       "#15",
+		cleared:     "ruinedWatchtowerCamp",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[169.203,64.250], [171.156,63.922], [172.484,66.406], [172.531,69.063], [171.266,69.188]]
+		}]
+	}, {
+		coords:      [167.891,70.406],  // 5x-7x Ekhidna (L19) (in _spikeroog/spikeroog_02/sirens_group1)
+		name:        "ekhidna",
+		level:       "#19",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[170.109,70.469], [167.125,73.344], [164.969,70.938], [168.125,68.078]]
+		}]
+	}, {
+		coords:      [166.766,63.078],  // 1x Cyclops (L21) (in _spikeroog/spikeroog_02/cyclop_group1)
+		name:        "cyclops",
+		level:       "#21",
+		once:        true,
+		cleared:     "ruinedWatchtowerCamp",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[168.016,63.438], [167.172,64.422], [165.422,62.938], [166.266,61.938]]
+		}]
+	}, {
+		coords:      [163.500,64.453],  // 5x-7x Ekhidna (L19) (in _spikeroog/spikeroog_02/sirens_group2)
+		name:        "ekhidna",
+		level:       "#19",
+		after:       "contract.groom",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[164.094,62.125], [164.844,62.781], [165.203,64.438], [163.094,67.000], [161.813,62.844]]
+		}]
+	}, {
+		coords:      [172.328,58.000],  // 1x Bear (L16) (in _spikeroog/spikeroog_03/bear_group1)
+		name:        "bear",
+		level:       "#16",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[173.750,56.531], [173.750,59.500], [170.859,59.500], [170.859,56.531]]
+		}]
+	}, {
+		coords:      [169.859,53.609],  // 1x Bear (L16) (in _spikeroog/spikeroog_03/bear_group2)
+		name:        "bear",
+		level:       "#16",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[171.094,51.984], [171.844,54.531], [168.688,55.375], [167.828,52.750]]
+		}]
+	}, {
+		coords:      [166.875,55.328],  // 1x Rabid rock troll (L16) (in _spikeroog/spikeroog_03/troll_group1)
+		name:        "rabidrocktroll",
+		level:       "#16",
+		once:        true,
+		areas: [{
+			name: "monster.spawn",
+			coords: [[167.422,53.031], [168.641,56.594], [166.281,57.563], [164.859,53.656]]
+		}]
+	}, {
+		coords:      [163.734,60.000],  // 5x-7x Ekhidna (L19) (in _spikeroog/spikeroog_03/sirens_group1)
+		name:        "ekhidna",
+		level:       "#19",
+		after:       "contract.groom",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[165.016,61.500], [162.531,61.703], [162.141,58.516], [164.641,58.469]]
+		}]
+	}, {
+		coords:      [162.656,56.109],  // 6x-8x Harpy (L13) (in _spikeroog/spikeroog_03/harpy_group1)
+		name:        "harpy",
+		level:       "#13",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[163.734,54.922], [163.047,57.875], [161.453,57.531], [162.141,54.453]]
+		}]
+	}, {
+		coords:      [169.188,51.344],  // 4x-6x Mucknixer (L15) (in _spikeroog/spikeroog_03/drowners_group1)
+		name:        "mucknixer",
+		level:       "#15",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[169.891,50.875], [169.672,51.734], [168.828,51.734], [168.531,50.875]]
 		}]
 	}],
 	// ----------------- Monster Dens -------------------
