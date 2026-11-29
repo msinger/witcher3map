@@ -1,10 +1,14 @@
 { let getMapData = function() { return {
 	// ----------------- Abandoned Sites ----------------
 	abandoned: [{
-		coords:      [[126.938,212.594],
-		             [124.281,217.484],
+		coords:      [[124.281,217.484],
 		             [134.359,137.641],
 		             [115.312,116.500]]
+	}, {
+		coords:      [126.938,212.594],  // 4x White Wolf (L15) (in hindardfjall/sk51_island_hut)
+		id:          "abandonedIslandHut",
+		name:        "whitewolf",
+		level:       "#15"
 	}, {
 		coords:      [99.438,149.766],   // 4x Siren (L13), 1x Ekhidna (L19) (in ard_skellig/sk75_burned_tavern)
 		id:          "abandonedBurnedTavernNest",
@@ -74,7 +78,11 @@
 		             [57.438,206.867],   // 1x Spear-2H (L14), 1x Club (L13), 1x Axe (L16) (in _faroe/faroe_01)
 		             [57.797,209.242],   // 1x Spear-2H (L14), 1x Club (L13), 1x Axe (L16) (in _faroe/faroe_01)
 		             [58.016,188.469],   // 1x Spear-2H (L14), 1x Club (L13), 1x Axe (L16) (in _faroe/faroes_02)
-		             [57.688,186.344]],  // 1x Spear-2H (L14), 1x Club (L13), 1x Axe (L16) (in _faroe/faroes_02)
+		             [57.688,186.344],   // 1x Spear-2H (L14), 1x Club (L13), 1x Axe (L16) (in _faroe/faroes_02)
+		             [122.813,224.703],  // 1x Spear-2H (L14), 1x Club (L13), 1x Axe (L16) (in _hindarsfjall/hindarsfjall_01)
+		             [121.172,222.766],  // 1x Spear-2H (L14), 1x Club (L13), 1x Axe (L16) (in _hindarsfjall/hindarsfjall_01)
+		             [132.922,219.719],  // 1x Spear-2H (L14), 1x Club (L13), 1x Axe (L16) (in _hindarsfjall/hindarsfjall_02)
+		             [121.422,218.516]], // 1x Spear-2H (L14), 1x Club (L13), 1x Axe (L16) (in _hindarsfjall/hindarsfjall_03)
 		level:       "#13, 14 & 16",
 		notInGame:   true
 	}, {
@@ -826,6 +834,7 @@
 		coords:      [150.586,209.469], // 10x Siren (L13) (in sk_poe_079)
 		name:        "siren",
 		level:       "#13",
+		notDuring:   "sidequest.last",
 		areas: [{
 			name: "monster.spawn",
 			coords: [[152.258,208.258], [153.016,209.414], [152.234,211.492], [150.531,211.984], [149.023,210.664],
@@ -2638,6 +2647,200 @@
 		once:        true,
 		underground: true,
 		entrances:   "faroe_troll_cave"
+	}, {
+		coords:      [125.043,222.805], // 7x White Wolf (L15) (in _hindarsfjall/hindarsfjall_01/wolves_group1)
+		name:        "whitewolf",
+		level:       "#15",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[126.141,222.297], [126.141,223.289], [124.086,223.289], [124.086,222.297]]
+		}]
+	}, {
+		coords:      [120.234,220.547], // 4x-6x Mucknixer (L15) (in _hindarsfjall/hindarsfjall_01/drowners_group1)
+		name:        "mucknixer",
+		level:       "#15",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[120.703,219.820], [120.703,221.820], [119.680,221.820], [119.680,219.820]]
+		}]
+	}, {
+		coords:      [123.375,220.313], // 5x-7x Wild Dog (L1) (in _hindarsfjall/hindarsfjall_01/wild_dogs_group1)
+		name:        "wilddog",
+		level:       "#1",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[124.828,219.813], [124.828,220.742], [121.906,220.742], [121.906,219.813]]
+		}]
+	}, {
+		coords:      [122.859,227.125], // 5x-7x Ekhidna (L19) (in _hindarsfjall/hindarsfjall_01/sirens_group1)
+		name:        "ekhidna",
+		level:       "#19",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[123.594,226.344], [123.594,227.859], [122.016,227.859], [122.016,226.344]]
+		}]
+	}, {
+		coords:      [128.008,226.266], // 1x Ice Troll (L26) (in _hindarsfjall/hindarsfjall_01/troll_group1)
+		name:        "icetroll",
+		level:       "#26",
+		once:        true,
+		areas: [{
+			name: "monster.spawn",
+			coords: [[129.227,225.844], [129.539,226.383], [128.070,226.797], [126.398,226.594], [126.656,225.742]]
+		}]
+	}, {
+		coords:      [128.328,227.938], // 6x-8x Harpy (L13) (in _hindarsfjall/hindarsfjall_01/harpy_group1)
+		name:        "harpy",
+		level:       "#13",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[129.938,226.953], [129.719,228.438], [126.984,229.156], [127.172,226.875]]
+		}]
+	}, {
+		coords:      [134.711,219.906], // 7x White Wolf (L15) (in _hindarsfjall/hindarsfjall_02/wolves_group1)
+		name:        "whitewolf",
+		level:       "#15",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[135.391,219.328], [135.445,220.289], [134.703,220.672], [133.984,220.344], [133.914,219.406]]
+		}]
+	}, {
+		coords:      [136.891,223.125], // 5x-7x Ekhidna (L19) (in _hindarsfjall/hindarsfjall_02/sirens_group1)
+		name:        "ekhidna",
+		level:       "#19",
+		notDuring:   "sidequest.last",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[137.766,222.313], [137.766,224.422], [135.969,224.422], [135.969,222.313]]
+		}]
+	}, {
+		coords:      [140.313,221.219], // 4x-6x Mucknixer (L15) (in _hindarsfjall/hindarsfjall_02/drowners_group1)
+		name:        "mucknixer",
+		level:       "#15",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[142.250,219.688], [142.219,221.250], [139.031,222.719], [138.031,221.984]]
+		}]
+	}, {
+		coords:      [139.563,219.563], // 1x Bear (L12) (in _hindarsfjall/hindarsfjall_02/bear_group1)
+		name:        "bear",
+		level:       "#12",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[140.859,219.344], [138.766,220.719], [138.484,220.000], [139.156,218.969], [140.141,218.766]]
+		}]
+	}, {
+		coords:      [128.789,207.758], // 7x White Wolf (L15) (in _hindarsfjall/hindarsfjall_03/wolves_group1)
+		name:        "whitewolf",
+		level:       "#15",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[129.109,206.961], [129.781,208.023], [127.969,208.844], [127.930,207.484]]
+		}]
+	}, {
+		coords:      [125.516,214.531], // 7x White Wolf (L15) (in _hindarsfjall/hindarsfjall_03/wolves_group2)
+		name:        "whitewolf",
+		level:       "#15",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[126.047,213.844], [126.047,215.172], [125.016,215.172], [125.016,213.844]]
+		}]
+	}, {
+		coords:      [124.859,206.016], // 5x-7x Ekhidna (L19) (in _hindarsfjall/hindarsfjall_03/sirens_group1)
+		name:        "ekhidna",
+		level:       "#19",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[125.594,205.203], [125.594,206.875], [124.063,206.875], [124.063,205.203]]
+		}]
+	}, {
+		disabled:    true, // Broken, because the abandoned site fails to enable it.
+		coords:      [125.633,211.648], // 4x-6x Mucknixer (L15) (in _hindarsfjall/hindarsfjall_03/drowners_group1)
+		name:        "mucknixer",
+		level:       "#15",
+		cleared:     "abandonedIslandHut",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[127.008,211.398], [125.336,212.398], [124.648,211.336], [126.547,210.359]]
+		}]
+	}, {
+		coords:      [121.203,214.875], // 4x-6x Mucknixer (L15) (in _hindarsfjall/hindarsfjall_03/drowners_group2)
+		name:        "mucknixer",
+		level:       "#15",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[121.844,213.594], [121.844,215.875], [120.188,215.875], [120.188,213.594]]
+		}]
+	}, {
+		coords:      [123.469,212.438], // 6x-8x Harpy (L13) (in _hindarsfjall/hindarsfjall_03/harpy_group1)
+		name:        "harpy",
+		level:       "#13",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[124.547,212.109], [124.078,212.984], [122.969,213.625], [122.125,213.047], [123.234,211.328]]
+		}]
+	}, {
+		coords:      [136.781,210.086], // 7x White Wolf (L15) (in _hindarsfjall/hindarsfjall_04/wolves_group1)
+		name:        "whitewolf",
+		level:       "#15",
+		notDuring:   "mainquest.missing",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[136.641,208.258], [137.766,209.945], [137.938,211.828], [135.852,211.039], [135.852,208.258]]
+		}]
+	}, {
+		coords:      [132.516,205.906], // 7x White Wolf (L15) (in _hindarsfjall/hindarsfjall_04/wolves_group2)
+		name:        "whitewolf",
+		level:       "#15",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[133.281,205.141], [133.281,206.656], [131.813,206.656], [131.813,205.141]]
+		}]
+	}, {
+		coords:      [131.656,215.563], // 2x-3x Wraith (L23) (in _hindarsfjall/hindarsfjall_04/wraiths_group1)
+		name:        "wraith",
+		level:       "#23",
+		fromTime:    "#21",
+		toTime:      "#5",
+		after:       "contract.beast",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[132.172,215.047], [132.172,216.203], [130.781,216.203], [130.781,215.047]]
+		}]
+	}, {
+		coords:      [140.109,211.063], // 5x-7x Ekhidna (L19) (in _hindarsfjall/hindarsfjall_04/sirens_group1)
+		name:        "ekhidna",
+		level:       "#19",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[140.859,210.234], [140.859,211.797], [139.469,211.797], [139.469,210.234]]
+		}]
+	}, {
+		coords:      [133.984,216.578], // 7x White Wolf (L15) (in _hindarsfjall/hindarsfjall_04/wolves_group3)
+		name:        "whitewolf",
+		level:       "#15",
+		after:       "contract.beast",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[135.000,216.094], [135.000,217.344], [132.969,217.344], [132.969,215.719], [133.609,215.453]]
+		}]
+	}, {
+		coords:      [138.313,208.391], // 4x-6x Mucknixer (L15) (in _hindarsfjall/hindarsfjall_04/drowners_group1)
+		name:        "mucknixer",
+		level:       "#15",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[138.219,207.531], [139.328,208.672], [138.578,209.297], [137.313,208.016]]
+		}]
+	}, {
+		coords:      [130.703,204.094], // 1x Ice Troll (L26) (in _hindarsfjall/hindarsfjall_04/troll_group1)
+		name:        "icetroll",
+		level:       "#26",
+		once:        true,
+		areas: [{
+			name: "monster.spawn",
+			coords: [[131.703,203.938], [131.703,204.641], [130.656,204.969], [129.953,203.875], [130.578,203.578]]
+		}]
 	}],
 	// ----------------- Monster Dens -------------------
 	monsterden: [{
