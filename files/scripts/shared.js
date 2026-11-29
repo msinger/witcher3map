@@ -149,9 +149,11 @@ var monster_map = {
 	devourer:        "rotfiend",
 	drowneddead:     "drowner",
 	ekhidna:         "siren",
+	erynia:          "harpy",
 	mucknixer:       "drowner",
 	nekkerwarrior:   "nekker",
 	rabidrocktroll:  "rocktroll",
+	tangalore:       "foglet",
 	venomousarachas: "arachas",
 	whitewolf:       "wolf"
 };

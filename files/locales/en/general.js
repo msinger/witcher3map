@@ -1132,6 +1132,7 @@ window.i18nData.en.general = {
 		ekhidna:        { label: "Ekhidna",         link: "https://witcher.fandom.com/wiki/Ekhidna" },
 		ekimmara:       { label: "Ekimmara",        link: "https://witcher.fandom.com/wiki/Ekimma" },
 		endrega:        { label: "Endrega",         link: "https://witcher.fandom.com/wiki/Endrega_drone" },
+		erynia:         { label: "Erynia",          link: "https://witcher.fandom.com/wiki/Erynia" },
 		fiend:          { label: "Fiend",           link: "https://witcher.fandom.com/wiki/Fiend" },
 		fireelemental:  { label: "Fire Elemental",  link: "https://witcher.fandom.com/wiki/Fire_Elemental" },
 		fleder:         { label: "Fleder",          link: "https://witcher.fandom.com/wiki/Fleder" },
@@ -1145,6 +1146,7 @@ window.i18nData.en.general = {
 		gravehag:       { label: "Grave Hag",       link: "https://witcher.fandom.com/wiki/Grave_hag" },
 		griffin:        { label: "Griffin",         link: "https://witcher.fandom.com/wiki/Griffin_(creature)" },
 		harpy:          { label: "Harpy",           link: "https://witcher.fandom.com/wiki/Harpy" },
+		iceelemental:   { label: "Ice Elemental",   link: "https://witcher.fandom.com/wiki/Ice_Elemental" },
 		icetroll:       { label: "Ice Troll",       link: "https://witcher.fandom.com/wiki/Ice_troll" },
 		kikimore:       { label: "Kikimore",        link: "https://witcher.fandom.com/wiki/Kikimore_worker" },
 		leshen:         { label: "Leshen",          link: "https://witcher.fandom.com/wiki/Leshy#The_Witcher_3:_Wild_Hunt" },
@@ -1163,6 +1165,7 @@ window.i18nData.en.general = {
 		siren:          { label: "Siren",           link: "https://witcher.fandom.com/wiki/Siren" },
 		slyzard:        { label: "Slyzard",         link: "https://witcher.fandom.com/wiki/Dracolizard" },  // dracolizard
 		spriggan:       { label: "Spriggan",        link: "https://witcher.fandom.com/wiki/Spriggan" },
+		tangalore:      { label: "Tangalore",       link: "https://witcher.fandom.com/wiki/Fogler" },
 		venomousarachas: { label: "Venomous Arachas", link: "https://witcher.fandom.com/wiki/Venomous_arachas" },
 		waterhag:       { label: "Water Hag",       link: "https://witcher.fandom.com/wiki/Water_hag" },
 		werewolf:       { label: "Werewolf",        link: "https://witcher.fandom.com/wiki/Werewolf" },

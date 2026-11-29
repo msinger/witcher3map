@@ -4,8 +4,12 @@
 		coords:      [[126.938,212.594],
 		             [124.281,217.484],
 		             [134.359,137.641],
-		             [115.312,116.500],
-		             [99.438,149.766]]
+		             [115.312,116.500]]
+	}, {
+		coords:      [99.438,149.766],   // 4x Siren (L13), 1x Ekhidna (L19) (in ard_skellig/sk75_burned_tavern)
+		id:          "abandonedBurnedTavernNest",
+		name:        "ekhidna",
+		level:       "#13 & 19"
 	}],
 	// ----------------- Alchemy Supplies ---------------
 	alchemy: [{
@@ -44,23 +48,71 @@
 	banditcamp: [{
 		coords:      [[166.875,179.375],
 		             [167.687,65.672],
-		             [129.812,139.031],
 		             [96.265,115.719],
-		             [141.281,171.562],
-		             [155.750,162.813]]
+		             [141.281,171.562]]
+	}, {
+		coords:      [129.812,139.031],  // 2x Axe (L12), 1x Bow (L12) (in ard_skellig/sk28_dead_gryphon_campfire)
+		id:          "deadGryphonCamp",
+		level:       "#12"
+	}, {
+		coords:      [155.750,162.813],  // 3x Sword (L12), 2x Hammer-2H (L14), 3x Axe (L12), 2x Bow (L12) (ard_skellig/whateyards/sk10_giants_foot)
+		id:          "giantsFootCamp",
+		level:       "#12 & 14"
 	}, {
 		coords:      [196.313,114.937],
 		notInGame:   true
 	}, {
 		coords:      [[198.063,172.602], // 1x Spear-2H (L14), 1x Club (L13), 1x Axe (L16) (in _an_skellig/an_skellig_01)
 		             [189.898,174.820],  // 1x Spear-2H (L14), 1x Club (L13), 1x Axe (L16) (in _an_skellig/an_skellig_01)
-		             [192.297,184.656]], // 1x Spear-2H (L14), 1x Club (L13), 1x Axe (L16) (in _an_skellig/an_skellig_01)
+		             [192.297,184.656],  // 1x Spear-2H (L14), 1x Club (L13), 1x Axe (L16) (in _an_skellig/an_skellig_01)
+		             [125.727,102.461],  // 1x Spear-2H (L14), 1x Club (L13), 1x Axe (L16) (in _ard_skellig/ard_skellig_01)
+		             [110.516,104.891],  // 1x Spear-2H (L14), 1x Club (L13), 1x Axe (L16) (in _ard_skellig/ard_skellig_02)
+		             [99.484,115.359],   // 1x Spear-2H (L14), 1x Club (L13), 1x Axe (L16) (in _ard_skellig/ard_skellig_05)
+		             [81.672,133.594],   // 1x Spear-2H (L14), 1x Club (L13), 1x Axe (L16) (in _ard_skellig/ard_skellig_06)
+		             [117.453,129.281],  // 1x Spear-2H (L14), 1x Club (L13), 1x Axe (L16) (in _ard_skellig/ard_skellig_10)
+		             [146.047,163.813]], // 1x Spear-2H (L14), 1x Club (L13), 1x Axe (L16) (in _ard_skellig/ard_skellig_18)
 		level:       "#13, 14 & 16",
 		notInGame:   true
 	}, {
-		coords:      [197.906,174.555],  // 1x Spear-2H (L24), 1x Axe-Shield (L24), 1x Axe-2H (L24) (in _an_skellig/an_skellig_01)
+		disabled:    true, // Broken, beacuse the race doesn't enable it.
+		coords:      [119.906,150.094],  // 1x Spear-2H (L14), 1x Club (L13), 1x Axe (L16) (in _ard_skellig/ard_skellig_16)
+		level:       "#13, 14 & 16",
+		notInGame:   true
+	}, {
+		coords:      [132.305,103.641],  // 1x Spear-2H (L14), 1x Club (L13), 1x Axe (L16) (in _ard_skellig/ard_skellig_01)
+		level:       "#13, 14 & 16",
+		notInGame:   true,
+		notDuring:   "sidequest.pearl"
+	}, {
+		coords:      [[137.375,124.641], // 1x Spear-2H (L14), 1x Club (L13), 1x Axe (L16) (in _ard_skellig/ard_skellig_11)
+		             [142.828,126.906]], // 1x Spear-2H (L14), 1x Club (L13), 1x Axe (L16) (in _ard_skellig/ard_skellig_11)
+		level:       "#13, 14 & 16",
+		notInGame:   true,
+		notDuring:   "sidequest.gambit" // Only disabled when doing Cerys' path.
+	}, {
+		coords:      [[197.906,174.555], // 1x Spear-2H (L24), 1x Axe-Shield (L24), 1x Axe-2H (L24) (in _an_skellig/an_skellig_01)
+		             [158.094,161.336]], // 1x Spear-2H (L24), 1x Axe-Shield (L24), 1x Axe-2H (L24) (in _ard_skellig/ard_skellig_14)
 		level:       "#24",
 		notInGame:   true
+	}, {
+		coords:      [136.414,143.094],  // 2x Axe (L16), 2x Club (L13) (in _ard_skellig/ard_skellig_12/mounted_bandits)
+		level:       "#13 & 16",
+		mounted:     true,
+		notInGame:   true,
+		notDuring:   ["sidequest.blade"/*, "sidequest.practicum"*/], // I think practicum disables the bandits only during a cutscene for whatever reason.
+		notBefore:   "sidequest.hardtimes",
+		routes: [{
+			name: "banditcamp.mounted.route",
+			coords: [[136.414,143.094], [136.734,143.508], [136.930,143.969], [136.922,144.359], [137.094,144.633],
+			        [137.055,144.938], [136.516,145.148], [136.031,145.508], [135.609,145.789], [135.078,145.844],
+			        [134.555,145.633], [134.008,145.250], [133.703,144.969], [133.336,144.813], [132.852,144.703],
+			        [132.148,144.328], [131.695,143.930], [131.461,143.500], [130.969,143.055], [131.367,142.922],
+			        [131.586,142.945], [131.789,142.758], [131.906,142.750], [132.039,142.633], [132.297,142.617],
+			        [132.555,142.516], [132.602,142.344], [132.859,142.102], [133.180,142.055], [133.617,142.211],
+			        [133.813,142.328], [134.039,142.375], [134.289,142.352], [134.500,142.461], [134.844,142.461],
+			        [135.070,142.609], [135.180,142.609], [135.445,142.445], [135.641,142.414], [135.773,142.531],
+			        [136.109,142.641], [136.125,142.742], [136.188,142.914], [136.414,143.094]]
+		}]
 	}],
 	// ----------------- Barbers ------------------------
 	barber: [{
@@ -173,7 +225,6 @@
 		             [105.239,160.969],
 		             [113.641,164.172],
 		             [116.765,156.266],
-		             [142.500,142.031],
 		             [135.687,161.625],
 		             [135.578,162.547],
 		             [135.860,163.703],
@@ -301,6 +352,9 @@
 		coords:      [102.500,64.140],
 		notInGame:   true,
 		groupId:     "urskar_boothouse_cave"
+	}, {
+		coords:      [142.500,142.031],
+		groupId:     "miners_cave"
 	}],
 	// ----------------- Events -------------------------
 	event: [{
@@ -355,13 +409,7 @@
 		             [81.298,37.812],
 		             [66.421,182.922],
 		             [135.344,212.469],
-		             [113.984,124.984],
-		             [155.875,139.125],
-		             [135.953,128.485],
-		             [134.344,168.312],
-		             [106.813,106.656],
 		             [141.968,120.812],
-		             [79.189,147.750],
 		             [87.718,140.438],
 		             [197.313,106.000],
 		             [199.813,129.937],
@@ -375,6 +423,36 @@
 		coords:      [132.281,148.093],
 		underground: true,
 		entrances:   "blandare_grave"
+	}, {
+		coords:      [113.984,124.984],  // 1x Ekhidna (L19) (in ard_skellig/sk32_siren_date)
+		id:          "guardedEkhidna",
+		name:        "ekhidna",
+		level:       "#19"
+	}, {
+		coords:      [106.813,106.656],  // 1x Cyclops (L21) (in ard_skellig/sk72_wild_shore)
+		id:          "guardedCyclops",
+		name:        "cyclops",
+		level:       "#21"
+	}, {
+		coords:      [79.189,147.750],   // 2x Siren (L13), 1x Ekhidna (L19) (in ard_skellig/sk37_southern_lighthouse)
+		id:          "guardedLighthouse",
+		name:        "ekhidna",
+		level:       "#13 & 19"
+	}, {
+		coords:      [135.953,128.485],  // 1x Wyvern (L14) (in ard_skellig/sk22_path_of_power)
+		id:          "guardedWyvern",
+		name:        "wyvern",
+		level:       "#14"
+	}, {
+		coords:      [155.875,139.125],  // 2x Gargoyle (L13), 1x Ice Elemental (L30) (ard_skellig/sk18_mountain_path)
+		id:          "guardedIceElemental",
+		name:        "iceelemental",
+		level:       "#13 & 30"
+	}, {
+		coords:      [134.344,168.312],  // 1x Earth Elemental (L27) (in _ard_skellig/ard_skellig_18/elemental_group1)
+		id:          "guardedEarthElemental",
+		name:        "earthelemental",
+		level:       "#27"
 	}],
 	// ----------------- Gwent Players ------------------
 	gwent: [{
@@ -518,7 +596,6 @@
 		coords:      [[143.125,81.563],
 		             [127.469,115.656],
 		             [76.063,155.531],
-		             [135.906,173.437],
 		             [175.406,105.125],
 		             [193.343,146.406]],
 		guarded:     true
@@ -537,6 +614,11 @@
 		guarded:     true,
 		name:        "drowneddead",
 		level:       "#18"
+	}, {
+		coords:      [135.906,173.437],  // 1x Cyclops (L30) (in _ard_skellig/ard_skellig_18/cyclop_group1)
+		guarded:     true,
+		name:        "cyclops",
+		level:       "#30"
 	}],
 	// ----------------- Hollow Trees -------------------
 	hollow: [{
@@ -1258,6 +1340,1242 @@
 			name: "monster.spawn",
 			coords: [[193.422,182.320], [193.797,183.578], [192.016,183.539], [191.820,182.695]]
 		}]
+	}, {
+		coords:      [128.031,102.391], // 1x Cockatrice (L20) (in _ard_skellig/ard_skellig_01/cockatrice_01)
+		name:        "cockatrice",
+		level:       "#20",
+		after:       "contract.eldberg",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[128.532,101.548], [129.032,102.783], [127.532,103.329], [127.016,102.017]]
+		}]
+	}, {
+		coords:      [137.203,102.031], // 1x Bear (L16) (in _ard_skellig/ard_skellig_01/bear_01)
+		name:        "bear",
+		level:       "#16",
+		after:       "contract.eldberg",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[137.828,100.484], [138.594,103.141], [136.531,103.641], [135.797,100.969]]
+		}]
+	}, {
+		coords:      [131.773,100.000], // 1x-2x Drowned Dead (L18) (in _ard_skellig/ard_skellig_01/drowner_01)
+		name:        "drowneddead",
+		level:       "#18",
+		after:       "contract.eldberg",
+		notDuring:   "sidequest.pearl",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[132.484,99.898], [131.344,100.766], [130.914,100.102], [132.156,99.297]]
+		}]
+	}, {
+		coords:      [135.758,98.797],  // 1x Bilge Hag (L20) (in _ard_skellig/ard_skellig_01/waterhag_01)
+		name:        "bilgehag",
+		level:       "#20",
+		once:        true,
+		after:       "contract.eldberg",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[135.070,97.617], [136.672,98.445], [136.000,99.703], [134.508,98.945]]
+		}]
+	}, {
+		coords:      [142.109,101.016], // 6x-8x Harpy (L19) (in _ard_skellig/ard_skellig_01/harpy_01)
+		name:        "harpy",
+		level:       "#19",
+		after:       "contract.eldberg",
+		notDuring:   "sidequest.pearl",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[143.266,100.828], [141.984,103.250], [138.922,101.641], [140.109,99.391]]
+		}]
+	}, {
+		coords:      [134.164,99.836],  // 7x White Wolf (L15) (in _ard_skellig/ard_skellig_01/wolves_01)
+		name:        "whitewolf",
+		level:       "#15",
+		after:       ["contract.eldberg", "treasurehunt.pearls"],
+		areas: [{
+			name: "monster.spawn",
+			coords: [[135.383,99.852], [135.078,100.813], [132.852,99.898], [133.180,99.023]]
+		}]
+	}, {
+		coords:      [125.672,106.938], // 5x-7x Ekhidna (L19) (in _ard_skellig/ard_skellig_02/siren_01)
+		name:        "ekhidna",
+		level:       "#19",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[127.313,104.859], [127.313,110.641], [124.875,110.641], [124.875,104.859]]
+		}]
+	}, {
+		coords:      [115.656,105.625], // 2x Bear (L16) (in _ard_skellig/ard_skellig_02/bear_01)
+		name:        "bear",
+		level:       "#16",
+		before:      "mainquest.sunstone",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[116.594,103.875], [116.594,106.500], [113.875,106.500], [113.875,103.875]]
+		}]
+	}, {
+		coords:      [114.125,111.891], // 1x Nightwraith (L15) (in _ard_skellig/ard_skellig_02/wraith_01)
+		name:        "nightwraith",
+		level:       "#15",
+		fromTime:    "#19",
+		fromTimeM:   "#30",
+		toTime:      "#5",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[116.047,110.625], [114.578,113.875], [112.375,112.828], [113.891,109.328]]
+		}]
+	}, {
+		coords:      [109.172,108.688], // 7x White Wolf (L15) (in _ard_skellig/ard_skellig_02/wolf_01)
+		name:        "whitewolf",
+		level:       "#15",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[110.297,106.859], [110.297,110.453], [108.141,111.563], [108.141,106.875]]
+		}]
+	}, {
+		coords:      [111.000,112.734], // 4x-6x Endrega Drone (L20) (in _ard_skellig/ard_skellig_02/endriga_01)
+		name:        "endrega",
+		level:       "#20",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[112.063,111.609], [112.063,113.719], [109.766,113.719], [109.766,112.031]]
+		}]
+	}, {
+		coords:      [108.828,105.656], // 1x Bilge Hag (L20) (in _ard_skellig/ard_skellig_02/waterhag_01)
+		name:        "bilgehag",
+		level:       "#20",
+		once:        true,
+		areas: [{
+			name: "monster.spawn",
+			coords: [[109.969,104.688], [109.969,106.125], [108.422,106.125], [108.422,104.703]]
+		}]
+	}, {
+		coords:      [119.672,113.078], // 1x Forktail (L18) (in _ard_skellig/ard_skellig_02/basalisk_01)
+		name:        "forktail",
+		level:       "#18",
+		after:       "event.siren",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[121.250,111.453], [120.500,114.906], [118.453,114.906], [118.453,111.453]]
+		}]
+	}, {
+		id:          "event.wild",
+		coords:      [116.781,109.047], // 1x Werewolf (L17) (in _ard_skellig/ard_skellig_02/lycan_01)
+		name:        "werewolf",
+		level:       "#17",
+		fromTime:    "#21",
+		toTime:      "#5",
+		once:        true,
+		areas: [{
+			name: "monster.spawn",
+			coords: [[115.859,107.125], [117.844,110.000], [117.297,111.922], [114.609,108.109]]
+		}]
+	}, {
+		coords:      [115.984,108.766], // 7x White Wolf (L15) (in _ard_skellig/ard_skellig_02/lycan_01)
+		name:        "whitewolf",
+		level:       "#15",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[115.859,107.125], [117.844,110.000], [117.297,111.922], [114.609,108.109]]
+		}]
+	}, {
+		coords:      [112.172,104.797], // 1x-2x Drowned Dead (L18) (in _ard_skellig/ard_skellig_02/drowner_01)
+		name:        "drowneddead",
+		level:       "#18",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[112.906,104.094], [112.906,105.391], [111.484,105.391], [111.484,104.094]]
+		}]
+	}, {
+		coords:      [120.578,109.734], // 1x Bear (L16) (in _ard_skellig/ard_skellig_02/bear_02)
+		name:        "bear",
+		level:       "#16",
+		after:       "event.siren",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[121.922,109.000], [121.922,110.656], [119.250,110.656], [119.250,109.000]]
+		}]
+	}, {
+		coords:      [126.234,122.281], // 4x-6x Mucknixer (L15) (in _ard_skellig/ard_skellig_03/drowner_01)
+		name:        "mucknixer",
+		level:       "#15",
+		cleared:     "blacksmith_pid",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[127.625,121.781], [127.625,124.422], [125.344,124.422], [125.344,121.781]]
+		}]
+	}, {
+		coords:      [135.141,125.563], // 1x Water Hag (L8) (in _ard_skellig/ard_skellig_03/drowner_03)
+		name:        "waterhag",
+		level:       "#8",
+		once:        true,
+		after:       "mainquest.skellige",
+		notDuring:   "sidequest.gambit", // Only disabled when doing Cerys' path.
+		cleared:     "sirenNest",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[136.969,123.906], [134.078,129.063], [131.672,127.688], [134.266,122.594]]
+		}]
+	}, {
+		coords:      [134.016,127.625], // 4x-6x Drowner (L4), 4x-6x Drowner (L9) (in _ard_skellig/ard_skellig_03/drowner_03)
+		name:        "drowner",
+		level:       "#4 & 9",
+		after:       "mainquest.skellige",
+		notDuring:   "sidequest.gambit", // Only disabled when doing Cerys' path.
+		cleared:     "sirenNest",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[136.969,123.906], [134.078,129.063], [131.672,127.688], [134.266,122.594]]
+		}]
+	}, {
+		coords:      [126.625,117.188], // 5x-7x Ekhidna (L19) (in _ard_skellig/ard_skellig_03/siren_01)
+		name:        "ekhidna",
+		level:       "#19",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[128.375,114.703], [128.375,120.531], [125.297,120.531], [125.297,114.703]]
+		}]
+	}, {
+		coords:      [122.781,124.031], // 2x Bear (L12) (in _ard_skellig/ard_skellig_03/bear_01)
+		name:        "bear",
+		level:       "#12",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[123.203,122.125], [123.531,125.734], [122.172,125.969], [122.313,122.438]]
+		}]
+	}, {
+		coords:      [123.828,115.422], // 7x White Wolf (L15) (in _ard_skellig/ard_skellig_03/wolf_01)
+		name:        "whitewolf",
+		level:       "#15",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[124.984,114.188], [124.984,116.781], [122.719,116.781], [122.719,114.188]]
+		}]
+	}, {
+		coords:      [133.945,130.828], // 1x Rabid rock troll (L10) (in _ard_skellig/ard_skellig_03/troll_01)
+		name:        "rabidrocktroll",
+		level:       "#10",
+		once:        true,
+		cleared:     "mucknixerNest",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[134.344,130.469], [134.344,131.461], [133.234,131.461], [133.234,130.469]]
+		}]
+	}, {
+		coords:      [107.297,128.828], // 6x-8x Nekker (L12) (in _ard_skellig/ard_skellig_04/nekker_group_01)
+		name:        "nekker",
+		level:       "#12",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[108.156,129.016], [107.203,129.703], [106.391,128.766], [107.375,127.906]]
+		}]
+	}, {
+		disabled:    true, // Broken, because they used the wrong spawn point tags.
+		coords:      [108.742,127.961], // 3x-4x Nekker (L16) (in _ard_skellig/ard_skellig_04/nekker_group_02)
+		name:        "nekker",
+		level:       "#16",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[109.266,127.305], [109.266,128.523], [108.172,128.523], [108.172,127.305]]
+		}]
+	}, {
+		coords:      [107.633,126.023], // 6x-8x Nekker (L12) (in _ard_skellig/ard_skellig_04/nekker_group_03)
+		name:        "nekker",
+		level:       "#12",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[108.484,125.953], [108.047,126.758], [107.031,126.305], [107.469,125.422]]
+		}]
+	}, {
+		coords:      [120.875,121.359], // 7x White Wolf (L15) (in _ard_skellig/ard_skellig_04/wolf_group_02)
+		name:        "whitewolf",
+		level:       "#15",
+		after:       "contract.heart",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[122.141,119.000], [122.141,124.000], [119.703,124.000], [119.703,119.000]]
+		}]
+	}, {
+		coords:      [116.797,122.063], // 7x White Wolf (L15) (in _ard_skellig/ard_skellig_04/wolf_group_03)
+		name:        "whitewolf",
+		level:       "#15",
+		after:       "contract.heart",
+		notDuring:   "sidequest.gambit", // Only disabled when doing Hjalmar's path.
+		areas: [{
+			name: "monster.spawn",
+			coords: [[118.063,120.141], [118.063,124.172], [115.547,124.172], [115.547,120.141]]
+		}]
+	}, {
+		coords:      [113.344,122.656], // 7x White Wolf (L15) (in _ard_skellig/ard_skellig_04/wolf_group_04)
+		name:        "whitewolf",
+		level:       "#15",
+		after:       "contract.heart",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[115.000,121.219], [115.000,123.859], [112.172,123.859], [112.172,121.219]]
+		}]
+	}, {
+		coords:      [112.047,118.531], // 7x White Wolf (L15) (in _ard_skellig/ard_skellig_04/wolf_group_05)
+		name:        "whitewolf",
+		level:       "#15",
+		after:       "contract.heart",
+		notDuring:   "sidequest.gambit", // Only disabled when doing Hjalmar's path.
+		areas: [{
+			name: "monster.spawn",
+			coords: [[114.453,119.984], [112.859,121.141], [110.766,118.313], [112.641,117.078]]
+		}]
+	}, {
+		coords:      [114.688,125.000], // 1x Bear (L16) (in _ard_skellig/ard_skellig_04/bear_group_01)
+		name:        "bear",
+		level:       "#16",
+		cleared:     "guardedEkhidna",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[115.109,124.445], [115.109,125.430], [114.078,125.430], [114.078,124.445]]
+		}]
+	}, {
+		coords:      [110.891,124.367], // 1x Cockatrice (L20) (in _ard_skellig/ard_skellig_04/cockatrice_group_01)
+		name:        "cockatrice",
+		level:       "#20",
+		notDuring:   "sidequest.gambit", // Only disabled when doing Hjalmar's path.
+		areas: [{
+			name: "monster.spawn",
+			coords: [[111.773,123.633], [111.773,125.383], [109.844,125.383], [109.844,123.633]]
+		}]
+	}, {
+		coords:      [110.180,127.656], // 1x Werewolf (L32) (in _ard_skellig/ard_skellig_04/lycan_01)
+		name:        "werewolf",
+		level:       "#32",
+		fromTime:    "#21",
+		toTime:      "#5",
+		once:        true,
+		areas: [{
+			name: "monster.spawn",
+			coords: [[111.180,127.531], [110.594,128.633], [109.430,128.008], [110.117,126.875]]
+		}]
+	}, {
+		coords:      [119.563,126.828], // 4x-6x Endrega Drone (L20) (in _ard_skellig/ard_skellig_04/endriagas_group1)
+		name:        "endrega",
+		level:       "#20",
+		after:       "contract.heart",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[120.547,124.578], [121.891,125.844], [121.891,128.344], [120.016,128.813],
+			        [117.297,128.609], [117.844,125.219]]
+		}]
+	}, {
+		coords:      [116.563,126.891], // 1x Wyvern (L14) (in _ard_skellig/ard_skellig_04/wyvern_group1)
+		name:        "wyvern",
+		level:       "#14",
+		after:       "contract.heart",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[117.078,127.266], [116.914,127.656], [115.805,127.898], [116.250,125.953], [116.930,126.141]]
+		}]
+	}, {
+		coords:      [98.750,111.203],  // 1x Bear (L12) (in _ard_skellig/ard_skellig_05/bear_group1)
+		name:        "bear",
+		level:       "#12",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[99.203,110.094], [99.547,112.203], [98.547,113.688], [96.375,111.594], [98.000,110.391]]
+		}]
+	}, {
+		coords:      [105.625,106.672], // 1x Bear (L12) (in _ard_skellig/ard_skellig_05/bear_group2)
+		name:        "bear",
+		level:       "#12",
+		cleared:     "guardedCyclops",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[106.125,104.422], [108.203,105.984], [105.984,109.297], [103.844,107.703]]
+		}]
+	}, {
+		coords:      [103.094,114.266], // 4x-5x Endrega Worker (L9), 3x-4x Endrega Warrior (L11) (in _ard_skellig/ard_skellig_05/endriaga_group1)
+		name:        "endrega",
+		level:       "#9 & 11",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[104.547,113.047], [104.953,114.047], [102.625,115.938], [100.891,114.125]]
+		}]
+	}, {
+		coords:      [103.063,110.594], // 7x White Wolf (L15) (in _ard_skellig/ard_skellig_05/wolves_group1)
+		name:        "whitewolf",
+		level:       "#15",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[103.844,108.594], [105.313,110.297], [102.906,112.172], [101.359,110.359]]
+		}]
+	}, {
+		coords:      [100.828,111.578], // 7x White Wolf (L15) (in _ard_skellig/ard_skellig_05/wolves_group2)
+		name:        "whitewolf",
+		level:       "#15",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[101.031,110.297], [102.078,112.234], [100.063,112.625], [100.016,110.328]]
+		}]
+	}, {
+		coords:      [86.797,129.438],  // 1x Rabid rock troll (L16) (in _ard_skellig/ard_skellig_06/troll_group1)
+		name:        "rabidrocktroll",
+		level:       "#16",
+		once:        true,
+		areas: [{
+			name: "monster.spawn",
+			coords: [[87.844,129.016], [87.219,130.594], [85.688,129.922], [86.406,128.328]]
+		}]
+	}, {
+		coords:      [84.875,132.047],  // 7x White Wolf (L15) (in _ard_skellig/ard_skellig_06/wolves_group1)
+		name:        "whitewolf",
+		level:       "#15",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[86.344,131.281], [84.891,134.141], [82.547,132.922], [84.031,130.266]]
+		}]
+	}, {
+		coords:      [88.109,121.703],  // 1x Armored Arachas (L23) (in _ard_skellig/ard_skellig_06/arachas_group1)
+		name:        "armoredarachas",
+		level:       "#23",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[87.047,119.656], [89.531,120.891], [88.813,123.000], [87.547,123.484], [86.156,122.656],
+			        [87.000,121.688]]
+		}]
+	}, {
+		coords:      [86.359,124.000],  // 2x-3x Endrega Drone (L20) (in _ard_skellig/ard_skellig_06/endriagas_group1)
+		name:        "endrega",
+		level:       "#20",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[85.875,122.547], [87.641,122.984], [87.047,125.406], [85.172,124.875]]
+		}]
+	}, {
+		coords:      [85.766,126.391],  // 2x-3x Endrega Drone (L20) (in _ard_skellig/ard_skellig_06/endriagas_group2)
+		name:        "endrega",
+		level:       "#20",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[86.563,125.719], [86.688,126.984], [84.906,127.156], [84.859,125.766]]
+		}]
+	}, {
+		coords:      [83.016,144.156],  // 7x White Wolf (L15) (in _ard_skellig/ard_skellig_07/wolves_group1)
+		name:        "whitewolf",
+		level:       "#15",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[83.641,143.086], [83.641,145.438], [81.734,145.438], [81.734,143.086]]
+		}]
+	}, {
+		coords:      [81.602,143.703],  // 2x-3x Wraith (L23) (in _ard_skellig/ard_skellig_07/wraiths_group1)
+		name:        "wraith",
+		level:       "#23",
+		fromTime:    "#21",
+		toTime:      "#5",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[81.945,143.313], [81.945,144.164], [81.211,144.164], [81.211,143.313]]
+		}]
+	}, {
+		coords:      [79.070,142.516],  // 4x-6x Mucknixer (L15) (in _ard_skellig/ard_skellig_07/drowners_group1)
+		name:        "mucknixer",
+		level:       "#15",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[79.625,141.406], [79.625,144.148], [78.094,144.148], [78.094,141.406]]
+		}]
+	}, {
+		coords:      [78.359,145.523],  // 1x Bear (L16) (in _ard_skellig/ard_skellig_07/bear_group1)
+		name:        "bear",
+		level:       "#16",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[79.039,145.219], [79.039,146.164], [78.219,146.164], [78.219,145.219]]
+		}]
+	}, {
+		coords:      [80.883,146.563],  // 2x-3x Endrega Drone (L20) (in _ard_skellig/ard_skellig_07/bandit_camp1)
+		name:        "endrega",
+		level:       "#20",
+		cleared:     "guardedLighthouse",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[82.352,145.695], [81.820,147.406], [80.016,147.016], [80.469,145.281]]
+		}]
+	}, {
+		coords:      [80.789,139.172],  // 7x White Wolf (L15) (in _ard_skellig/ard_skellig_07/wolves_group2)
+		name:        "whitewolf",
+		level:       "#15",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[81.773,138.250], [81.773,140.320], [79.664,140.320], [79.664,138.250]]
+		}]
+	}, {
+		coords:      [81.578,141.836],  // 1x Forktail (L30) (in _ard_skellig/ard_skellig_07/forktail_group1)
+		name:        "forktail",
+		level:       "#30",
+		once:        true,
+		areas: [{
+			name: "monster.spawn",
+			coords: [[81.523,140.664], [82.672,141.297], [81.594,143.188], [80.508,142.563]]
+		}]
+	}, {
+		coords:      [90.375,139.641],  // 7x White Wolf (L15) (in _ard_skellig/ard_skellig_08/wolves_group1)
+		name:        "whitewolf",
+		level:       "#15",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[92.344,140.188], [91.750,141.375], [89.547,141.234], [88.422,138.375], [90.516,138.141]]
+		}]
+	}, {
+		coords:      [94.156,142.828],  // 5x-7x Ekhidna (L19) (in _ard_skellig/ard_skellig_08/sirens_group1)
+		name:        "ekhidna",
+		level:       "#19",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[94.875,142.156], [94.875,143.688], [93.453,143.688], [93.453,142.156]]
+		}]
+	}, {
+		coords:      [98.164,154.688],  // 4x-6x Drowned Dead (L18) (in _ard_skellig/ard_skellig_08/drowners_group1)
+		name:        "drowneddead",
+		level:       "#18",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[98.477,154.117], [98.977,154.344], [98.703,155.664], [98.094,155.664], [97.914,154.250]]
+		}]
+	}, {
+		disabled:    true, // Broken, because the abandoned site/nest fails to enable it.
+		coords:      [99.359,147.188],  // 6x-8x Nekker (L12) (in _ard_skellig/ard_skellig_08/nekkers_group1)
+		name:        "nekker",
+		level:       "#12",
+		cleared:     "abandonedBurnedTavernNest",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[100.188,146.219], [100.188,148.203], [98.500,148.203], [98.500,146.219]]
+		}]
+	}, {
+		coords:      [100.559,149.750], // 2x-3x Wraith (L20) (in _ard_skellig/ard_skellig_08/wraiths_group1)
+		name:        "wraith",
+		level:       "#20",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[100.488,149.477], [100.816,149.691], [100.598,150.027], [100.266,149.844]]
+		}]
+	}, {
+		coords:      [95.172,139.594],  // 7x White Wolf (L15) (in _ard_skellig/ard_skellig_09/wolf_01)
+		name:        "whitewolf",
+		level:       "#15",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[94.336,138.477], [96.438,139.438], [96.508,140.977], [93.680,139.570]]
+		}]
+	}, {
+		coords:      [98.070,137.242],  // 2x Bear (L12) (in _ard_skellig/ard_skellig_09/bear_01)
+		name:        "bear",
+		level:       "#12",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[98.648,136.094], [98.648,138.422], [97.086,138.227], [97.766,136.094]]
+		}]
+	}, {
+		coords:      [101.680,134.211], // 6x-8x Harpy (L13) (in _ard_skellig/ard_skellig_09/harpies_02)
+		name:        "harpy",
+		level:       "#13",
+		notDuring:   "sidequest.blade",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[102.656,133.570], [101.664,135.875], [100.781,134.492], [101.094,133.531], [101.828,133.242]]
+		}]
+	}, {
+		disabled:    true, // Gets disabled when harpyNest gets cleared, so we count it as part of the nest.
+		coords:      [99.063,134.016],  // 6x-8x Harpy (L13) (in _ard_skellig/ard_skellig_09/harpies_01)
+		name:        "harpy",
+		level:       "#13",
+		notDuring:   "sidequest.blade",
+		uncleared:   "harpyNest",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[99.984,133.703], [100.188,134.227], [99.953,134.727], [99.063,135.031], [98.680,134.516],
+			        [98.773,133.758]]
+		}]
+	}, {
+		coords:      [110.484,135.875], // 7x White Wolf (L15) (in _ard_skellig/ard_skellig_10/white_wolf_01)
+		name:        "whitewolf",
+		level:       "#15",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[109.250,137.625], [108.516,134.922], [113.625,134.875]]
+		}]
+	}, {
+		coords:      [117.094,139.703], // 1x Bear (L12) (in _ard_skellig/ard_skellig_10/bear_01)
+		name:        "bear",
+		level:       "#12",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[118.203,139.500], [117.719,139.813], [116.984,140.047], [116.250,139.797], [116.500,139.500]]
+		}]
+	}, {
+		coords:      [117.461,132.891], // 1x Warg (L8), 6x Wolf (L5) (in _ard_skellig/ard_skellig_10/wolf_01)
+		name:        "wolf",
+		level:       "#5 & 8",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[118.094,134.336], [115.547,133.250], [116.703,131.945], [117.945,131.805], [118.742,132.391]]
+		}]
+	}, {
+		coords:      [120.156,136.438], // 1x Warg (L8), 6x Wolf (L5) (in _ard_skellig/ard_skellig_10/wolf_02)
+		name:        "wolf",
+		level:       "#5 & 8",
+		after:       ["contract.heart", "contract.missing"],
+		areas: [{
+			name: "monster.spawn",
+			coords: [[121.281,134.609], [121.094,136.844], [119.047,138.234], [118.328,138.047], [119.656,135.266]]
+		}]
+	}, {
+		coords:      [109.969,140.453], // 1x Cyclops (L21) (in _ard_skellig/ard_skellig_10/cyclop_group1)
+		name:        "cyclops",
+		level:       "#21",
+		once:        true,
+		after:       "contract.dragon",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[110.688,137.922], [113.781,141.781], [107.906,142.750], [106.953,139.625]]
+		}]
+	}, {
+		coords:      [120.844,139.492], // 4x-6x Devourer (L13) (in _ard_skellig/ard_skellig_10/rotfiends_group1)
+		name:        "devourer",
+		level:       "#13",
+		after:       "contract.missing",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[120.242,138.422], [121.703,138.289], [122.031,139.375], [121.578,140.422], [119.148,139.836]]
+		}]
+	}, {
+		coords:      [120.023,140.945], // 1x Earth Elemental (L27) (in _ard_skellig/ard_skellig_10/elemental_group1)
+		name:        "earthelemental",
+		level:       "#27",
+		once:        true,
+		after:       "contract.missing",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[120.641,140.555], [120.766,141.586], [120.180,141.617], [119.648,141.289], [119.547,140.836],
+			        [119.742,140.516]]
+		}]
+	}, {
+		coords:      [139.531,126.359], // 7x White Wolf (L15) (in _ard_skellig/ard_skellig_11/wolves_group1)
+		name:        "whitewolf",
+		level:       "#15",
+		notDuring:   "sidequest.gambit", // Only disabled when doing Cerys' path.
+		areas: [{
+			name: "monster.spawn",
+			coords: [[141.047,127.266], [138.719,128.391], [137.484,125.547], [140.188,124.516]]
+		}]
+	}, {
+		coords:      [138.094,122.531], // 4x-6x Mucknixer (L15) (in _ard_skellig/ard_skellig_11/drowners_group1)
+		name:        "mucknixer",
+		level:       "#15",
+		after:       "contract.muire",
+		notDuring:   "sidequest.gambit", // Only disabled when doing Cerys' path.
+		areas: [{
+			name: "monster.spawn",
+			coords: [[139.344,121.375], [138.359,123.234], [136.984,122.516], [138.016,120.719]]
+		}]
+	}, {
+		coords:      [143.234,119.359], // 4x-6x Mucknixer (L15) (in _ard_skellig/ard_skellig_11/drowners_group2)
+		name:        "mucknixer",
+		level:       "#15",
+		after:       "contract.muire",
+		notDuring:   "sidequest.gambit", // Only disabled when doing Cerys' path.
+		areas: [{
+			name: "monster.spawn",
+			coords: [[144.172,119.547], [142.781,120.734], [141.641,119.406], [143.125,118.328]]
+		}]
+	}, {
+		coords:      [122.695,136.891], // 1x Forktail (L18) (in _ard_skellig/ard_skellig_12/forktail)
+		name:        "forktail",
+		level:       "#18",
+		after:       "contract.missing",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[123.680,135.961], [123.891,137.875], [121.914,138.047], [121.797,136.180]]
+		}]
+	}, {
+		disabled:    true, // Broken, because Fayrlund races enable it only when loosing a race. Wolves will be enabled then for only one single second, then get disabled again.
+		coords:      [123.688,133.813], // 7x White Wolf (L15) (in _ard_skellig/ard_skellig_12/wolf_01)
+		name:        "whitewolf",
+		level:       "#15",
+		after:       "sidequest.ps_fayrlund",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[124.609,132.563], [124.609,135.391], [122.656,135.391], [122.656,132.563]]
+		}]
+	}, {
+		coords:      [134.906,143.797], // 6x-8x Nekker (L12) (in _ard_skellig/ard_skellig_12/nekker_01)
+		name:        "nekker",
+		level:       "#12",
+		notDuring:   "sidequest.blade",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[133.063,142.594], [134.750,142.906], [136.563,142.891], [136.984,143.047],
+			        [137.063,144.484], [135.578,145.406], [134.031,144.891], [132.203,143.750],
+			        [132.453,143.156]]
+		}]
+	}, {
+		coords:      [140.906,131.375], // 1x Rabid rock troll (L10) (in _ard_skellig/ard_skellig_12/troll_01)
+		name:        "rabidrocktroll",
+		level:       "#10",
+		once:        true,
+		after:       "sidequest.disturbed",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[140.750,130.297], [142.500,132.266], [141.328,133.047], [139.672,130.969]]
+		}]
+	}, {
+		coords:      [126.859,143.781], // 2x-3x Endrega Drone (L20) (in _ard_skellig/ard_skellig_12/endriga_01)
+		name:        "endrega",
+		level:       "#20",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[128.172,143.750], [126.594,145.297], [124.047,141.672], [124.625,140.828], [126.188,140.953]]
+		}]
+	}, {
+		coords:      [126.281,142.375], // 1x Armored Arachas (L23) (in _ard_skellig/ard_skellig_12/endriga_01b)
+		name:        "armoredarachas",
+		level:       "#23",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[127.656,143.156], [126.547,144.078], [125.016,141.750], [126.297,141.203]]
+		}]
+	}, {
+		coords:      [137.656,146.813], // 2x Bear (L12) (in _ard_skellig/ard_skellig_12/bear_01)
+		name:        "bear",
+		level:       "#12",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[138.750,144.531], [140.094,146.906], [136.813,148.984], [135.781,147.266]]
+		}]
+	}, {
+		coords:      [138.031,136.344], // 1x Bear (L12) (in _ard_skellig/ard_skellig_12/bear_02)
+		name:        "bear",
+		level:       "#12",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[138.328,133.391], [139.844,138.703], [137.875,139.500], [136.313,133.922]]
+		}]
+	}, {
+		coords:      [140.281,142.031], // 1x Cyclops (L21) (in _ard_skellig/ard_skellig_12/cyclops_01)
+		name:        "cyclops",
+		level:       "#21",
+		once:        true,
+		areas: [{
+			name: "monster.spawn",
+			coords: [[141.563,141.359], [141.797,142.844], [139.453,143.672], [139.188,141.406]]
+		}]
+	}, {
+		coords:      [123.797,139.391], // 1x Cyclops (L21) (in _ard_skellig/ard_skellig_12/cyclops_02)
+		name:        "cyclops",
+		level:       "#21",
+		once:        true,
+		after:       "contract.missing",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[125.703,139.984], [122.641,140.875], [122.391,138.531], [124.547,138.250]]
+		}]
+	}, {
+		coords:      [129.297,141.016], // 6x-8x Nekker (L12) (in _ard_skellig/ard_skellig_12/nekker_02)
+		name:        "nekker",
+		level:       "#12",
+		cleared:     "deadGryphonCamp",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[131.656,142.281], [129.031,142.547], [128.141,141.672], [127.594,140.156], [129.406,138.984]]
+		}]
+	}, {
+		disabled:    true, // Broken, because Kaer Trolde races never enable it.
+		coords:      [130.883,135.266], // 6x-8x Nekker (L12) (in _ard_skellig/ard_skellig_12/nekker_03)
+		name:        "nekker",
+		level:       "#12",
+		after:       "sidequest.ps_trolde",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[130.945,134.547], [131.703,134.859], [131.445,135.484], [130.813,135.883],
+			        [130.164,135.789], [130.234,135.313]]
+		}]
+	}, {
+		coords:      [136.953,127.516], // 6x-8x Harpy (L13) (in _ard_skellig/ard_skellig_12/harpy_group1)
+		name:        "harpy",
+		level:       "#13",
+		notDuring:   "sidequest.gambit", // Only disabled when doing Cerys' path.
+		cleared:     "guardedWyvern",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[138.203,126.641], [138.203,128.906], [135.188,128.906], [135.188,127.922], [135.984,126.641]]
+		}]
+	}, {
+		coords:      [142.406,143.875], // 7x White Wolf (L15) (in _ard_skellig/ard_skellig_13/wolves_group1)
+		name:        "whitewolf",
+		level:       "#15",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[143.109,142.672], [144.125,144.859], [141.797,145.281], [140.781,143.234]]
+		}]
+	}, {
+		coords:      [149.625,146.125], // 4x-6x Endrega Drone (L20) (in _ard_skellig/ard_skellig_13/endriagas_group1)
+		name:        "endrega",
+		level:       "#20",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[149.828,144.250], [150.813,144.250], [151.453,148.250], [149.156,147.797], [147.625,146.172]]
+		}]
+	}, {
+		coords:      [155.422,137.547], // 6x-8x Harpy (L19) (in _ard_skellig/ard_skellig_13/harpy_group2)
+		name:        "harpy",
+		level:       "#19",
+		cleared:     "guardedIceElemental",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[156.188,136.391], [157.813,139.516], [156.063,141.703], [155.281,141.828], [153.375,137.703]]
+		}]
+	}, {
+		coords:      [143.063,146.750], // 1x Cyclops (L21) (in _ard_skellig/ard_skellig_13/cyclop_group1)
+		name:        "cyclops",
+		level:       "#21",
+		once:        true,
+		areas: [{
+			name: "monster.spawn",
+			coords: [[141.656,146.281], [142.953,145.750], [144.266,145.734], [144.703,146.938], [142.172,147.938]]
+		}]
+	}, {
+		coords:      [145.719,133.516], // 6x-8x Harpy (L19) (in _ard_skellig/ard_skellig_13/harpy_group3)
+		name:        "harpy",
+		level:       "#19",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[143.859,133.453], [146.391,131.703], [147.609,133.484], [145.203,135.203]]
+		}]
+	}, {
+		coords:      [150.813,142.563], // 2x-3x Wraith (L23) (in _ard_skellig/ard_skellig_13/wraiths_group1)
+		name:        "wraith",
+		level:       "#23",
+		fromTime:    "#21",
+		toTime:      "#5",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[151.000,141.922], [151.844,142.875], [150.609,143.750], [149.922,142.672]]
+		}]
+	}, {
+		coords:      [144.078,141.391], // 5x-6x Nekker (L18) (in _ard_skellig/ard_skellig_13/nekker_group1)
+		name:        "nekker",
+		level:       "#18",
+		underground: true,
+		entrances:   "miners_cave",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[144.938,140.641], [144.938,142.391], [143.234,142.391], [143.234,140.641]]
+		}]
+	}, {
+		coords:      [150.313,160.844], // 7x White Wolf (L15) (in _ard_skellig/ard_skellig_14/wolf_group1)
+		name:        "whitewolf",
+		level:       "#15",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[151.891,161.422], [149.313,162.469], [148.500,160.266], [151.219,159.328]]
+		}]
+	}, {
+		coords:      [152.906,151.563], // 2x-3x Endrega Drone (L20) (in _ard_skellig/ard_skellig_14/endriagas_group1)
+		name:        "endrega",
+		level:       "#20",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[154.078,154.156], [152.844,154.875], [152.453,153.109], [151.391,150.031],
+			        [152.828,150.016], [154.234,150.563], [153.438,152.609]]
+		}]
+	}, {
+		coords:      [146.828,147.906], // 2x-3x Endrega Drone (L20) (in _ard_skellig/ard_skellig_14/endriagas_group2)
+		name:        "endrega",
+		level:       "#20",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[146.781,146.203], [148.813,148.203], [149.234,149.500], [146.203,148.859], [144.859,147.828]]
+		}]
+	}, {
+		coords:      [147.375,152.922], // 6x-8x Harpy (L13), 2x-3x Erynia (L13) (in _ard_skellig/ard_skellig_14/harpy_group1)
+		name:        "erynia",
+		level:       "#13",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[148.594,151.500], [149.172,154.047], [146.234,154.703], [145.625,151.734]]
+		}]
+	}, {
+		coords:      [148.500,156.953], // 6x-8x Harpy (L13) (in _ard_skellig/ard_skellig_14/harpy_group2)
+		name:        "harpy",
+		level:       "#13",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[149.438,155.750], [150.234,158.000], [146.641,159.328], [145.781,156.969]]
+		}]
+	}, {
+		coords:      [149.875,163.875], // 2x-3x Wraith (L16) (in _ard_skellig/ard_skellig_14/wraiths_group1)
+		name:        "wraith",
+		level:       "#16",
+		fromTime:    "#21",
+		toTime:      "#5",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[150.688,162.891], [151.516,164.813], [149.156,165.813], [148.281,163.703]]
+		}]
+	}, {
+		coords:      [156.766,162.734], // 2x-3x Wraith (L23) (in _ard_skellig/ard_skellig_14/wraiths_group2)
+		name:        "wraith",
+		level:       "#23",
+		fromTime:    "#21",
+		toTime:      "#5",
+		cleared:     "giantsFootCamp",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[157.609,161.906], [157.859,163.578], [155.609,163.781], [155.344,162.094]]
+		}]
+	}, {
+		coords:      [125.313,159.969], // 7x White Wolf (L15) (in _ard_skellig/ard_skellig_15/wolves_group1)
+		name:        "whitewolf",
+		level:       "#15",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[126.453,159.281], [126.594,162.266], [124.891,161.922], [123.953,160.453], [124.172,158.047],
+			        [125.266,157.594]]
+		}]
+	}, {
+		coords:      [130.297,156.250], // 4x-6x Endrega Drone (L20) (in _ard_skellig/ard_skellig_15/endriagas_group1)
+		name:        "endrega",
+		level:       "#20",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[132.672,157.688], [128.891,159.328], [127.453,154.953], [131.391,153.547]]
+		}]
+	}, {
+		coords:      [137.500,152.734], // 6x-8x Harpy (L19) (in _ard_skellig/ard_skellig_15/harpy_group1)
+		name:        "harpy",
+		level:       "#19",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[139.000,151.797], [138.516,154.203], [136.094,153.641], [136.578,151.000]]
+		}]
+	}, {
+		coords:      [134.063,152.438], // 6x-8x Harpy (L19) (in _ard_skellig/ard_skellig_15/harpy_group2)
+		name:        "harpy",
+		level:       "#19",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[135.516,151.359], [135.313,153.844], [132.688,153.453], [132.906,150.906]]
+		}]
+	}, {
+		coords:      [139.078,149.547], // 6x-8x Harpy (L19) (in _ard_skellig/ard_skellig_15/harpy_group3)
+		name:        "harpy",
+		level:       "#19",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[140.844,149.969], [138.703,151.078], [137.422,149.156], [139.516,148.047]]
+		}]
+	}, {
+		coords:      [140.906,154.594], // 1x Wyvern (L14) (in _ard_skellig/ard_skellig_15/wyverns_group1)
+		name:        "wyvern",
+		level:       "#14",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[141.922,153.906], [141.641,155.703], [139.734,155.328], [140.094,153.422]]
+		}]
+	}, {
+		coords:      [131.734,160.406], // 2x-3x Endrega Drone (L20) (in _ard_skellig/ard_skellig_15/endriagas_group2)
+		name:        "endrega",
+		level:       "#20",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[133.109,159.484], [132.547,161.953], [130.781,161.859], [129.438,161.016], [129.625,158.391]]
+		}]
+	}, {
+		coords:      [130.578,160.094], // 1x Venomous Arachas (L31) (in _ard_skellig/ard_skellig_15/endriagas_group2)
+		name:        "venomousarachas",
+		level:       "#31",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[133.109,159.484], [132.547,161.953], [130.781,161.859], [129.438,161.016], [129.625,158.391]]
+		}]
+	}, {
+		coords:      [115.922,154.414], // 7x White Wolf (L15) (in _ard_skellig/ard_skellig_16/wolves_group1)
+		name:        "whitewolf",
+		level:       "#15",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[117.313,153.555], [117.219,155.398], [114.516,155.289], [114.625,153.453]]
+		}]
+	}, {
+		coords:      [120.516,156.406], // 7x White Wolf (L15) (in _ard_skellig/ard_skellig_16/wolves_group2)
+		name:        "whitewolf",
+		level:       "#15",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[123.234,156.953], [121.891,158.563], [117.625,156.031], [118.828,154.078]]
+		}]
+	}, {
+		coords:      [113.281,155.391], // 7x White Wolf (L15) (in _ard_skellig/ard_skellig_16/wolves_group3)
+		name:        "whitewolf",
+		level:       "#15",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[114.844,155.969], [113.422,157.109], [111.609,154.813], [113.219,153.531]]
+		}]
+	}, {
+		coords:      [116.281,151.609], // 7x White Wolf (L15) (in _ard_skellig/ard_skellig_16/wolves_group4)
+		name:        "whitewolf",
+		level:       "#15",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[117.203,150.391], [117.203,153.094], [115.422,153.094], [115.422,150.391]]
+		}]
+	}, {
+		coords:      [119.500,152.141], // 1x Bear (L16) (in _ard_skellig/ard_skellig_16/bear_group1)
+		name:        "bear",
+		level:       "#16",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[119.344,153.031], [118.500,151.641], [119.609,151.000], [120.391,152.516]]
+		}]
+	}, {
+		coords:      [122.078,152.219], // 1x Bear (L16) (in _ard_skellig/ard_skellig_16/bear_group2)
+		name:        "bear",
+		level:       "#16",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[122.141,151.125], [123.125,152.063], [122.063,153.375], [120.922,152.297]]
+		}]
+	}, {
+		coords:      [107.078,148.750], // 1x Bear (L16) (in _ard_skellig/ard_skellig_16/bear_group3)
+		name:        "bear",
+		level:       "#16",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[108.000,148.953], [106.984,149.797], [106.188,148.578], [106.922,147.922]]
+		}]
+	}, {
+		coords:      [115.922,148.469], // 1x Wyvern (L14) (in _ard_skellig/ard_skellig_16/wyverns_group1)
+		name:        "wyvern",
+		level:       "#14",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[116.719,149.563], [114.750,149.234], [115.000,147.438], [116.922,147.750]]
+		}]
+	}, {
+		coords:      [111.281,152.203], // 1x Wyvern (L14) (in _ard_skellig/ard_skellig_16/wyverns_group2)
+		name:        "wyvern",
+		level:       "#14",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[112.703,152.781], [111.016,153.734], [109.750,151.750], [111.578,150.688]]
+		}]
+	}, {
+		coords:      [124.016,150.375], // 4x-6x Mucknixer (L15) (in _ard_skellig/ard_skellig_16/drowners_group1)
+		name:        "mucknixer",
+		level:       "#15",
+		after:       "treasurehunt.praised",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[124.781,150.063], [124.594,151.266], [122.969,151.063], [123.063,148.875]]
+		}]
+	}, {
+		coords:      [114.094,145.266], // 6x-8x Nekker (L12) (in _ard_skellig/ard_skellig_16/nekkers_group1)
+		name:        "nekker",
+		level:       "#12",
+		after:       "event.woe",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[115.203,146.016], [113.188,146.391], [112.750,144.500], [114.891,144.203]]
+		}]
+	}, {
+		coords:      [117.453,146.813], // 6x-8x Nekker (L12) (in _ard_skellig/ard_skellig_16/nekkers_group2)
+		name:        "nekker",
+		level:       "#12",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[116.375,147.453], [116.531,145.688], [118.563,146.000], [118.406,147.781]]
+		}]
+	}, {
+		coords:      [110.281,147.516], // 6x-8x Nekker (L12) (in _ard_skellig/ard_skellig_16/nekkers_group3)
+		name:        "nekker",
+		level:       "#12",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[110.438,146.188], [111.625,147.641], [110.141,148.906], [108.875,147.156]]
+		}]
+	}, {
+		coords:      [109.063,149.063], // 3x-4x Nekker (L12) (in _ard_skellig/ard_skellig_16/nekkers_group4)
+		name:        "nekker",
+		level:       "#12",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[110.406,149.422], [108.984,150.563], [107.703,148.750], [109.094,147.594]]
+		}]
+	}, {
+		coords:      [107.891,147.281], // 6x-8x Nekker (L12) (in _ard_skellig/ard_skellig_16/nekkers_group5)
+		name:        "nekker",
+		level:       "#12",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[108.984,147.500], [107.703,148.578], [106.547,147.047], [108.078,145.984]]
+		}]
+	}, {
+		coords:      [104.906,149.172], // 6x-8x Nekker (L12) (in _ard_skellig/ard_skellig_16/nekkers_group6)
+		name:        "nekker",
+		level:       "#12",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[105.828,147.203], [105.828,150.531], [103.797,150.531], [103.797,147.203]]
+		}]
+	}, {
+		coords:      [109.828,154.859], // 5x-6x Nekker (L18) (in _ard_skellig/ard_skellig_16/nekkers_group2_aard_skellig)
+		name:        "nekker",
+		level:       "#18",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[110.406,154.172], [110.406,155.703], [109.125,155.703], [109.125,154.172]]
+		}]
+	}, {
+		coords:      [119.563,168.297], // 5x-7x Ekhidna (L19) (in _ard_skellig/ard_skellig_17/sirens_group1)
+		name:        "ekhidna",
+		level:       "#19",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[120.516,166.516], [121.828,168.438], [118.688,170.281], [117.469,168.234]]
+		}]
+	}, {
+		coords:      [114.297,170.047], // 5x-7x Ekhidna (L19) (in _ard_skellig/ard_skellig_17/sirens_group2)
+		name:        "ekhidna",
+		level:       "#19",
+		after:       "sidequest.taken",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[116.344,168.031], [117.609,171.266], [114.719,172.688], [114.063,172.109], [113.156,169.406]]
+		}]
+	}, {
+		coords:      [117.016,163.141], // 7x White Wolf (L15) (in _ard_skellig/ard_skellig_17/wolves_group1)
+		name:        "whitewolf",
+		level:       "#15",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[118.063,161.547], [118.063,165.016], [115.969,165.016], [115.969,161.547]]
+		}]
+	}, {
+		coords:      [114.797,159.469], // 7x White Wolf (L15) (in _ard_skellig/ard_skellig_17/wolves_group2)
+		name:        "whitewolf",
+		level:       "#15",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[116.344,158.344], [116.688,159.938], [113.469,160.813], [113.000,159.047]]
+		}]
+	}, {
+		coords:      [120.672,161.734], // 1x-2x Tangalore (L19) (in _ard_skellig/ard_skellig_17/foglings_group1)
+		name:        "tangalore",
+		level:       "#19",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[121.641,161.359], [121.391,162.688], [120.219,162.656], [119.672,162.063], [119.750,161.203],
+			        [120.453,160.688], [121.109,160.984]]
+		}]
+	}, {
+		coords:      [122.563,161.906], // 1x-2x Tangalore (L19) (in _ard_skellig/ard_skellig_17/foglings_group2)
+		name:        "tangalore",
+		level:       "#19",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[121.688,162.266], [121.875,160.953], [122.859,161.031], [123.406,161.625], [123.375,162.438],
+			        [122.875,162.844], [122.234,162.766]]
+		}]
+	}, {
+		coords:      [121.484,163.875], // 1x-2x Tangalore (L19) (in _ard_skellig/ard_skellig_17/foglings_group3)
+		name:        "tangalore",
+		level:       "#19",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[122.203,162.906], [122.594,163.875], [122.141,164.703], [121.141,164.984], [120.406,164.641],
+			        [120.375,163.922], [120.797,163.031]]
+		}]
+	}, {
+		coords:      [118.938,160.516], // 1x-2x Tangalore (L19) (in _ard_skellig/ard_skellig_17/foglings_group4)
+		name:        "tangalore",
+		level:       "#19",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[119.938,160.391], [119.438,161.719], [118.422,161.297], [117.953,160.625], [118.219,159.875],
+			        [118.875,159.500], [119.563,159.844]]
+		}]
+	}, {
+		coords:      [145.016,166.406], // 4x-6x Drowned Dead (L18) (in _ard_skellig/ard_skellig_18/drowners_group3)
+		name:        "drowneddead",
+		level:       "#18",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[145.125,165.422], [146.047,166.844], [144.969,167.625], [144.172,166.250]]
+		}]
+	}, {
+		coords:      [142.891,168.813], // 4x-6x Drowned Dead (L18) (in _ard_skellig/ard_skellig_18/drowners_group4)
+		name:        "drowneddead",
+		level:       "#18",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[143.688,168.922], [142.906,170.156], [141.578,169.219], [142.375,167.891]]
+		}]
+	}, {
+		coords:      [124.359,167.516], // 4x-6x Drowned Dead (L18) (in _ard_skellig/ard_skellig_18/drowners_group5)
+		name:        "drowneddead",
+		level:       "#18",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[125.516,167.547], [124.563,168.984], [123.047,167.938], [124.047,166.484]]
+		}]
+	}, {
+		coords:      [136.578,167.172], // 7x White Wolf (L15) (in _ard_skellig/ard_skellig_18/wolves_group2)
+		name:        "whitewolf",
+		level:       "#15",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[137.594,166.453], [137.047,168.266], [135.484,167.906], [136.234,166.109]]
+		}]
+	}, {
+		coords:      [133.016,173.102], // 6x-8x Harpy (L13), 2x-3x Erynia (L13) (in _ard_skellig/ard_skellig_18/harpy_group1)
+		name:        "erynia",
+		level:       "#13",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[132.375,171.758], [134.406,173.031], [133.719,174.383], [131.617,173.273]]
+		}]
+	}, {
+		coords:      [132.234,164.797], // 8x-10x Endrega Warrior (L11) (in _ard_skellig/ard_skellig_18/endriagas_group1)
+		name:        "endrega",
+		level:       "#11",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[134.438,165.219], [132.750,167.344], [129.797,164.422], [131.641,162.500]]
+		}]
+	}, {
+		coords:      [128.703,163.594], // 4x-5x Endrega Warrior (L11) (in _ard_skellig/ard_skellig_18/endriagas_group2)
+		name:        "endrega",
+		level:       "#11",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[130.172,162.266], [130.172,165.109], [127.094,165.000], [127.094,161.922]]
+		}]
+	}, {
+		coords:      [138.172,173.906], // 6x-8x Harpy (L13) (in _ard_skellig/ard_skellig_18/harpy_group2)
+		name:        "harpy",
+		level:       "#13",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[138.953,173.047], [139.063,174.813], [137.313,174.922], [137.125,173.109]]
+		}]
+	}, {
+		coords:      [142.641,165.203], // 1x Bear (L16) (in _ard_skellig/ard_skellig_18/bear_group1)
+		name:        "bear",
+		level:       "#16",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[142.359,164.141], [143.594,164.781], [143.016,166.141], [141.688,165.516]]
+		}]
 	}],
 	// ----------------- Monster Dens -------------------
 	monsterden: [{
@@ -1280,11 +2598,29 @@
 	}],
 	// ----------------- Monster Nests ------------------
 	monsternest: [{
-		coords:      [[193.438,170.609],
-		             [134.516,125.047],
-		             [99.391,134.313],
-		             [133.515,131.078],
-		             [99.328,148.812]]
+		coords:      [193.438,170.609]
+	}, {
+		coords:      [134.516,125.047],  // 3x Siren (L13), 1x Ekhidna (L19) (in ard_skellig/sk14_boats_shoreline)
+		id:          "sirenNest",
+		name:        "siren",
+		level:       "#13 & 19"
+	}, {
+		coords:      [133.515,131.078],  // 5x Mucknixer (L15), 1x Drowned Dead (L18) (in ard_skellig/sk15_sandy_cove)
+		id:          "mucknixerNest",
+		name:        "mucknixer",
+		level:       "#15 & 18"
+	}, {
+		coords:      [99.328,148.812],   // 4x Siren (L13), 1x Ekhidna (L19) (in ard_skellig/sk75_burned_tavern)
+		id:          "abandonedBurnedTavernNest",
+		name:        "ekhidna",
+		level:       "#13 & 19"
+	}, {
+		coords:      [99.391,134.313],   // 4x Harpy (L13), 1x Erynia (L13) (in ard_skellig/sk74_military_lookout)
+		                                 // + 6x-8x Harpy (L13) (in _ard_skellig/ard_skellig_09/harpies_01)
+		id:          "harpyNest",
+		name:        "harpy",
+		level:       "#13",
+		notDuring:   "sidequest.blade"
 	}],
 	// ----------------- Notice Boards ------------------
 	notice: [{
@@ -1590,6 +2926,21 @@
 		extraLabel:  "s:shopkeeper.sjusta.label",
 		sells:       ["clothes", "crafting"],
 		extraDesc:   "s:shopkeeper.barber.desc"
+	}, {
+		coords:      [126.898,139.922],
+		sells:       ["food"], // TODO: Placeholder. Check inventory.
+		cleared:     "deadGryphonCamp",
+		routes: [{
+			name:    "shopkeeper.label",
+			coords:  [[130.156,133.430], [130.156,133.805], [130.023,134.164], [129.758,134.500], [129.648,134.664],
+			         [129.680,135.070], [129.547,135.313], [129.492,135.531], [129.344,135.672], [129.445,135.992],
+			         [129.453,136.359], [129.508,136.813], [129.617,137.031], [129.523,137.148], [129.195,137.477],
+			         [129.008,137.664], [128.898,137.969], [128.828,138.422], [128.508,138.906], [128.289,138.984],
+			         [127.750,138.914], [127.500,139.047], [127.188,139.469], [126.898,139.922], [126.633,139.969],
+			         [126.414,139.750], [126.180,139.461], [125.930,139.250], [125.836,139.148], [125.766,138.586],
+			         [125.719,138.406], [125.547,138.188], [125.047,137.813], [124.898,137.648], [124.828,137.461],
+			         [124.648,137.078], [124.430,136.953], [124.109,136.867], [123.859,136.703]]
+		}]
 	}],
 	// ----------------- Sidequests ---------------------
 	sidequest: [{

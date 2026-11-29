@@ -4612,7 +4612,7 @@
 	}, {
 		coords:      [188.438,87.406],  // 1x Warg (L8), 6x Wolf (L5) (in _homestead/hs_poe_02)
 		name:        "wolf",
-		level:       "#5",
+		level:       "#5 & 8",
 		areas: [{
 			name: "monster.spawn",
 			coords: [[192.297,84.609], [191.688,89.109], [184.688,89.453], [183.891,86.828]]
