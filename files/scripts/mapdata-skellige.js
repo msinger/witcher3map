@@ -70,7 +70,11 @@
 		             [99.484,115.359],   // 1x Spear-2H (L14), 1x Club (L13), 1x Axe (L16) (in _ard_skellig/ard_skellig_05)
 		             [81.672,133.594],   // 1x Spear-2H (L14), 1x Club (L13), 1x Axe (L16) (in _ard_skellig/ard_skellig_06)
 		             [117.453,129.281],  // 1x Spear-2H (L14), 1x Club (L13), 1x Axe (L16) (in _ard_skellig/ard_skellig_10)
-		             [146.047,163.813]], // 1x Spear-2H (L14), 1x Club (L13), 1x Axe (L16) (in _ard_skellig/ard_skellig_18)
+		             [146.047,163.813],  // 1x Spear-2H (L14), 1x Club (L13), 1x Axe (L16) (in _ard_skellig/ard_skellig_18)
+		             [57.438,206.867],   // 1x Spear-2H (L14), 1x Club (L13), 1x Axe (L16) (in _faroe/faroe_01)
+		             [57.797,209.242],   // 1x Spear-2H (L14), 1x Club (L13), 1x Axe (L16) (in _faroe/faroe_01)
+		             [58.016,188.469],   // 1x Spear-2H (L14), 1x Club (L13), 1x Axe (L16) (in _faroe/faroes_02)
+		             [57.688,186.344]],  // 1x Spear-2H (L14), 1x Club (L13), 1x Axe (L16) (in _faroe/faroes_02)
 		level:       "#13, 14 & 16",
 		notInGame:   true
 	}, {
@@ -214,7 +218,6 @@
 	// ----------------- Entrances ----------------------
 	entrance: [{
 		coords:      [[58.327,182.672],
-		             [62.452,183.172],
 		             [139.453,216.625],
 		             [138.172,214.343],
 		             [133.219,217.719],
@@ -355,6 +358,9 @@
 	}, {
 		coords:      [142.500,142.031],
 		groupId:     "miners_cave"
+	}, {
+		coords:      [62.452,183.172],
+		groupId:     "faroe_troll_cave"
 	}],
 	// ----------------- Events -------------------------
 	event: [{
@@ -407,7 +413,6 @@
 		coords:      [[72.344,166.219],
 		             [114.688,66.000],
 		             [81.298,37.812],
-		             [66.421,182.922],
 		             [135.344,212.469],
 		             [141.968,120.812],
 		             [87.718,140.438],
@@ -453,6 +458,11 @@
 		id:          "guardedEarthElemental",
 		name:        "earthelemental",
 		level:       "#27"
+	}, {
+		coords:      [66.421,182.922],   // 1x Cyclpos (L21) (in faroe/sk110_abandoned_fisherman_hut)
+		id:          "guardedCyclops2",
+		name:        "cyclops",
+		level:       "#21"
 	}],
 	// ----------------- Gwent Players ------------------
 	gwent: [{
@@ -2462,6 +2472,172 @@
 			name: "monster.spawn",
 			coords: [[142.359,164.141], [143.594,164.781], [143.016,166.141], [141.688,165.516]]
 		}]
+	}, {
+		coords:      [59.242,209.961],  // 1x Armored Arachas (L23) (in _faroe/faroe_01/arachas_group1)
+		name:        "armoredarachas",
+		level:       "#23",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[60.328,211.203], [58.078,211.063], [58.367,208.602], [60.125,208.945]]
+		}]
+	}, {
+		coords:      [59.883,205.945],  // 4x-5x Endrega Warrior (L11) (in _faroe/faroe_01/endriagas_group1)
+		name:        "endrega",
+		level:       "#11",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[61.430,205.781], [59.242,207.344], [58.281,206.727], [59.750,204.906], [60.859,205.102]]
+		}]
+	}, {
+		coords:      [59.266,200.828],  // 4x-5x Endrega Warrior (L11) (in _faroe/faroe_01/endriagas_group2)
+		name:        "endrega",
+		level:       "#11",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[60.156,199.922], [59.953,201.891], [58.703,201.500], [58.453,200.703], [58.875,199.766]]
+		}]
+	}, {
+		coords:      [63.125,196.828],  // 4x-5x Endrega Warrior (L11) (in _faroe/faroe_01/endriagas_group3)
+		name:        "endrega",
+		level:       "#11",
+		notBefore:   "event.hemdall",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[63.031,195.688], [63.516,196.281], [63.828,197.688], [63.172,197.984], [62.297,196.469]]
+		}]
+	}, {
+		coords:      [66.063,196.359],  // 6x-8x Harpy (L13) (in _faroe/faroe_01/harpy_group1)
+		name:        "harpy",
+		level:       "#13",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[65.594,195.063], [66.906,195.188], [67.406,197.234], [65.672,198.109], [64.984,195.719]]
+		}]
+	}, {
+		coords:      [57.781,198.266],  // 6x-8x Harpy (L13) (in _faroe/faroe_01/harpy_group2)
+		name:        "harpy",
+		level:       "#13",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[58.859,197.031], [58.859,199.625], [56.234,199.625], [56.234,197.031]]
+		}]
+	}, {
+		coords:      [60.172,194.188],  // 7x White Wolf (L15) (in _faroe/faroe_01/wolves_group1)
+		name:        "whitewolf",
+		level:       "#15",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[61.172,193.969], [60.313,195.422], [59.656,195.156], [59.266,193.469], [60.578,193.313]]
+		}]
+	}, {
+		coords:      [59.672,198.563],  // 7x White Wolf (L15) (in _faroe/faroe_01/wolves_group2)
+		name:        "whitewolf",
+		level:       "#15",
+		after:       "sidequest.flesh",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[60.016,197.641], [60.359,199.484], [59.609,199.531], [59.000,199.422], [59.203,198.359],
+			        [59.094,197.656], [59.703,197.438]]
+		}]
+	}, {
+		coords:      [58.164,195.789],  // 4x-6x Drowned Dead (L18) (in _faroe/faroe_01/drowners_group1)
+		name:        "drowneddead",
+		level:       "#18",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[58.789,194.758], [58.977,196.781], [57.625,196.914], [57.453,194.859]]
+		}]
+	}, {
+		coords:      [63.148,206.555],  // 4x-6x Drowned Dead (L18) (in _faroe/faroe_01/drowners_group2)
+		name:        "drowneddead",
+		level:       "#18",
+		notAfter:    "sidequest.price",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[63.594,205.406], [64.328,206.086], [62.688,207.898], [62.055,207.250]]
+		}]
+	}, {
+		coords:      [62.633,194.680],  // 1x Cyclops (L21) (in _faroe/faroe_01/cyclop_group1)
+		name:        "cyclops",
+		level:       "#21",
+		once:        true,
+		areas: [{
+			name: "monster.spawn",
+			coords: [[63.719,195.297], [61.461,195.297], [61.461,194.070], [63.719,194.070]]
+		}]
+	}, {
+		coords:      [61.383,210.188],  // 1x Wyvern (L14) (in _faroe/faroe_01/wyverns_group1)
+		name:        "wyvern",
+		level:       "#14",
+		notDuring:   "sidequest.price",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[62.375,209.227], [62.375,211.281], [60.555,211.281], [60.484,209.227]]
+		}]
+	}, {
+		coords:      [60.828,181.500],  // 4x-5x Endrega Warrior (L11) (in _faroe/faroes_02/endriagas_group1)
+		name:        "endrega",
+		level:       "#11",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[61.594,180.359], [61.250,182.141], [60.734,182.828], [59.609,182.375], [60.359,181.516],
+			        [60.578,180.281]]
+		}]
+	}, {
+		coords:      [58.719,190.984],  // 6x-8x Harpy (L19) (in _faroe/faroes_02/harpy_group1)
+		name:        "harpy",
+		level:       "#19",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[59.000,189.516], [60.109,190.656], [58.047,192.703], [56.875,191.516]]
+		}]
+	}, {
+		coords:      [62.594,175.359],  // 10x-14x Ekhidna (L19) (in _faroe/faroes_02/sirens_group1)
+		name:        "ekhidna",
+		level:       "#19",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[61.563,172.688], [65.734,174.313], [64.547,178.766], [59.688,176.938]]
+		}]
+	}, {
+		coords:      [59.984,183.984],  // 7x White Wolf (L15) (in _faroe/faroes_02/wolves_group1)
+		name:        "whitewolf",
+		level:       "#15",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[61.313,183.656], [60.156,185.375], [58.688,184.359], [59.875,182.781]]
+		}]
+	}, {
+		coords:      [59.609,187.125],  // 7x White Wolf (L15) (in _faroe/faroes_02/wolves_group2)
+		name:        "whitewolf",
+		level:       "#15",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[60.063,185.750], [61.000,188.031], [59.141,188.750], [58.172,186.313]]
+		}]
+	}, {
+		coords:      [65.859,180.328],  // 5x-7x Ekhidna (L19) (in _faroe/faroes_02/sirens_group2)
+		name:        "ekhidna",
+		level:       "#19",
+		cleared:     "guardedCyclops2",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[66.125,182.188], [64.281,179.891], [66.328,178.469], [67.906,181.109]]
+		}]
+	}, {
+		coords:      [63.117,182.289],  // 1x Rabid rock troll (L16) (in _faroe/faroes_02/troll_group1)
+		name:        "rabidrocktroll",
+		level:       "#16",
+		once:        true,
+		underground: true,
+		entrances:   "faroe_troll_cave"
+	}, {
+		coords:      [64.000,183.219],  // 1x Ice Troll (L26) (in _faroe/faroes_02/troll_group2)
+		name:        "icetroll",
+		level:       "#26",
+		once:        true,
+		underground: true,
+		entrances:   "faroe_troll_cave"
 	}],
 	// ----------------- Monster Dens -------------------
 	monsterden: [{
