@@ -107,6 +107,16 @@
 		level:       "#24",
 		notInGame:   true
 	}, {
+		coords:      [[106.016,67.688],  // 1x Spear-2H (L14), 1x Club (L13), 1x Axe (L16) (in _ice_giant_island/sk_ice_giant_island_01)
+		             [105.688,73.109],   // 1x Spear-2H (L14), 1x Club (L13), 1x Axe (L16) (in _ice_giant_island/sk_ice_giant_island_01)
+		             [105.453,59.031],   // 1x Spear-2H (L14), 1x Club (L13), 1x Axe (L16) (in _ice_giant_island/sk_ice_giant_island_02)
+		             [102.781,53.703],   // 1x Spear-2H (L14), 1x Club (L13), 1x Axe (L16) (in _ice_giant_island/sk_ice_giant_island_03)
+		             [104.422,53.781],   // 1x Spear-2H (L14), 1x Club (L13), 1x Axe (L16) (in _ice_giant_island/sk_ice_giant_island_03)
+		             [103.109,69.359]],  // 1x Spear-2H (L14), 1x Club (L13), 1x Axe (L16) (in _ice_giant_island/sk_ice_giant_island_04)
+		level:       "#13, 14 & 16",
+		notInGame:   true,
+		before:      "sidequest.undvik"
+	}, {
 		coords:      [136.414,143.094],  // 2x Axe (L16), 2x Club (L13) (in _ard_skellig/ard_skellig_12/mounted_bandits)
 		level:       "#13 & 16",
 		mounted:     true,
@@ -189,10 +199,10 @@
 		             [62.281,200.906]]
 	}, {
 		coords:      [117.282,53.625],
-		notBefore:   "mainquest.mists"
+		after:       "mainquest.mists"
 	}, {
 		coords:      [149.000,210.093],
-		notBefore:   "sidequest.last"
+		after:       "sidequest.last"
 	}],
 	// ----------------- Contracts ----------------------
 	contract: [{
@@ -230,7 +240,6 @@
 		             [138.172,214.343],
 		             [133.219,217.719],
 		             [130.969,215.687],
-		             [108.625,56.093],
 		             [95.954,64.797],
 		             [138.438,124.156],
 		             [105.239,160.969],
@@ -243,8 +252,6 @@
 		             [128.656,226.266],
 		             [138.875,216.234],
 		             [96.531,58.937],
-		             [108.625,53.250],
-		             [111.438,56.187],
 		             [112.719,55.031],
 		             [114.093,54.250]]
 	}, {
@@ -280,6 +287,7 @@
 		groupId:     "urskar_boothouse_cave"
 	}, {
 		coords:      [99.344,72.594],
+		groupId:     "ice_giant_cave",
 		notBefore:   "sidequest.undvik"
 	}, {
 		coords:      [[78.640,145.688],
@@ -369,6 +377,11 @@
 	}, {
 		coords:      [62.452,183.172],
 		groupId:     "faroe_troll_cave"
+	}, {
+		coords:      [[108.625,56.093],
+		             [108.625,53.250],
+		             [111.438,56.187]],
+		groupId:     "ice_troll_cave"
 	}],
 	// ----------------- Events -------------------------
 	event: [{
@@ -419,7 +432,6 @@
 	// ----------------- Guarded Treasure ---------------
 	guarded: [{
 		coords:      [[72.344,166.219],
-		             [114.688,66.000],
 		             [81.298,37.812],
 		             [135.344,212.469],
 		             [141.968,120.812],
@@ -471,6 +483,11 @@
 		id:          "guardedCyclops2",
 		name:        "cyclops",
 		level:       "#21"
+	}, {
+		coords:      [114.688,66.000],   // 3x Siren (L13), 1x Ekhidna (L19) (in ard_skellig/sk43_fossil)
+		id:          "guardedEkhidna2",
+		name:        "ekhidna",
+		level:       "#13 & 19"
 	}],
 	// ----------------- Gwent Players ------------------
 	gwent: [{
@@ -936,6 +953,7 @@
 		coords:      [101.688,65.266],  // 9x Siren (L13) (in sk_poe_173)
 		name:        "siren",
 		level:       "#13",
+		after:       "treasurehunt.shortcut",
 		areas: [{
 			name: "monster.spawn",
 			coords: [[101.906,63.156], [103.000,64.828], [103.547,65.828], [102.906,67.766], [101.266,66.828],
@@ -2840,6 +2858,252 @@
 		areas: [{
 			name: "monster.spawn",
 			coords: [[131.703,203.938], [131.703,204.641], [130.656,204.969], [129.953,203.875], [130.578,203.578]]
+		}]
+	}, {
+		coords:      [111.344,73.164],  // 5x-7x Ekhidna (L19) (in _ice_giant_island/sk_ice_giant_island_01/sirens_group1)
+		name:        "ekhidna",
+		level:       "#19",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[111.820,71.602], [113.336,72.273], [113.336,74.156], [110.711,75.023], [109.297,73.914]]
+		}]
+	}, {
+		coords:      [107.766,76.969],  // 7x White Wolf (L15) (in _ice_giant_island/sk_ice_giant_island_01/wolves_group1)
+		name:        "whitewolf",
+		level:       "#15",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[109.688,75.750], [109.688,78.047], [106.031,78.047], [106.031,75.750]]
+		}]
+	}, {
+		coords:      [109.844,68.844],  // 6x-8x Harpy (L19) (in _ice_giant_island/sk_ice_giant_island_01/harpy_group1)
+		name:        "harpy",
+		level:       "#19",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[110.656,68.141], [110.656,69.609], [109.031,69.609], [109.031,68.141]]
+		}]
+	}, {
+		coords:      [114.969,68.359],  // 1x-2x Drowned Dead (L18) (in _ice_giant_island/sk_ice_giant_island_01/drowners_group1)
+		name:        "drowneddead",
+		level:       "#18",
+		cleared:     "guardedEkhidna2",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[116.125,67.000], [116.125,69.969], [114.250,69.969], [114.250,67.000]]
+		}]
+	}, {
+		coords:      [111.625,66.031],  // 6x-8x Harpy (L19) (in _ice_giant_island/sk_ice_giant_island_01/harpy_group2)
+		name:        "harpy",
+		level:       "#19",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[112.531,65.016], [112.531,67.172], [110.703,67.172], [110.703,65.016]]
+		}]
+	}, {
+		coords:      [104.578,65.953],  // 5x-6x Nekker (L18) (in _ice_giant_island/sk_ice_giant_island_01/nekkers_group1)
+		name:        "nekker",
+		level:       "#18",
+		after:       "treasurehunt.shortcut",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[104.422,64.883], [104.961,65.266], [105.195,66.586], [104.344,67.508], [103.867,67.055],
+			        [103.945,65.047]]
+		}]
+	}, {
+		coords:      [115.188,80.438],  // 2x Foglet (L26) (in _ice_giant_island/sk_ice_giant_island_01/foglings_group1)
+		name:        "foglet",
+		level:       "#26",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[115.547,79.828], [115.984,80.156], [115.797,81.063], [114.500,80.906], [114.563,79.750]]
+		}]
+	}, {
+		coords:      [108.750,63.578],  // 7x White Wolf (L15) (in _ice_giant_island/sk_ice_giant_island_02/wolves_group1)
+		name:        "whitewolf",
+		level:       "#15",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[109.922,62.422], [109.922,64.781], [107.688,64.781], [107.688,62.422]]
+		}]
+	}, {
+		coords:      [107.297,59.109],  // 1x Bear (L16) (in _ice_giant_island/sk_ice_giant_island_02/bear_group1)
+		name:        "bear",
+		level:       "#16",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[108.219,58.266], [108.219,60.063], [106.453,60.063], [106.453,58.266]]
+		}]
+	}, {
+		coords:      [110.766,60.984],  // 6x-8x Harpy (L13) (in _ice_giant_island/sk_ice_giant_island_02/harpy_group1)
+		name:        "harpy",
+		level:       "#13",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[111.781,60.063], [111.781,62.000], [109.766,62.000], [109.766,60.063]]
+		}]
+	}, {
+		coords:      [114.703,52.703],  // 12x-16x Harpy (L19) (in _ice_giant_island/sk_ice_giant_island_02/harpy_group2)
+		name:        "harpy",
+		level:       "#19",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[117.594,51.609], [117.125,54.359], [115.516,54.547], [113.750,54.547], [112.047,53.984],
+			        [111.703,52.656], [113.016,50.656], [116.484,50.719]]
+		}]
+	}, {
+		disabled:    true, // Broken, because TopInitializerList is on wrong level and can't set guard area and spawn points.
+		coords:      [106.141,55.609],  // 1x-2x Alghoul (L14), 1x-2x Alghoul (L17), 1x Alghoul (L21) (in _ice_giant_island/sk_ice_giant_island_02/alghouls_group1)
+		name:        "alghoul",
+		level:       "#14, 17 & 21", // TODO: Is 21 correct?
+		areas: [{
+			name: "monster.spawn",
+			coords: [[106.906,54.609], [107.313,56.344], [106.031,56.844], [105.016,56.266], [104.922,55.188],
+			        [105.438,54.766]]
+		}]
+	}, {
+		coords:      [112.078,55.695],  // 1x Ice Troll (L19) (in _ice_giant_island/sk_ice_giant_island_02/troll_group1)
+		name:        "icetroll",
+		level:       "#19",
+		once:        true,
+		areas: [{
+			name: "monster.spawn",
+			coords: [[111.234,56.008], [111.594,56.414], [112.773,55.445], [112.430,55.094]]
+		}]
+	}, {
+		coords:      [[110.016,55.391], // 1x Ice Troll (L19) (in _ice_giant_island/sk_ice_giant_island_02/troll_group2)
+		             [109.750,53.781]], // 1x Ice Troll (L19) (in _ice_giant_island/sk_ice_giant_island_02/troll_group3)
+		name:        "icetroll",
+		level:       "#19",
+		once:        true,
+		underground: true,
+		entrances:   "ice_troll_cave"
+	}, {
+		coords:      [92.281,58.266],   // 5x-7x Ekhidna (L19) (in _ice_giant_island/sk_ice_giant_island_03/sirens_group1)
+		name:        "ekhidna",
+		level:       "#19",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[93.859,56.844], [93.859,59.672], [91.047,59.672], [91.047,56.844]]
+		}]
+	}, {
+		coords:      [97.031,58.234],   // 1x Bear (L16) (in _ice_giant_island/sk_ice_giant_island_03/bear_group1)
+		name:        "bear",
+		level:       "#16",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[97.234,57.219], [98.234,58.516], [96.859,59.813], [95.828,59.469], [95.891,58.000]]
+		}]
+	}, {
+		coords:      [100.406,52.703],  // 4x-6x Drowned Dead (L18) (in _ice_giant_island/sk_ice_giant_island_03/drowners_group1)
+		name:        "drowneddead",
+		level:       "#18",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[103.125,51.797], [103.125,53.000], [101.859,53.266], [99.625,53.266], [99.625,51.797]]
+		}]
+	}, {
+		coords:      [101.656,56.672],  // 7x White Wolf (L15) (in _ice_giant_island/sk_ice_giant_island_03/wolves_group1)
+		name:        "whitewolf",
+		level:       "#15",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[102.875,56.031], [102.875,57.438], [100.484,57.438], [100.484,56.031]]
+		}]
+	}, {
+		coords:      [99.234,58.828],   // 1x Ice Troll (L26) (in _ice_giant_island/sk_ice_giant_island_03/troll_group1)
+		name:        "icetroll",
+		level:       "#26",
+		once:        true,
+		areas: [{
+			name: "monster.spawn",
+			coords: [[99.531,57.703], [100.094,59.125], [99.922,59.734], [98.875,60.203], [98.406,59.797],
+			        [98.906,57.922]]
+		}]
+	}, {
+		coords:      [102.656,63.805],  // 2x-3x Wraith (L16) (in _ice_giant_island/sk_ice_giant_island_03/wraiths_group1)
+		name:        "wraith",
+		level:       "#16",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[102.313,63.094], [103.047,63.703], [102.633,64.516], [101.953,63.805]]
+		}]
+	}, {
+		coords:      [104.250,63.727],  // 6x-8x Nekker (L12) (in _ice_giant_island/sk_ice_giant_island_03/nekkers_group1)
+		name:        "nekker",
+		level:       "#12",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[104.758,62.992], [105.047,63.664], [104.703,64.539], [103.828,64.539],
+			        [103.422,63.695], [103.820,62.945]]
+		}]
+	}, {
+		coords:      [95.891,61.266],   // 2x-3x Erynia (L13) (in _ice_giant_island/sk_ice_giant_island_03/sirens_group1_sk_ice_03)
+		name:        "erynia",
+		level:       "#13",
+		underground: true,
+		entrances:   "urskar_tordarroch_cave",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[95.594,59.797], [96.203,61.109], [96.969,61.453], [96.938,61.875], [95.813,62.500],
+			        [95.328,62.141], [95.516,61.391], [95.031,59.984]]
+		}]
+	}, {
+		coords:      [92.078,62.875],   // 5x-7x Harpy (L13) (in _ice_giant_island/sk_ice_giant_island_03/sirens_group2_sk_ice_03)
+		name:        "harpy",
+		level:       "#13",
+		underground: true,
+		entrances:   "urskar_tordarroch_cave",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[93.844,61.406], [94.469,62.813], [92.172,64.313], [90.469,63.578], [92.188,61.500]]
+		}]
+	}, {
+		coords:      [[95.969,64.391],  // 2x Devourer (L13) (in _ice_giant_island/sk_ice_giant_island_03/rotfiends_group1)
+		             [96.016,63.406]],  // 2x Devourer (L13) (in _ice_giant_island/sk_ice_giant_island_03/rotfiends_group2)
+		name:        "devourer",
+		level:       "#13",
+		underground: true,
+		entrances:   "urskar_tordarroch_cave"
+	}, {
+		coords:      [101.688,73.781],  // 4x-6x Devourer (L13) (in _ice_giant_island/sk_ice_giant_island_04/rotfiends_group1)
+		name:        "devourer",
+		level:       "#13",
+		before:      "sidequest.undvik",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[103.516,71.281], [103.938,72.453], [103.578,75.156], [102.203,75.563], [100.594,74.313],
+			        [102.031,71.219]]
+		}]
+	}, {
+		coords:      [103.563,77.219],  // 2x-3x Wraith (L23) (in _ice_giant_island/sk_ice_giant_island_04/wraiths_group1)
+		name:        "wraith",
+		level:       "#23",
+		fromTime:    "#21",
+		toTime:      "#5",
+		before:      "sidequest.undvik",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[103.594,76.438], [104.453,77.453], [103.516,78.188], [102.781,77.125]]
+		}]
+	}, {
+		disabled:    true, // Disabled from the beginning, never enabled.
+		coords:      [99.289,71.680],   // 1x Ice Troll (L26) (in _ice_giant_island/sk_ice_giant_island_04/troll_group1)
+		name:        "icetroll",
+		level:       "#26",
+		once:        true,
+		before:      "sidequest.undvik",
+		underground: true,
+		entrances:   "ice_giant_cave"
+	}, {
+		coords:      [99.359,67.563],   // 1x Cyclops (L21) (in _ice_giant_island/sk_ice_giant_island_04/cyclop_group1)
+		name:        "cyclops",
+		level:       "#21",
+		once:        true,
+		before:      "sidequest.undvik",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[98.539,67.563], [99.055,66.672], [100.180,67.672], [99.672,68.594]]
 		}]
 	}],
 	// ----------------- Monster Dens -------------------
