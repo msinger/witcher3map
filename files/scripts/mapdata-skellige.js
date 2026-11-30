@@ -3742,7 +3742,7 @@
 		}]
 	}, {
 		coords:      [145.094,127.316],
-		sells:       ["food"], // TODO: Placeholder. Check inventory.
+		sells:       ["maps", "crafting"],
 		routes: [{
 			name:    "shopkeeper.label",
 			coords:  [[146.914,127.395], [146.617,127.934], [146.578,128.078], [146.527,128.414], [146.488,128.684],
