@@ -444,7 +444,6 @@
 		coords:      [[72.344,166.219],
 		             [81.298,37.812],
 		             [135.344,212.469],
-		             [141.968,120.812],
 		             [87.718,140.438],
 		             [197.313,106.000],
 		             [199.813,129.937],
@@ -478,7 +477,7 @@
 		name:        "wyvern",
 		level:       "#14"
 	}, {
-		coords:      [155.875,139.125],  // 2x Gargoyle (L13), 1x Ice Elemental (L30) (ard_skellig/sk18_mountain_path)
+		coords:      [155.875,139.125],  // 2x Gargoyle (L13), 1x Ice Elemental (L30) (in ard_skellig/sk18_mountain_path)
 		id:          "guardedIceElemental",
 		name:        "iceelemental",
 		level:       "#13 & 30"
@@ -498,9 +497,13 @@
 		name:        "ekhidna",
 		level:       "#13 & 19"
 	}, {
-		coords:      [172.594,216.750],  // 1x Bear (L16) (an_skellig/sk1_avallanchs_cave)
+		coords:      [172.594,216.750],  // 1x Bear (L16) (in an_skellig/sk1_avallanchs_cave)
 		name:        "bear",
 		level:       "#16"
+	}, {
+		coords:      [141.968,120.812],  // 3x Wraith (L7) (in ard_skellig/sk23_grave_of_unknown_warrior)
+		name:        "wraith",
+		level:       "#7"
 	}],
 	// ----------------- Gwent Players ------------------
 	gwent: [{
@@ -3304,6 +3307,12 @@
 			name: "monster.spawn",
 			coords: [[169.891,50.875], [169.672,51.734], [168.828,51.734], [168.531,50.875]]
 		}]
+	}, {
+		coords:      [134.344,168.758], // 1x Cyclops (L21) (in ard_skellig/sk26_witchual)
+		name:        "cyclops",
+		level:       "#21",
+		once:        true,
+		cleared:     "guardedEarthElemental"
 	}],
 	// ----------------- Monster Dens -------------------
 	monsterden: [{
@@ -3319,7 +3328,9 @@
 		coords:      [110.485,128.109],
 		groupId:     "fornhala_den"
 	}, {
-		coords:      [144.313,153.000]
+		coords:      [144.313,153.000], // {6h-21h: 1x Noonwraith (L18), 21h-6h: 1x Nightwraith (L18)} (in ard_skellig/sk25_guard_post_ruins)
+		name:        "wraith",
+		level:       "#18"
 	}, {
 		coords:      [147.531,157.625],
 		groupId:     "ruins_northeast_of_gelen"
