@@ -117,6 +117,7 @@
 		level:       "#24",
 		notInGame:   true
 	}, {
+		disabled:    true, // Sadly, the Undvik quest gets initialized as soon as we arrive in Skellige, so every of those encounters gets disabled before we can get there.
 		coords:      [[106.016,67.688],  // 1x Spear-2H (L14), 1x Club (L13), 1x Axe (L16) (in _ice_giant_island/sk_ice_giant_island_01)
 		             [105.688,73.109],   // 1x Spear-2H (L14), 1x Club (L13), 1x Axe (L16) (in _ice_giant_island/sk_ice_giant_island_01)
 		             [105.453,59.031],   // 1x Spear-2H (L14), 1x Club (L13), 1x Axe (L16) (in _ice_giant_island/sk_ice_giant_island_02)
@@ -3085,6 +3086,7 @@
 		underground: true,
 		entrances:   "urskar_tordarroch_cave"
 	}, {
+		disabled:    true, // Sadly, the Undvik quest gets initialized as soon as we arrive in Skellige, so this encounter gets disabled before we can get there.
 		coords:      [101.688,73.781],  // 4x-6x Devourer (L13) (in _ice_giant_island/sk_ice_giant_island_04/rotfiends_group1)
 		name:        "devourer",
 		level:       "#13",
@@ -3095,6 +3097,7 @@
 			        [102.031,71.219]]
 		}]
 	}, {
+		disabled:    true, // Sadly, the Undvik quest gets initialized as soon as we arrive in Skellige, so this encounter gets disabled before we can get there.
 		coords:      [103.563,77.219],  // 2x-3x Wraith (L23) (in _ice_giant_island/sk_ice_giant_island_04/wraiths_group1)
 		name:        "wraith",
 		level:       "#23",
@@ -3115,6 +3118,7 @@
 		underground: true,
 		entrances:   "ice_giant_cave"
 	}, {
+		disabled:    true, // Sadly, the Undvik quest gets initialized as soon as we arrive in Skellige, so this encounter gets disabled before we can get there.
 		coords:      [99.359,67.563],   // 1x Cyclops (L21) (in _ice_giant_island/sk_ice_giant_island_04/cyclop_group1)
 		name:        "cyclops",
 		level:       "#21",
