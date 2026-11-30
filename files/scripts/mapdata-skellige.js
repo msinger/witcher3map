@@ -4017,7 +4017,7 @@
 		coords:      [145.656,84.250],
 		name:        "s:kaerAlmhult"
 	}, {
-		coords:      [107.781,73.250],
+		coords:      [108.375,73.445],
 		name:        "s:marlinCoast"
 	}, {
 		coords:      [99.516,81.422],
