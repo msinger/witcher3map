@@ -959,15 +959,6 @@
 			coords: [[84.938,182.656], [87.563,186.125], [83.125,188.844], [80.938,184.906]]
 		}]
 	}, {
-		coords:      [56.000,200.656],  // 7x Siren (L13) (in sk_poe_127)
-		name:        "siren",
-		level:       "#13",
-		once:        true,
-		areas: [{
-			name: "monster.spawn",
-			coords: [[56.859,198.672], [58.281,202.063], [55.406,203.563], [53.688,199.391]]
-		}]
-	}, {
 		coords:      [67.516,192.063],  // 8x Siren (L13) (in sk_poe_136)
 		name:        "siren",
 		level:       "#13",
@@ -2566,6 +2557,8 @@
 			coords: [[61.430,205.781], [59.242,207.344], [58.281,206.727], [59.750,204.906], [60.859,205.102]]
 		}]
 	}, {
+		// TODO: Check in redkit 5 if there is a condition that has to be met for those to spawn. When I first got
+		//       here in my playthrough, they were missing. Later they showed up.
 		coords:      [59.266,200.828],  // 4x-5x Endrega Warrior (L11) (in _faroe/faroe_01/endriagas_group2)
 		name:        "endrega",
 		level:       "#11",
@@ -2625,6 +2618,8 @@
 			coords: [[58.789,194.758], [58.977,196.781], [57.625,196.914], [57.453,194.859]]
 		}]
 	}, {
+		// TODO: In redkit 4, from my understanding this encounter should get disabled at the end of The Price of Honor.
+		//       In my playthrough, they were gone after starting the quest already. Check in redkit 5 if there is a change.
 		coords:      [63.148,206.555],  // 4x-6x Drowned Dead (L18) (in _faroe/faroe_01/drowners_group2)
 		name:        "drowneddead",
 		level:       "#18",
@@ -2696,7 +2691,7 @@
 		coords:      [65.859,180.328],  // 5x-7x Ekhidna (L19) (in _faroe/faroes_02/sirens_group2)
 		name:        "ekhidna",
 		level:       "#19",
-		cleared:     "guardedCyclops2",
+		//cleared:     "guardedCyclops2", // Disabling doesn't work, because of creatures group name mismatch. Encounter is always enabled.
 		areas: [{
 			name: "monster.spawn",
 			coords: [[66.125,182.188], [64.281,179.891], [66.328,178.469], [67.906,181.109]]
@@ -3353,8 +3348,10 @@
 	}],
 	// ----------------- Monster Dens -------------------
 	monsterden: [{
-		coords:      [57.905,200.156],
-		groupId:     "trottheim_den"
+		coords:      [57.905,200.156],  // 7x Siren (L13) (in sk_poe_127)
+		groupId:     "trottheim_den",
+		name:        "siren",
+		level:       "#13"
 	}, {
 		coords:      [62.827,192.032],
 		groupId:     "harviken_den"
