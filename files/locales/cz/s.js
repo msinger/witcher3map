@@ -173,7 +173,7 @@ window.i18nData.cz.s = {
 			label: "Kaer Muire",
 			desc:  "Tato pevnost slouží coby domovská základna klanu Drummond už celá staletí. Dny, kdy byla nová, jsou dnes již pouhou vzpomínkou."
 		},
-		KaerTroldeHarbor: {
+		kaerTroldeHarbor: {
 			label: "Přístav Kaer Trolde",
 			desc:  "Jeden z nejrušnějších přístavů na Skellige. Sváží se sem zboží z celého světa a následně se tu kupuje a prodává."
 		},

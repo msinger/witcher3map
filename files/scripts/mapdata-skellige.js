@@ -611,24 +611,54 @@
 	}],
 	// ----------------- Harbors ------------------------
 	harbor: [{
-		coords:      [[147.422,122.953],
-		             [159.813,135.391],
-		             [130.593,131.344],
-		             [122.031,105.141],
-		             [134.625,98.141],
-		             [109.485,75.860],
-		             [117.203,69.047],
-		             [91.937,114.625],
-		             [64.813,189.719],
+		coords:      [[159.813,135.391],
 		             [100.719,142.968],
-		             [98.156,149.656],
-		             [102.093,170.094],
-		             [132.844,223.407],
-		             [127.781,170.906],
-		             [190.469,179.219],
-		             [176.438,74.968],
-		             [141.344,51.438],
-		             [124.625,210.500]]
+		             [141.344,51.438]]
+	}, {
+		coords:      [147.422,122.953],
+		name:        "s:signpost.kaerTroldeHarbor"
+	}, {
+		coords:      [130.593,131.344],
+		name:        "s:signpost.rannvaig"
+	}, {
+		coords:      [109.485,75.860],
+		name:        "s:signpost.marlinCoast"
+	}, {
+		coords:      [127.781,170.906],
+		name:        "s:signpost.redgill"
+	}, {
+		coords:      [102.093,170.094],
+		name:        "s:signpost.grotto"
+	}, {
+		coords:      [98.156,149.656],
+		name:        "s:signpost.ruinedInn"
+	}, {
+		coords:      [91.937,114.625],
+		name:        "s:signpost.holmsteinsPort"
+	}, {
+		coords:      [122.031,105.141],
+		name:        "s:signpost.arinbjorn"
+	}, {
+		coords:      [134.625,98.141],
+		name:        "s:signpost.eldbergLighthouse"
+	}, {
+		coords:      [64.813,189.719],
+		name:        "s:signpost.harviken"
+	}, {
+		coords:      [132.844,223.407],
+		name:        "s:signpost.larvik"
+	}, {
+		coords:      [190.469,179.219],
+		name:        "s:signpost.uriallaHarbor"
+	}, {
+		coords:      [176.438,74.968],
+		name:        "s:signpost.svorlag"
+	}, {
+		coords:      [124.625,210.500],
+		name:        "s:harbor.lofotenBay"
+	}, {
+		coords:      [117.203,69.047],
+		name:        "s:harbor.undvikBoatyards"
 	}],
 	// ----------------- Herbalists ---------------------
 	herbalist: [{
@@ -4118,7 +4148,7 @@
 		name:        "s:kaerGelen"
 	}, {
 		coords:      [146.712,125.000],
-		name:        "s:KaerTroldeHarbor"
+		name:        "s:kaerTroldeHarbor"
 	}, {
 		coords:      [153.625,124.266],
 		name:        "s:bridgeToKaerTrolde"

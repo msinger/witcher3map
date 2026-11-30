@@ -175,7 +175,7 @@ window.i18nData.tr.s = {
 			label: "Kaer Muire",
 			desc:  "Bu kale yüzyıllar boyunca Drummond Klanının üssü olarak hizmet vermiştir. Kalenin yeni ve sapasağlam olduğu günler artık uzak bir anı."
 		},
-		KaerTroldeHarbor: {
+		kaerTroldeHarbor: {
 			label: "Kaer Trolde Limanı",
 			desc:  "Skellige'deki en meşgul insanlardan biri. Dünyanın her köşesinden ürünler satılmak ve takas yapılmak için buraya getirilir."
 		},

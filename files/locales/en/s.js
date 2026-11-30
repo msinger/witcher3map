@@ -4,6 +4,16 @@ window.i18nData.en.s = {
 	alchemy: {
 		gremist: { label: "Gremist" }
 	},
+	harbor: {
+		lofotenBay: {
+			label: "Lofoten Bay",
+			desc:  "According to legend, this bay was formed centuries ago, in the days before men came to live in the Isles. Skellige was then ruled by giants, whose favorite pastime was to engage in vigorous wrestling matches. One day a giant smashed another's head into the coast of Hindarsfjall so hard, it pushed part of the island underwater. Many centuries later, the village of Lofoten was founded here to take advantage of this convenient harbor."
+		},
+		undvikBoatyards: {
+			label: "Undvik Boatyards",
+			desc:  "The Undvik boatyards were once famed for their longships, which, while neither particularly swift nor yare, were extremely durable. Cautious merchants from every corner of the world would order their wares be hauled in vessels made on Undvik."
+		}
+	},
 	innkeep: {
 		arinbjornInn:     { label: "Arinbjorn Inn" },
 		jonas:            { label: "Jonas" },
@@ -180,7 +190,7 @@ window.i18nData.en.s = {
 			label: "Kaer Muire",
 			desc:  "This fortress has served as Clan Drummond's home base for centuries. the days when it was new and in full repair are a distant memory now."
 		},
-		KaerTroldeHarbor: {
+		kaerTroldeHarbor: {
 			label: "Kaer Trolde Harbor",
 			desc:  "One of the busiest ports in Skellige. Goods from every corner of the world are brought here to be sold and traded."
 		},

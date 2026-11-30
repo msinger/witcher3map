@@ -176,7 +176,7 @@ window.i18nData.pl.s = {
 			label: "Kaer Muire",
 			desc:  "Twierdza od wiek wieków będąca w posiadaniu klanu Drummond i stanowiąca jego rodową siedzibę, lata świetności ma już za sobą."
 		},
-		KaerTroldeHarbor: {
+		kaerTroldeHarbor: {
 			label: "Port w Kaer Trolden",
 			desc:  "Jeden z najbardziej ruchliwych portów na Skellige. Wymienia się tu towary ze wszystkich stron świata."
 		},

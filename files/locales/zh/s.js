@@ -173,7 +173,7 @@ window.i18nData.zh.s = {
 			label: "凱爾謬雷",
 			desc:  "這座堡壘幾世紀以來都是德拉蒙家族的據點，不過現在跟當初全新的樣子差了十萬八千里。"
 		},
-		KaerTroldeHarbor: {
+		kaerTroldeHarbor: {
 			label: "凱爾卓港",
 			desc:  "這是史凱利傑最繁忙的港口之一。世界各個角落的貨品都會被送來這裡買賣交易。"
 		},
