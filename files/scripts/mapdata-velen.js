@@ -5528,6 +5528,7 @@
 		entrances:   "wandering_cave_entry"
 	}, {
 		coords:      [43.578,108.563],  // 4x Drowner (L4)
+		extraDesc:   "monsternest.rebuilt.desc",
 		name:        "drowner",
 		level:       "#4"
 	}, {
