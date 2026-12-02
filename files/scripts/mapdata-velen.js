@@ -6389,8 +6389,7 @@
 		}]
 	}, {
 		coords:      [231.031,163.219],
-		sells:       "food",
-		extraDesc:   "#TODO: Check what he is actually selling, I just added him for the route.",
+		sells:       ["alchemy", "runestones", "food"],
 		routes: [{
 			name:    "shopkeeper.label",
 			coords:  [[[231.031,163.219], [231.133,163.031], [231.430,162.867], [231.531,162.586], [231.359,162.023],
@@ -6409,8 +6408,7 @@
 		}]
 	}, {
 		coords:      [229.891,138.500],
-		sells:       "food",
-		extraDesc:   "#TODO: Check what he is actually selling, I just added him for the route.",
+		sells:       ["alchemy", "runestones", "food"],
 		routes: [{
 			name:    "shopkeeper.label",
 			coords:  [[229.891,138.500], [230.547,138.750], [230.859,138.984], [231.578,139.031], [233.125,139.063],
@@ -6427,8 +6425,7 @@
 		}]
 	}, {
 		coords:      [214.688,153.641],
-		sells:       "food",
-		extraDesc:   "#TODO: Check what he is actually selling, I just added him for the route.",
+		sells:       ["alchemy", "runestones"],
 		routes: [{
 			name:    "shopkeeper.label",
 			coords:  [[214.688,153.641], [214.313,153.250], [213.875,151.547], [213.734,150.297], [213.734,149.375],
@@ -6461,8 +6458,7 @@
 		}]
 	}, {
 		coords:      [233.766,179.250],
-		sells:       "food",
-		extraDesc:   "#TODO: Check what he is actually selling, I just added him for the route.",
+		sells:       ["alchemy", "runestones", "food"],
 		hos:         true,
 		routes: [{
 			name:    "shopkeeper.label",
