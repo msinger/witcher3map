@@ -4258,7 +4258,7 @@
 		coords:      [207.578,139.438], // 4x-6x Drowner (L9) (in _gustfields/gf_poe_02)
 		name:        "drowner",
 		level:       "#9",
-		notDuring:   "mainquest.poet",
+		notDuring:   ["mainquest.poet", "contract.apiarian"],
 		areas: [{
 			name: "monster.spawn",
 			coords: [[210.750,137.656], [210.750,141.063], [206.141,141.063], [206.141,137.656]]
@@ -4267,7 +4267,7 @@
 		coords:      [207.625,148.906], // 4x-6x Drowner (L9) (in _gustfields/gf_poe_02)
 		name:        "drowner",
 		level:       "#9",
-		after:       "sidequest.empty", // TODO: Check if this works. Fact 'mq1016_aftermath_triggered' is only set in bugfixing phase, not in quest itself.
+		after:       "sidequest.empty",
 		areas: [{
 			name: "monster.spawn",
 			coords: [[209.656,147.344], [209.656,150.375], [205.469,150.375], [205.469,147.344]]
@@ -4307,9 +4307,9 @@
 			coords: [[215.516,159.531], [216.703,157.594], [220.234,157.516], [220.766,160.594], [217.219,163.125]]
 		}]
 	}, {
-		coords:      [210.328,168.375], // 3x-4x Nekker (L8), 6x-8x Nekker (L6) (in _gustfields/gf_poe_03)
+		coords:      [210.328,168.375], // 1x-2x Nekker Warrior (L12), 6x-8x Nekker (L6) (in _gustfields/gf_poe_03)
 		name:        "nekker",
-		level:       "#6 & 8",
+		level:       "#6 & 12",
 		areas: [{
 			name: "monster.spawn",
 			coords: [[209.813,165.625], [213.922,166.766], [213.281,169.672], [209.609,171.984], [206.969,168.484]]
