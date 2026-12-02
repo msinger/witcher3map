@@ -546,6 +546,7 @@
 		hos:         true
 	}, {
 		coords:      [206.000,144.031],
+		notInGame:   true,
 		notBefore:   "contract.apiarian"
 	}, {
 		coords:      [159.250,165.641],
