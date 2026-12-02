@@ -7468,7 +7468,7 @@
 		notBefore:   "mainquest.marriage",
 		hos:         true
 	}, {
-		coords:      [[201.664,102.797], // TODO: Can you enter this from the canal before the quest?
+		coords:      [[201.664,102.797],
 		             [201.398,103.234]],
 		underground: true,
 		entrances:   "kluhg_hatch",
@@ -7585,6 +7585,10 @@
 		coords:      [223.297,90.469],
 		underground: true,
 		entrances:   "temple_isle_cave"
+	}, {
+		coords:      [216.141,104.531],
+		underground: true,
+		entrances:   ["bathhouse", "bath_sewers"]
 	}, {
 		coords:      [[52.219,61.594],
 		             [64.703,141.359],
