@@ -70,7 +70,7 @@
 		extraDesc:   "gwentquest.afterPlayer",
 		quest:       "sidequest.gw_pals",
 		afterQuest:  "sidequest.gw_pals",
-		afterPlayer: "thaler",
+		afterPlayer: "roche",
 		before:      "mainquest.baby"
 	}],
 	// ----------------- Places of Power ----------------

@@ -1309,8 +1309,7 @@
 	gwentquest: [{
 		coords:      [207.516,101.172],
 		name:        "vivaldi",
-		quest:       "sidequest.gw_city",
-		notBefore:   "sidequest.gw_collect"
+		quest:       "sidequest.gw_city"
 	}, {
 		coords:      [214.406,103.469],
 		name:        "dijkstra",
@@ -1328,16 +1327,14 @@
 		extraDesc:   "gwentquest.afterPlayer",
 		quest:       "sidequest.gw_city",
 		afterQuest:  "sidequest.gw_city",
-		afterPlayer: "vivaldi",
-		notBefore:   "sidequest.gw_collect"
+		afterPlayer: "vivaldi"
 	}, {
 		coords:      [186.563,83.313],
 		name:        "merchant",
 		extraDesc:   "gwentquest.afterPlayer",
 		quest:       "sidequest.gw_city",
 		afterQuest:  "sidequest.gw_city",
-		afterPlayer: "dijkstra",
-		notBefore:   "sidequest.gw_collect"
+		afterPlayer: "dijkstra"
 	}, {
 		coords:      [199.391,106.578],
 		name:        "zoltan",
@@ -1405,7 +1402,7 @@
 		extraDesc:   "gwentquest.afterPlayer",
 		quest:       "sidequest.gw_pals",
 		afterQuest:  "sidequest.gw_pals",
-		afterPlayer: "thaler",
+		afterPlayer: "roche",
 		notBefore:   "sidequest.thread"
 	}],
 	// ----------------- Harbors ------------------------
