@@ -958,7 +958,6 @@ var quests = {
 		after:      "sidequest.matter"
 	}, {
 		name:       "city2",
-		level:      11,
 		region:     "novigrad",
 		after:      "sidequest.matter"
 	}, {
