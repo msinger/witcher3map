@@ -538,7 +538,7 @@
 		groupId:     "windmill_cave"
 	}, {
 		coords:      [237.406,151.125],
-		during:      "mainquest.poet"
+		notBefore:   "mainquest.poet"
 	}, {
 		coords:      [197.969,201.469],
 		notInGame:   true,
