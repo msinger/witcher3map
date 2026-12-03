@@ -1211,7 +1211,7 @@
 	}, {
 		coords:      [198.409,107.094],
 		extraLabel:  "innkeep.label",
-		notBefore:   "sidequest.cabaret"
+		after:       "sidequest.cabaret"
 	}, {
 		coords:      [[206.063,101.203],
 		             [211.344,97.563],
@@ -1695,9 +1695,9 @@
 		sells:       ["food", "drinks"]
 	}, {
 		coords:      [198.859,106.875],
-		extraLabel:  "v:innkeep.rosemaryAndThyme.label",
-		sells:       ["food", "drinks"],
-		notBefore:   "sidequest.cabaret"
+		extraLabel:  "v:innkeep.chameleon.label",
+		sells:       ["food"],
+		after:       "sidequest.cabaret"
 	}, {
 		coords:      [198.875,126.656],
 		id:          "sevenCatsInnkeep",

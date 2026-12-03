@@ -69,6 +69,7 @@ window.i18nData.en.v = {
 		}
 	},
 	innkeep: {
+		chameleon:          { label: "Chameleon" },
 		cunnyOfTheGoose:    { label: "Cunny of the Goose" },
 		innAtTheCrossroads: { label: "Inn at the Crossroads" },
 		passiflora:         { label: "Passiflora" },
