@@ -838,7 +838,8 @@
 		coords:      [210.383,104.352],
 		label:       "v:entrance.morgue_sewers.label",
 		desc:        "v:entrance.morgue_sewers.desc",
-		notBefore:   "sidequest.sins",
+		notInGame:   true,
+		during:      "sidequest.sins",
 		groupId:     "lower_morgue_sewers"
 	}, {
 		coords:      [[201.328,103.164],
