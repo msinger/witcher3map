@@ -7528,7 +7528,8 @@
 		notBefore:   "contract.drunk"
 	}, {
 		coords:      [140.844,167.109],
-		during:      "mainquest.whatsoever"
+		during:      "mainquest.whatsoever",
+		hos:         true
 	}, {
 		coords:      [72.188,59.047],
 		underground: true,
