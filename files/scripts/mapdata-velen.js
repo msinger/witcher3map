@@ -1246,7 +1246,7 @@
 		coords:      [209.500,105.313],
 		id:          "kingfisherInnkeepGwent",
 		extraLabel:  "innkeep.label",
-		notBefore:   "sidequest.never"
+		after:       "sidequest.never"
 	}, {
 		coords:      [[158.281,166.453],
 		             [178.844,176.203],
