@@ -38,6 +38,9 @@ window.i18nData.en.v = {
 	entrance: {
 		bath_sewers:       { label: "Bathhouse Sewers",      desc: "Access to sewers under the bathhouse." },
 		bits_sewers:       { label: "Bits Sewers",           desc: "Access to Novigrad-Bits sewers." },
+		fake: {
+			desc: "Show up on the map when reaching the last chamber of Aeramas' dungeon, but it makes no sense."
+		},
 		gildorf_sewers:    { label: "Gildorf Sewers",        desc: "Access to Novigrad-Gildorf sewers." },
 		kingfisher_sewers: { label: "Kingfisher Inn Sewers", desc: "Access to sewers under the Kingfisher Inn." },
 		morgue_sewers:     { label: "Morgue Sewers",         desc: "Access to sewers under the morgue." },
