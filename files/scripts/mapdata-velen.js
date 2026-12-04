@@ -158,7 +158,7 @@
 		             [167.875,211.000],  // 1x Axe-2H (L7), 1x Mace (L7), 1x Club (L7)
 		             [158.875,209.938],  // 1x Axe-2H (L7), 1x Mace (L7), 1x Club (L7)
 		             [174.469,205.500],  // 1x Axe-2H (L7), 1x Mace (L7), 1x Club (L7)
-		             [126.844,191.203],  // 1x Axe-2H (L7), 1x Mace (L7), 1x Club (L7)
+		             //[126.844,191.203],  // 1x Axe-2H (L7), 1x Mace (L7), 1x Club (L7) (shares spawn points with 129.453,188.953)
 		             [129.453,188.953],  // 1x Axe-2H (L7), 1x Mace (L7), 1x Club (L7)
 		             [161.031,96.531],   // 1x Axe-2H (L7), 1x Mace (L7), 1x Club (L7)
 		             [72.250,54.875],    // 1x Axe-2H (L7), 1x Mace (L7), 1x Club (L7)
@@ -4467,7 +4467,7 @@
 		coords:      [146.906,193.250], // 1x Bear (L12) (in _gustfields/gf_poe_05)
 		name:        "bear",
 		level:       "#12",
-		notBefore:   "sidequest.spooked",
+		after:       "sidequest.spooked",
 		areas: [{
 			name: "monster.spawn",
 			coords: [[147.313,191.156], [148.969,193.781], [146.563,195.188], [144.844,192.719]]
@@ -4489,9 +4489,9 @@
 			coords: [[141.469,180.188], [143.063,182.766], [138.984,185.516], [137.359,182.781]]
 		}]
 	}, {
-		coords:      [147.406,208.313], // 3x-4x Endrega Warrior (L11), 4x-5x Endrega Worker (L9) (in _gustfields/gf_poe_06)
+		coords:      [147.406,208.313], // 3x-4x Endrega Warrior (L11) (in _gustfields/gf_poe_06)
 		name:        "endrega",
-		level:       "#9 & 11",
+		level:       "#11",
 		areas: [{
 			name: "monster.spawn",
 			coords: [[151.500,203.875], [151.500,212.188], [143.500,212.188], [143.500,203.875]]
