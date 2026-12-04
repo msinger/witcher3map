@@ -457,6 +457,8 @@
 		             [80.593,177.031]]
 	}, {
 		coords:      [132.281,148.093],
+		name:        "wraith",
+		level:       "#23",
 		underground: true,
 		entrances:   "blandare_grave"
 	}, {
@@ -2000,9 +2002,9 @@
 			coords: [[128.172,143.750], [126.594,145.297], [124.047,141.672], [124.625,140.828], [126.188,140.953]]
 		}]
 	}, {
-		coords:      [126.281,142.375], // 1x Armored Arachas (L23) (in _ard_skellig/ard_skellig_12/endriga_01b)
+		coords:      [126.281,142.375], // 1x Armored Arachas (L26) (in _ard_skellig/ard_skellig_12/endriga_01b)
 		name:        "armoredarachas",
-		level:       "#23",
+		level:       "#26",
 		areas: [{
 			name: "monster.spawn",
 			coords: [[127.656,143.156], [126.547,144.078], [125.016,141.750], [126.297,141.203]]
