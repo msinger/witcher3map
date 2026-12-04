@@ -1895,14 +1895,17 @@
 		floors: [{
 			label:     "interior.levelB4.label",
 			images: [{
+				bounds: i.noviInn.i02,
+				file:   "v/interiors/novigrad_zimorodek_sewers_2.png"
+			}, {
 				bounds: i.noviInn.i03,
 				file:   "v/interiors/novigrad_zimorodek_sewers_3.png"
 			}]
 		}, {
 			label:     "interior.levelB3.label",
 			images: [{
-				bounds: i.noviInn.i02,
-				file:   "v/interiors/novigrad_zimorodek_sewers_2.png"
+				bounds: i.noviInn.i01,
+				file:   "v/interiors/novigrad_zimorodek_sewers_1.png"
 			}, {
 				bounds: i.noviInn.i06,
 				file:   "v/interiors/novigrad_zimorodek_sewers_6.png"
@@ -1921,9 +1924,6 @@
 			entrances: ["kingfisher_sewers", "lower_morgue_sewers", "bath_sewers", "glory_sewers",
 			            "bits_sewers", "kluhg_hatch"],
 			images: [{
-				bounds: i.noviInn.i01,
-				file:   "v/interiors/novigrad_zimorodek_sewers_1.png"
-			}, {
 				bounds: i.noviInn.i10,
 				file:   "v/interiors/novigrad_zimorodek_sewers_10.png"
 			}, {
