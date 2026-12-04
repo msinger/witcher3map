@@ -3692,7 +3692,7 @@
 		sells:       ["maps", "crafting"]
 	}, {
 		coords:      [135.062,137.157],
-		sells:       ["armor", "crafting"],
+		sells:       ["armor", "runestones", "crafting"],
 		liberate:    true
 	}, {
 		coords:      [128.812,149.844],
@@ -3791,7 +3791,7 @@
 		}]
 	}, {
 		coords:      [136.527,140.066],
-		sells:       ["food"], // TODO: Placeholder. Check inventory.
+		sells:       ["maps", "crafting"],
 		cleared:     "abandonedWoodcuttersLodge",
 		routes: [{
 			name:    "shopkeeper.label",
