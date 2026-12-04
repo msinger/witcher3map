@@ -7569,7 +7569,9 @@
 		entrances:   "devils_pit",
 		during:      "sidequest.eternal"
 	}, {
-		coords:      [208.125,104.742],
+		coords:      [[208.125,104.742],
+		             [210.156,105.117],
+		             [209.078,105.133]],
 		underground: true,
 		entrances:   "kingfisher_sewers",
 		notBefore:   "sidequest.never"
