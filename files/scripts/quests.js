@@ -1678,12 +1678,6 @@ var quests = {
 		name:       "worthy",
 		region:     "skellige"
 	}, {
-		name:       "worthy2",
-		region:     "skellige"
-	}, {
-		name:       "worthy3",
-		region:     "skellige"
-	}, {
 		name:       "ww_belgaard",
 		level:      37,
 		region:     "toussaint",

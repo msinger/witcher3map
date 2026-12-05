@@ -3920,12 +3920,6 @@
 		coords:      [146.532,123.844],
 		name:        "worthy"
 	}, {
-		coords:      [141.063,128.547],
-		name:        "worthy2"
-	}, {
-		coords:      [103.766,140.703],
-		name:        "worthy3"
-	}, {
 		coords:      [125.438,132.438],
 		name:        "ps_fayrlund",
 		routes: [{
