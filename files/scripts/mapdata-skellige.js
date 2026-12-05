@@ -1,7 +1,9 @@
 { let getMapData = function() { return {
 	// ----------------- Abandoned Sites ----------------
 	abandoned: [{
-		coords:      [124.281,217.484]
+		coords:      [124.281,217.484],  // 1x Erynia (L13), 4x(?) Harpy (L13)
+		name:        "harpy",
+		level:       "#13"
 	}, {
 		coords:      [126.938,212.594],  // 4x White Wolf (L15) (in hindardfjall/sk51_island_hut)
 		id:          "abandonedIslandHut",
@@ -446,7 +448,6 @@
 	guarded: [{
 		coords:      [[72.344,166.219],
 		             [81.298,37.812],
-		             [135.344,212.469],
 		             [87.718,140.438],
 		             [197.313,106.000],
 		             [199.813,129.937],
@@ -509,6 +510,10 @@
 		coords:      [141.968,120.812],  // 3x Wraith (L7) (in ard_skellig/sk23_grave_of_unknown_warrior)
 		name:        "wraith",
 		level:       "#7"
+	}, {
+		coords:      [135.344,212.469],  // 1x Wraith (L16)
+		name:        "wraith",
+		level:       "#16"
 	}],
 	// ----------------- Gwent Players ------------------
 	gwent: [{
