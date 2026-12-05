@@ -614,7 +614,6 @@
 	// ----------------- Harbors ------------------------
 	harbor: [{
 		coords:      [[159.813,135.391],
-		             [100.719,142.968],
 		             [141.344,51.438]]
 	}, {
 		coords:      [147.422,122.953],
@@ -655,6 +654,9 @@
 	}, {
 		coords:      [176.438,74.968],
 		name:        "s:signpost.svorlag"
+	}, {
+		coords:      [100.719,142.968],
+		name:        "s:signpost.fyresdal"
 	}, {
 		coords:      [124.625,210.500],
 		name:        "s:harbor.lofotenBay"
