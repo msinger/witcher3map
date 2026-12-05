@@ -963,8 +963,7 @@ var quests = {
 	}, {
 		name:       "clothing",
 		level:      15,
-		region:     "skellige",
-		after:      "mainquest.missing"
+		region:     "skellige"
 	}, {
 		name:       "coronation",
 		level:      18,
@@ -1449,8 +1448,7 @@ var quests = {
 	}, {
 		name:       "ps_goddess",
 		region:     "skellige",
-		race:       true,
-		after:      ["sidequest.ps_fayrlund", "sidequest.ps_fyresdal", "sidequest.ps_trolde"]
+		race:       true
 	}, {
 		name:       "ps_trolde",
 		region:     "skellige",
