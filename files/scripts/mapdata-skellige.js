@@ -2451,6 +2451,7 @@
 		coords:      [120.672,161.734], // 1x-2x Tangalore (L19) (in _ard_skellig/ard_skellig_17/foglings_group1)
 		name:        "tangalore",
 		level:       "#19",
+		notDuring:   "mainquest.echoes",
 		areas: [{
 			name: "monster.spawn",
 			coords: [[121.641,161.359], [121.391,162.688], [120.219,162.656], [119.672,162.063], [119.750,161.203],
@@ -2460,6 +2461,7 @@
 		coords:      [122.563,161.906], // 1x-2x Tangalore (L19) (in _ard_skellig/ard_skellig_17/foglings_group2)
 		name:        "tangalore",
 		level:       "#19",
+		notDuring:   "mainquest.echoes",
 		areas: [{
 			name: "monster.spawn",
 			coords: [[121.688,162.266], [121.875,160.953], [122.859,161.031], [123.406,161.625], [123.375,162.438],
@@ -2469,6 +2471,7 @@
 		coords:      [121.484,163.875], // 1x-2x Tangalore (L19) (in _ard_skellig/ard_skellig_17/foglings_group3)
 		name:        "tangalore",
 		level:       "#19",
+		notDuring:   "mainquest.echoes",
 		areas: [{
 			name: "monster.spawn",
 			coords: [[122.203,162.906], [122.594,163.875], [122.141,164.703], [121.141,164.984], [120.406,164.641],
@@ -2478,6 +2481,7 @@
 		coords:      [118.938,160.516], // 1x-2x Tangalore (L19) (in _ard_skellig/ard_skellig_17/foglings_group4)
 		name:        "tangalore",
 		level:       "#19",
+		notDuring:   "mainquest.echoes",
 		areas: [{
 			name: "monster.spawn",
 			coords: [[119.938,160.391], [119.438,161.719], [118.422,161.297], [117.953,160.625], [118.219,159.875],
