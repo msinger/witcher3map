@@ -3638,11 +3638,12 @@
 		underground: true,
 		entrances:   "arinbjorn_grave"
 	}, {
-		coords:      [131.219,204.297],
+		coords:      [131.383,204.836],
 		id:          "superiorWolvenSteelSwordDiag",
 		upgrade:     "superior",
 		school:      "wolven",
-		items:       "steelSword"
+		items:       "steelSword",
+		underground: true
 	}, {
 		coords:      [168.281,65.812],
 		id:          "mastercraftedWolvenTrousersDiag",
