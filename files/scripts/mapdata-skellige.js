@@ -3695,12 +3695,15 @@
 		             [141.297,128.938],
 		             [150.266,125.594],
 		             [146.359,123.015],
-		             [114.359,117.094],
-		             [127.141,212.312]],
+		             [114.359,117.094]],
 		sells:       ["maps", "crafting"]
 	}, {
 		coords:      [135.062,137.157],
 		sells:       ["armor", "runestones", "crafting"],
+		liberate:    true
+	}, {
+		coords:      [127.141,212.312],
+		sells:       ["weapons", "runestones", "crafting"],
 		liberate:    true
 	}, {
 		coords:      [128.812,149.844],
