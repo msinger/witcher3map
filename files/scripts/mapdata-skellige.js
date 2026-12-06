@@ -3528,11 +3528,12 @@
 		underground: true,
 		entrances:   "harviken_den"
 	}, {
-		coords:      [142.938,152.297],
+		coords:      [143.391,152.609],
 		id:          "mastercraftedFelineSteelSwordDiag",
 		upgrade:     "mastercrafted",
 		school:      "feline",
-		items:       "steelSword"
+		items:       "steelSword",
+		underground: true
 	}, {
 		coords:      [110.571,127.217],
 		id:          "mastercraftedGriffinSilverSwordDiag",
