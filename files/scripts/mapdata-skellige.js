@@ -3381,9 +3381,11 @@
 		coords:      [110.485,128.109],
 		groupId:     "fornhala_den"
 	}, {
-		coords:      [144.313,153.000], // {6h-21h: 1x Noonwraith (L18), 21h-6h: 1x Nightwraith (L18)} (in ard_skellig/sk25_guard_post_ruins)
-		name:        "wraith",
-		level:       "#18"
+		coords:      [144.313,153.000], // 1x Katakan (L29)
+		// On the road before the post: {6h-21h: 1x Noonwraith (L18), 21h-6h: 1x Nightwraith (L18)} (in ard_skellig/sk25_guard_post_ruins)
+		// Inside the post: 3x Wraith (L29)
+		name:        "katakan",
+		level:       "#29"
 	}, {
 		coords:      [147.531,157.625],
 		groupId:     "ruins_northeast_of_gelen"

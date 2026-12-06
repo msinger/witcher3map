@@ -176,6 +176,7 @@ var draw_colors = {
 	"monster/griffin":        "#281a1b",
 	"monster/harpy":          "#3b3027",
 	"monster/icetroll":       "#55a3a4",
+	"monster/katakan":        "#645a5b",
 	"monster/kikimore":       "#362021",
 	"monster/leshen":         "#ac8276",
 	"monster/nekker":         "#9fb28e",

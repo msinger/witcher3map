@@ -118,6 +118,7 @@ var monster_icons = [
 	"griffin",
 	"harpy",
 	"icetroll",
+	"katakan",
 	"kikimore",
 	"leshen",
 	"nekker",

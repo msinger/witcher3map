@@ -1148,6 +1148,7 @@ window.i18nData.en.general = {
 		harpy:          { label: "Harpy",           link: "https://witcher.fandom.com/wiki/Harpy" },
 		iceelemental:   { label: "Ice Elemental",   link: "https://witcher.fandom.com/wiki/Ice_Elemental" },
 		icetroll:       { label: "Ice Troll",       link: "https://witcher.fandom.com/wiki/Ice_troll" },
+		katakan:        { label: "Katakan",         link: "https://witcher.fandom.com/wiki/Katakan" },
 		kikimore:       { label: "Kikimore",        link: "https://witcher.fandom.com/wiki/Kikimore_worker" },
 		leshen:         { label: "Leshen",          link: "https://witcher.fandom.com/wiki/Leshy#The_Witcher_3:_Wild_Hunt" },
 		mucknixer:      { label: "Mucknixer",       link: "https://witcher.fandom.com/wiki/Drowner" },
