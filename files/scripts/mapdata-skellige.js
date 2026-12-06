@@ -214,7 +214,7 @@
 		coords:      [117.282,53.625],
 		after:       "mainquest.mists"
 	}, {
-		coords:      [149.000,210.093],
+		coords:      [150.641,210.211],
 		after:       "sidequest.last"
 	}],
 	// ----------------- Contracts ----------------------
