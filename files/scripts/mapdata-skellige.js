@@ -1711,9 +1711,9 @@
 			coords: [[86.344,131.281], [84.891,134.141], [82.547,132.922], [84.031,130.266]]
 		}]
 	}, {
-		coords:      [88.109,121.703],  // 1x Armored Arachas (L23) (in _ard_skellig/ard_skellig_06/arachas_group1)
+		coords:      [88.109,121.703],  // 1x Armored Arachas (L26) (in _ard_skellig/ard_skellig_06/arachas_group1)
 		name:        "armoredarachas",
-		level:       "#23",
+		level:       "#26",
 		areas: [{
 			name: "monster.spawn",
 			coords: [[87.047,119.656], [89.531,120.891], [88.813,123.000], [87.547,123.484], [86.156,122.656],
@@ -3241,7 +3241,7 @@
 		coords:      [180.961,78.266],  // 7x White Wolf (L15) (in _spikeroog/spikeroog_01/wolves_group1)
 		name:        "whitewolf",
 		level:       "#15",
-		after:       "sidequest.arena",
+		// Master of the Arena tries to disable lw_ga_WOLVES_group1, but this ga is named lw_ga_WOLF_group1.
 		areas: [{
 			name: "monster.spawn",
 			coords: [[181.773,76.781], [182.195,77.648], [181.195,79.328], [180.203,79.664], [179.039,79.133],
@@ -3388,7 +3388,9 @@
 		level:       "#29"
 	}, {
 		coords:      [147.531,157.625],
-		groupId:     "ruins_northeast_of_gelen"
+		groupId:     "ruins_northeast_of_gelen",
+		name:        "alghoul",
+		level:       "#21 & 23"
 	}],
 	// ----------------- Monster Nests ------------------
 	monsternest: [{
