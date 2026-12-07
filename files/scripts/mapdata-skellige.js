@@ -1728,6 +1728,7 @@
 			coords: [[85.875,122.547], [87.641,122.984], [87.047,125.406], [85.172,124.875]]
 		}]
 	}, {
+		disabled:    true, // Broken, because spawn points have wrong name.
 		coords:      [85.766,126.391],  // 2x-3x Endrega Drone (L20) (in _ard_skellig/ard_skellig_06/endriagas_group2)
 		name:        "endrega",
 		level:       "#20",
