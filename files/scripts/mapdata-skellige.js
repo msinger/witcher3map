@@ -3707,9 +3707,12 @@
 		coords:      [[122.781,130.390],
 		             [141.297,128.938],
 		             [150.266,125.594],
-		             [146.359,123.015],
-		             [114.359,117.094]],
+		             [146.359,123.015]],
 		sells:       ["maps", "crafting"]
+	}, {
+		coords:      [114.359,117.094],
+		sells:       ["maps", "crafting"],
+		liberate:    true
 	}, {
 		coords:      [135.062,137.157],
 		sells:       ["armor", "runestones", "crafting"],
@@ -3775,7 +3778,7 @@
 		}]
 	}, {
 		coords:      [119.938,118.242],
-		sells:       ["food"], // TODO: Placeholder. Check inventory.
+		sells:       ["maps", "crafting"],
 		cleared:     "abandonedLumbermill",
 		routes: [{
 			name:    "shopkeeper.label",
@@ -3786,7 +3789,7 @@
 		}]
 	}, {
 		coords:      [118.078,110.000],
-		sells:       ["food"], // TODO: Placeholder. Check inventory.
+		sells:       ["maps", "crafting"],
 		cleared:     "abandonedLumbermill",
 		routes: [{
 			name:    "shopkeeper.label",
