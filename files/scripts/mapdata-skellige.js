@@ -406,7 +406,7 @@
 		coords:      [117.001,109.313],
 		name:        "wild"
 	}, {
-		coords:      [102.095,116.610],
+		coords:      [101.484,118.141],
 		name:        "farting",
 		underground: true,
 		entrances:   "fart_cave"
@@ -3572,7 +3572,7 @@
 		underground: true,
 		entrances:   "grotto"
 	}, {
-		coords:      [101.648,116.657],
+		coords:      [100.984,117.969],
 		id:          "enhancedUrsineBootsDiag",
 		upgrade:     "enhanced",
 		school:      "ursine",
