@@ -3734,7 +3734,7 @@
 		extraDesc:   "s:shopkeeper.barber.desc"
 	}, {
 		coords:      [97.586,114.938],
-		sells:       ["food"], // TODO: Placeholder. Check inventory.
+		sells:       ["maps", "crafting"],
 		cleared:     "holmsteinCamp",
 		routes: [{
 			name:    "shopkeeper.label",
