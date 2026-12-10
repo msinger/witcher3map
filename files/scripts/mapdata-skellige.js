@@ -3510,6 +3510,7 @@
 		label:       "s:poi.nail.label",
 		extraDesc:   "s:poi.nail.desc"
 	}, {
+		disabled:    true, // This doesn't exist in the game. Maybe it is added by a mod.
 		coords:      [[107.344,65.328],
 		             [106.343,65.078]],
 		label:       "s:poi.twine.label",
