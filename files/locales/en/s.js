@@ -25,7 +25,8 @@ window.i18nData.en.s = {
 	},
 	interior: {
 		icegiant_troll_cave:   { label: "Ice Troll Tunnels" },
-		icegiant_village_cave: { label: "Harpy Cave" }
+		icegiant_village_cave: { label: "Harpy Cave" },
+		sunstone_cave:         { label: "Ancient Crypt" }
 	},
 	poi: {
 		birna: {

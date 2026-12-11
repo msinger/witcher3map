@@ -876,6 +876,33 @@
 				file:   "s/interiors/ice_giant_island_village_cave_07.png"
 			}]
 		}]
+	}, {
+		label:       "s:interior.sunstone_cave.label",
+		floors: [{
+			label:     "interior.levelB3.label",
+			images: [{
+				bounds: i.sunstone.s01,
+				file:   "s/interiors/skellige_elven_hidden_cave_entrance_tile_17_19_01_merge.png"
+			}, {
+				bounds: i.sunstone.s03,
+				file:   "s/interiors/skellige_elven_hidden_cave_entrance_tile_17_19_03_mod.png"
+			}, {
+				bounds: i.sunstone.m01,
+				file:   "s/interiors/mirrors_chamber_01_mod.png"
+			}]
+		}, {
+			label:     "interior.levelB2.label",
+			images: [{
+				bounds: i.sunstone.e01,
+				file:   "s/interiors/hidden_elven_cave_exit_route_01.png"
+			}]
+		}, {
+			label:     "interior.levelB1.label",
+			images: [{
+				bounds: i.sunstone.e02,
+				file:   "s/interiors/hidden_elven_cave_exit_route_02.png"
+			}]
+		}]
 	}],
 	// ----------------- Monsters -----------------------
 	monster: [{
@@ -4685,7 +4712,14 @@
 		}, { x: 439, y: 55 }, { lat: 97.383, lng: 62.602 }, scale),
 	villageDrop2: calcInteriorBounds({
 			g07: { size: { w: 666, h: 666 }, off: { x: 0, y: 0 } }
-		}, { x: 506, y: 127 }, { lat: 97.234, lng: 61.102 }, scale)
+		}, { x: 506, y: 127 }, { lat: 97.234, lng: 61.102 }, scale),
+	sunstone: calcInteriorBounds({
+			s01: { size: { w: 1930, h: 2072 }, off: { x:  120, y:    0 } },
+			s03: { size: { w: 1347, h: 1347 }, off: { x:    0, y: 1575 } },
+			m01: { size: { w: 1156, h: 1156 }, off: { x:  856, y: 1821 } },
+			e01: { size: { w: 1042, h: 1042 }, off: { x: 1170, y: 1895 } },
+			e02: { size: { w:  972, h:  972 }, off: { x:  575, y: 1627 } }
+		}, { x: 1451, y: 2337 }, { lat: 150.109, lng: 136.016 }, scale)
 }; };
 
 registerMap({
