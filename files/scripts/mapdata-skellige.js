@@ -1,4 +1,4 @@
-{ let getMapData = function() { return {
+{ let getMapData = function(i) { return {
 	// ----------------- Abandoned Sites ----------------
 	abandoned: [{
 		coords:      [124.281,217.484],  // 1x Erynia (L13), 4x(?) Harpy (L13)
@@ -829,6 +829,53 @@
 		id:          "jonas",
 		extraLabel:  ["s:innkeep.theNewPort.label", "s:innkeep.jonas.label"],
 		sells:       ["gwent", "food", "drinks"]
+	}],
+	// ----------------- Interiors ----------------------
+	interior: [{
+		label:       "s:interior.icegiant_troll_cave.label",
+		floors: [{
+			label:     "interior.levelB1.label",
+			images: [{
+				bounds: i.troll.t01,
+				file:   "s/interiors/ice_giant_island_troll_tunnels_01.png"
+			}, {
+				bounds: i.troll.t03,
+				file:   "s/interiors/ice_giant_island_troll_tunnels_03_mod.png"
+			}]
+		}]
+	}, {
+		label:       "s:interior.icegiant_village_cave.label",
+		floors: [{
+			label:     "interior.levelB3.label",
+			images: [{
+				bounds: i.villageMain.g02,
+				file:   "s/interiors/ice_giant_island_village_cave_02.png"
+			}]
+		}, {
+			label:     "interior.levelB2.label",
+			images: [{
+				bounds: i.villageMain.g03,
+				file:   "s/interiors/ice_giant_island_village_cave_03.png"
+			}, {
+				bounds: i.villageMain.g04,
+				file:   "s/interiors/ice_giant_island_village_cave_04.png"
+			}]
+		}, {
+			label:     "interior.levelB1.label",
+			images: [{
+				bounds: i.villageMain.g05,
+				file:   "s/interiors/ice_giant_island_village_cave_05.png"
+			}, {
+				bounds: i.villageSmith.g01,
+				file:   "s/interiors/ice_giant_island_village_cave_01.png"
+			}, {
+				bounds: i.villageDrop1.g06,
+				file:   "s/interiors/ice_giant_island_village_cave_06.png"
+			}, {
+				bounds: i.villageDrop2.g07,
+				file:   "s/interiors/ice_giant_island_village_cave_07.png"
+			}]
+		}]
 	}],
 	// ----------------- Monsters -----------------------
 	monster: [{
@@ -4619,6 +4666,26 @@
 		coords:      [153.703,124.102],
 		name:        "scav_wolf6"
 	}]
+}; }; let calcInteriors = function(scale) { return {
+	troll: calcInteriorBounds({
+			t01: { size: { w:  622, h:  622 }, off: { x: 296, y:   0 } },
+			t03: { size: { w: 1600, h: 1600 }, off: { x:   0, y: 177 } }
+		}, { x: 1312, y: 1502 }, { lat: 108.648, lng: 56.133 }, scale),
+	villageSmith: calcInteriorBounds({
+			g01: { size: { w: 490, h: 490 }, off: { x: 0, y: 0 } }
+		}, { x: 278, y: 119 }, { lat: 97.031, lng: 64.125 }, scale),
+	villageMain: calcInteriorBounds({
+			g02: { size: { w: 1350, h: 1350 }, off: { x:    0, y:   0 } },
+			g03: { size: { w:  692, h:  692 }, off: { x:  735, y: 168 } },
+			g04: { size: { w: 1324, h: 1324 }, off: { x:  305, y: 748 } },
+			g05: { size: { w:  726, h:  726 }, off: { x: 1083, y: 611 } }
+		}, { x: 320, y: 1195 }, { lat: 93.977, lng: 59.188 }, scale),
+	villageDrop1: calcInteriorBounds({
+			g06: { size: { w: 498, h: 498 }, off: { x: 0, y: 0 } }
+		}, { x: 439, y: 55 }, { lat: 97.383, lng: 62.602 }, scale),
+	villageDrop2: calcInteriorBounds({
+			g07: { size: { w: 666, h: 666 }, off: { x: 0, y: 0 } }
+		}, { x: 506, y: 127 }, { lat: 97.234, lng: 61.102 }, scale)
 }; };
 
 registerMap({
@@ -4631,5 +4698,5 @@ registerMap({
 	minNativeZoom: 2,
 	maxNativeZoom: 6,
 	initialZoom:   2,
-	getMapData:    getMapData
+	getMapData:    function() { return getMapData(calcInteriors(256.0)); }
 }); }

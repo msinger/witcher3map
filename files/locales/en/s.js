@@ -23,6 +23,10 @@ window.i18nData.en.s = {
 		theNewPort:       { label: "The New Port" },
 		uriallaHarborInn: { label: "Urialla Harbor Inn" }
 	},
+	interior: {
+		icegiant_troll_cave:   { label: "Ice Troll Tunnels" },
+		icegiant_village_cave: { label: "Harpy Cave" }
+	},
 	poi: {
 		birna: {
 			label: "Birna Bran",
