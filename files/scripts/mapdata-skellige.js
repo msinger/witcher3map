@@ -3562,7 +3562,8 @@
 		id:          "blacksmith_pid"
 	}, {
 		coords:      [121.593,147.219],
-		id:          "herbalist_pid"
+		id:          "herbalist_pid",
+		level:       "#12, 13 & 14"
 	}],
 	// ----------------- Places of Power ----------------
 	pop: [{
@@ -4699,7 +4700,8 @@
 		name:        "inheritance"
 	}, {
 		coords:      [122.636,153.610],
-		name:        "marks"
+		name:        "marks",
+		notInGame:   true
 	}, {
 		coords:      [181.718,136.438],
 		name:        "unlucky"

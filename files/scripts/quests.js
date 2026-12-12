@@ -65,7 +65,7 @@ var quests = {
 		name:       "griffin",
 		level:      24,
 		region:     "velen",
-		after:      "sidequest.masterarmor"
+		notBefore:  "sidequest.masterarmor"
 	}, {
 		name:       "groom",
 		level:      19,

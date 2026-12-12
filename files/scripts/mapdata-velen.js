@@ -1101,10 +1101,10 @@
 		name:        "bilgehag",
 		level:       "#20",
 	}, {
-		coords:      [132.000,69.516],  // 1x Cyclops (L18) (in crow_perch/cp11_handmans_glade)
+		coords:      [132.000,69.516],  // 1x Cyclops (L19) (in crow_perch/cp11_handmans_glade)
 		id:          "guardedSheep",
 		name:        "cyclops",
-		level:       "#18",
+		level:       "#19",
 		after:       "contract.griffin"
 	}, {
 		coords:      [98.578,21.844],   // 1x {6h-18h: Noonwraith, 18h-6h: Nightwraith} (L15) (in nml_w_012)
