@@ -3878,7 +3878,7 @@
 		}]
 	}, {
 		coords:      [126.898,139.922],
-		sells:       ["food"], // TODO: Placeholder. Check inventory.
+		sells:       ["maps", "crafting"],
 		cleared:     "deadGryphonCamp",
 		routes: [{
 			name:    "shopkeeper.label",
@@ -3893,7 +3893,7 @@
 		}]
 	}, {
 		coords:      [125.609,148.734],
-		sells:       ["food"], // TODO: Placeholder. Check inventory.
+		desc:        "s:shopkeeper.broken.desc",
 		cleared:     "herbalist_pid",
 		after:       "treasurehunt.praised",
 		routes: [{
