@@ -884,7 +884,8 @@ window.i18nData.en.general = {
 	},
 	herbalist: {
 		label: "Herbalist",
-		desc:  "Here you can buy alchemy ingredients."
+		desc:  "__?this.sells:Sells _\\_this.sells[, ]@shopkeeper_\\_.__" +
+		       "__?!this.sells:Here you can buy alchemy ingredients.__"
 	},
 	hidden: {
 		label: "Hidden Treasure",
@@ -1265,23 +1266,24 @@ window.i18nData.en.general = {
 	shopkeeper: {
 		label: "Shopkeeper",
 		desc:  "Sells __this.sells[, ]@shopkeeper__.",
-		alchemy:    { label: "alchemy supplies" },
-		armor:      { label: "armor" },
-		clothes:    { label: "clothes" },
-		crafting:   { label: "crafting supplies" },
-		drinks:     { label: "drinks" },
-		dye:        { label: "dye" },
-		dyeRemover: { label: "dye remover" },
-		fish:       { label: "fish" },
-		food:       { label: "food" },
-		gemDust:    { label: "gem dust (crafting supplies)" },
-		gwent:      { label: "Gwent cards" },
-		jewellery:  { label: "jewellery (crafting supplies)" },
-		maps:       { label: "maps" },
-		paintings:  { label: "paintings" },
-		recipes:    { label: "recipes" },
-		runestones: { label: "runestones" },
-		weapons:    { label: "weapons" },
+		alchemy:         { label: "alchemy supplies" },
+		armor:           { label: "armor" },
+		clearancePotion: { label: "'Potion of Clearance' (1000 gold)" },
+		clothes:         { label: "clothes" },
+		crafting:        { label: "crafting supplies" },
+		drinks:          { label: "drinks" },
+		dye:             { label: "dye" },
+		dyeRemover:      { label: "dye remover" },
+		fish:            { label: "fish" },
+		food:            { label: "food" },
+		gemDust:         { label: "gem dust (crafting supplies)" },
+		gwent:           { label: "Gwent cards" },
+		jewellery:       { label: "jewellery (crafting supplies)" },
+		maps:            { label: "maps" },
+		paintings:       { label: "paintings" },
+		recipes:         { label: "recipes" },
+		runestones:      { label: "runestones" },
+		weapons:         { label: "weapons" },
 		banker: {
 			label: "Banker",
 			desc:  "You can exchange your unusable currency or borrow gold here."

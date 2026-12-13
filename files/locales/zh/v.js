@@ -103,7 +103,7 @@ window.i18nData.zh.v = {
 		gildorf: {
 			label: "吉爾多夫",
 			desc:  "販賣__shopkeeper.alchemy__、__shopkeeper.gemDust__、任務物品（「__sidequest.darkness__」、" +
-			       "「__sidequest.nobleman__」和「__mainquest.tango__」），以及__v:shopkeeper.clearancePotion__。"
+			       "「__sidequest.nobleman__」和「__mainquest.tango__」），以及__shopkeeper.clearancePotion__。"
 		},
 		keira:         { label: "凱拉・梅茲" },
 		loanShark:     { label: "高利貸商人" },
@@ -111,7 +111,6 @@ window.i18nData.zh.v = {
 		vivaldi:       { label: "维姆・维瓦尔第" },
 		racingBlinders:        { label: "「賽馬馬眼罩」（+四十）" },
 		ruggedSaddlebags:      { label: "「耐用馬鞍袋」（+七十）" },
-		clearancePotion:       { label: "「還原魔藥」（一千克朗）" },
 		emptyBottles:          { label: "空瓶" },
 		zerrikanianSaddlebags: { label: "「瑟瑞卡尼亞馬鞍袋」（+一百）" },
 		paintMerchant:   { desc: "任務物品（「__sidequest.volunteer__」）、皮革和__shopkeeper.drinks__。" },

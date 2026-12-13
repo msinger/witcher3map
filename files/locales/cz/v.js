@@ -107,7 +107,7 @@ window.i18nData.cz.v = {
 		gildorf: {
 			label: "Gildorf",
 			desc:  "Prodává __shopkeeper.alchemy__, __shopkeeper.gemDust__, úkolové předměty („__sidequest.darkness__“, " +
-			       "„__sidequest.nobleman__“ a „__mainquest.tango__“) a __v:shopkeeper.clearancePotion__."
+			       "„__sidequest.nobleman__“ a „__mainquest.tango__“) a __shopkeeper.clearancePotion__."
 		},
 		keira:         { label: "Keira Metz" },
 		loanShark:     { label: "Lichvář" },
@@ -115,7 +115,6 @@ window.i18nData.cz.v = {
 		vivaldi:       { label: "Vimme Vivaldi" },
 		racingBlinders:        { label: "„Závodní klapky na oči“ (+40)" },
 		ruggedSaddlebags:      { label: "„Drsné sedlové brašny“ (+70)" },
-		clearancePotion:       { label: "„Elixír očisty“ (1000 korun)" },
 		emptyBottles:          { label: "prázdné lahve" },
 		zerrikanianSaddlebags: { label: "„Zerrikánské sedlové brašny“ (+100)" },
 		paintMerchant:   { desc: "Úkolový předmět („__sidequest.volunteer__”), usně a __shopkeeper.drinks__." },

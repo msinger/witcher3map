@@ -278,7 +278,8 @@ window.i18nData.cz.general = {
 	},
 	herbalist: {
 		label: "Bylinkář",
-		desc:  "Zde si můžeš koupit alchymistické přísady."
+		desc:  "__?this.sells:Prodává _\\_this.sells[, ]@shopkeeper_\\_.__" +
+		       "__?!this.sells:Zde si můžeš koupit alchymistické přísady.__"
 	},
 	hidden: {
 		label: "Ukrytý poklad",
@@ -521,23 +522,24 @@ window.i18nData.cz.general = {
 	shopkeeper: {
 		label: "Obchodník",
 		desc:  "Prodává __this.sells[, ]@shopkeeper__.",
-		alchemy:    { label: "alchymistické zásoby" },
-		armor:      { label: "zbroje" },
-		clothes:    { label: "oblečení" },
-		crafting:   { label: "výrobní zásoby" },
-		drinks:     { label: "pití" },
-		dye:        { label: "barvivo na zbroj" },
-		dyeRemover: { label: "odstraňovač barviv" },
-		fish:       { label: "ryby" },
-		food:       { label: "jídlo" },
-		gemDust:    { label: "prášek z drahokamů (výrobní zásoby)" },
-		gwent:      { label: "gwintové karty" },
-		jewellery:  { label: "bižuterie (výrobní zásoby)" },
-		maps:       { label: "mapy" },
-		paintings:  { label: "obrazy" },
-		recipes:    { label: "recepty" },
-		runestones: { label: "runové kameny" },
-		weapons:    { label: "zbraně" },
+		alchemy:         { label: "alchymistické zásoby" },
+		armor:           { label: "zbroje" },
+		clearancePotion: { label: "„Elixír očisty“ (1000 korun)" },
+		clothes:         { label: "oblečení" },
+		crafting:        { label: "výrobní zásoby" },
+		drinks:          { label: "pití" },
+		dye:             { label: "barvivo na zbroj" },
+		dyeRemover:      { label: "odstraňovač barviv" },
+		fish:            { label: "ryby" },
+		food:            { label: "jídlo" },
+		gemDust:         { label: "prášek z drahokamů (výrobní zásoby)" },
+		gwent:           { label: "gwintové karty" },
+		jewellery:       { label: "bižuterie (výrobní zásoby)" },
+		maps:            { label: "mapy" },
+		paintings:       { label: "obrazy" },
+		recipes:         { label: "recepty" },
+		runestones:      { label: "runové kameny" },
+		weapons:         { label: "zbraně" },
 		banker: {
 			label: "Bankéř",
 			desc:  "Zde si můžeš vyměnit peníze nebo požádat o půjčku."

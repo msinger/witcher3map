@@ -274,7 +274,8 @@ window.i18nData.tr.general = {
 	},
 	herbalist: {
 		label: "Otacı",
-		desc:  "Buradan simya malzemeler satın alabilirsiniz."
+		desc:  "__?this.sells:Satış: _\\_this.sells[, ]@shopkeeper_\\_.__" +
+		       "__?!this.sells:Burada simya malzemeleri satın alabilirsiniz.__"
 	},
 	hidden: {
 		label: "Gizli Hazine",
@@ -517,23 +518,24 @@ window.i18nData.tr.general = {
 	shopkeeper: {
 		label: "Satıcı",
 		desc:  "Satış: __this.sells[, ]@shopkeeper__.",
-		alchemy:    { label: "simya malzemeleri" },
-		armor:      { label: "zırh" },
-		clothes:    { label: "giysi" },
-		crafting:   { label: "zanaat malzemeleri" },
-		drinks:     { label: "içecek" },
-		dye:        { label: "zırh boyası" },
-		dyeRemover: { label: "boya çıkarıcı" },
-		fish:       { label: "balık" },
-		food:       { label: "yiyecek" },
-		gemDust:    { label: "mücevher tozu (zanaat malzemeleri)" },
-		gwent:      { label: "Gwent kartları" },
-		jewellery:  { label: "müvecher (zanaat malzemeleri)" },
-		maps:       { label: "harita" },
-		paintings:  { label: "tablolar" },
-		recipes:    { label: "yemek tarifleri" },
-		runestones: { label: "rün taşları" },
-		weapons:    { label: "silah" },
+		alchemy:         { label: "simya malzemeleri" },
+		armor:           { label: "zırh" },
+		clearancePotion: { label: "'Temizleme İksiri' (1000 altın)" },
+		clothes:         { label: "giysi" },
+		crafting:        { label: "zanaat malzemeleri" },
+		drinks:          { label: "içecek" },
+		dye:             { label: "zırh boyası" },
+		dyeRemover:      { label: "boya çıkarıcı" },
+		fish:            { label: "balık" },
+		food:            { label: "yiyecek" },
+		gemDust:         { label: "mücevher tozu (zanaat malzemeleri)" },
+		gwent:           { label: "Gwent kartları" },
+		jewellery:       { label: "müvecher (zanaat malzemeleri)" },
+		maps:            { label: "harita" },
+		paintings:       { label: "tablolar" },
+		recipes:         { label: "yemek tarifleri" },
+		runestones:      { label: "rün taşları" },
+		weapons:         { label: "silah" },
 		banker: {
 			label: "Bankacı",
 			desc:  "Burada, kullanılamayan dövizinizi takas edebilir yada altın ödünç alabilirsiniz."

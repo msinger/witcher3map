@@ -281,7 +281,8 @@ window.i18nData.pl.general = {
 	},
 	herbalist: {
 		label: "Zielarz",
-		desc:  "Tu możesz kupić składniki alchemiczne."
+		desc:  "__?this.sells:Sprzedaje _\\_this.sells[, ]@shopkeeper_\\_.__" +
+		       "__?!this.sells:Tu możesz kupić składniki alchemiczne.__"
 	},
 	hidden: {
 		label: "Ukryty skarb",
@@ -524,23 +525,24 @@ window.i18nData.pl.general = {
 	shopkeeper: {
 		label: "Sklepikarz",
 		desc:  "Sprzedaje __this.sells[, ]@shopkeeper__.",
-		alchemy:    { label: "składniki alchemiczne" },
-		armor:      { label: "pancerze" },
-		clothes:    { label: "ubrania" },
-		crafting:   { label: "składniki rzemieślnicze" },
-		drinks:     { label: "napoje" },
-		dye:        { label: "zbroję" },
-		dyeRemover: { label: "usuwanie barwników" },
-		fish:       { label: "ryby" },
-		food:       { label: "jedzenie" },
-		gemDust:    { label: "pyły z klejnotów (składniki rzemieślnicze)" },
-		gwent:      { label: "karty do Gwinta" },
-		jewellery:  { label: "klejnoty (składniki rzemieślnicze)" },
-		maps:       { label: "mapy" },
-		paintings:  { label: "ubrania" },
-		recipes:    { label: "receptury" },
-		runestones: { label: "runy" },
-		weapons:    { label: "bronie" },
+		alchemy:         { label: "składniki alchemiczne" },
+		armor:           { label: "pancerze" },
+		clearancePotion: { label: '"Eliksir Oczyszczenia" (1000 Koron)' },
+		clothes:         { label: "ubrania" },
+		crafting:        { label: "składniki rzemieślnicze" },
+		drinks:          { label: "napoje" },
+		dye:             { label: "zbroję" },
+		dyeRemover:      { label: "usuwanie barwników" },
+		fish:            { label: "ryby" },
+		food:            { label: "jedzenie" },
+		gemDust:         { label: "pyły z klejnotów (składniki rzemieślnicze)" },
+		gwent:           { label: "karty do Gwinta" },
+		jewellery:       { label: "klejnoty (składniki rzemieślnicze)" },
+		maps:            { label: "mapy" },
+		paintings:       { label: "ubrania" },
+		recipes:         { label: "receptury" },
+		runestones:      { label: "runy" },
+		weapons:         { label: "bronie" },
 		banker: {
 			label: "Bankier",
 			desc:  "Tutaj możesz wymienić walutę lub pożyczyć pieniądze."

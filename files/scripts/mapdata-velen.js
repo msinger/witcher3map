@@ -83,7 +83,7 @@
 		coords:      [90.109,47.906],
 		id:          "keira",
 		extraLabel:  "v:alchemy.keira.label",
-		sells:       ["alchemy", "recipes", "runestones", "v:clearancePotion"],
+		sells:       ["alchemy", "recipes", "runestones", "clearancePotion"],
 		before:      "sidequest.favor"
 	}],
 	// ----------------- Armorers -----------------------

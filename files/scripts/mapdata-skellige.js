@@ -258,16 +258,15 @@
 		             [138.438,124.156],
 		             [105.239,160.969],
 		             [113.641,164.172],
-		             [116.765,156.266],
-		             [135.687,161.625],
-		             [135.578,162.547],
-		             [135.860,163.703]]
+		             [116.765,156.266]]
 	}, {
 		coords:      [[135.938,165.328],
 		             [189.781,174.469],
 		             [130.984,147.969],
 		             [127.375,226.437],
-		             [128.656,226.266]],
+		             [128.656,226.266],
+		             [135.578,162.547],
+		             [135.687,161.625]],
 		notInGame:   true
 	}, {
 		coords:      [138.875,216.234],
@@ -324,8 +323,7 @@
 		coords:      [142.250,132.125],
 		groupId:     "disturbed_crypt"
 	}, {
-		coords:      [137.187,164.156],
-		notBefore:   "sidequest.practicum"
+		coords:      [137.187,164.156]
 	}, {
 		coords:      [150.469,150.968],
 		groupId:     "yustianna_grotto"
@@ -414,6 +412,10 @@
 		             [111.523,55.906]],
 		notInGame:   true,
 		groupId:     "ice_troll_cave_balcony"
+	}, {
+		coords:      [135.860,163.703],
+		notInGame:   true,
+		groupId:     "yolar_cave"
 	}],
 	// ----------------- Events -------------------------
 	event: [{
@@ -699,6 +701,12 @@
 	}, {
 		coords:      [121.500,146.797],
 		rescueFrom:  "herbalist_pid"
+	}, {
+		coords:      [135.383,163.398],
+		extraLabel:  "s:herbalist.yolar.label",
+		sells:       ["alchemy", "clearancePotion"],
+		underground: true,
+		entrances:   "yolar_cave"
 	}],
 	// ----------------- Hidden Treasure ----------------
 	hidden: [{

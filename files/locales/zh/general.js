@@ -272,7 +272,8 @@ window.i18nData.zh.general = {
 	},
 	herbalist: {
 		label: "草藥師",
-		desc:  "這裡你可買到煉金配方。"
+		desc:  "__?this.sells:販賣_\\_this.sells[、]@shopkeeper_\\_。__" +
+		       "__?!this.sells:這裡你可買到煉金配方。__"
 	},
 	hidden: {
 		label: "隱藏的寶藏",
@@ -514,23 +515,24 @@ window.i18nData.zh.general = {
 	shopkeeper: {
 		label: "商店老闆",
 		desc:  "販賣__this.sells[、]@shopkeeper__。",
-		alchemy:    { label: "煉金材料" },
-		armor:      { label: "武器" },
-		clothes:    { label: "衣服" },
-		crafting:   { label: "工藝材料" },
-		drinks:     { label: "飲料" },
-		dye:        { label: "盔甲染料" },
-		dyeRemover: { label: "染料去除劑" },
-		fish:       { label: "魚" },
-		food:       { label: "食物" },
-		gemDust:    { label: "寶石塵（工藝材料）" },
-		gwent:      { label: "昆特牌" },
-		jewellery:  { label: "珠寶（工藝耗材）" },
-		maps:       { label: "地圖" },
-		paintings:  { label: "繪畫" },
-		recipes:    { label: "配方" },
-		runestones: { label: "符石" },
-		weapons:    { label: "武器" },
+		alchemy:         { label: "煉金材料" },
+		armor:           { label: "武器" },
+		clearancePotion: { label: "「還原魔藥」（一千克朗）" },
+		clothes:         { label: "衣服" },
+		crafting:        { label: "工藝材料" },
+		drinks:          { label: "飲料" },
+		dye:             { label: "盔甲染料" },
+		dyeRemover:      { label: "染料去除劑" },
+		fish:            { label: "魚" },
+		food:            { label: "食物" },
+		gemDust:         { label: "寶石塵（工藝材料）" },
+		gwent:           { label: "昆特牌" },
+		jewellery:       { label: "珠寶（工藝耗材）" },
+		maps:            { label: "地圖" },
+		paintings:       { label: "繪畫" },
+		recipes:         { label: "配方" },
+		runestones:      { label: "符石" },
+		weapons:         { label: "武器" },
 		banker: {
 			label: "銀行家",
 			desc:  "你可以在這裡換錢及借錢。"

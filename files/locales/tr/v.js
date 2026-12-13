@@ -108,7 +108,7 @@ window.i18nData.tr.v = {
 		gildorf: {
 			label: "Gildorf",
 			desc:  "Simya malzemeleri, __shopkeeper.gemDust__, görev öğeleri ('__sidequest.darkness__', " +
-			       "'__sidequest.nobleman__' ve '__mainquest.tango__') ve __v:shopkeeper.clearancePotion__ satar."
+			       "'__sidequest.nobleman__' ve '__mainquest.tango__') ve __shopkeeper.clearancePotion__ satar."
 		},
 		keira:         { label: "Keira Metz" },
 		loanShark:     { label: "Tefeci" },
@@ -116,7 +116,6 @@ window.i18nData.tr.v = {
 		vivaldi:       { label: "Vimme Vivaldi" },
 		racingBlinders:        { label: "'Yarış Atı Gözlüğü'(+40)" },
 		ruggedSaddlebags:      { label: "'Sağlam Sele' (+70)" },
-		clearancePotion:       { label: "'Temizleme İksiri' (1000 altın)" },
 		emptyBottles:          { label: "boş şişe" },
 		zerrikanianSaddlebags: { label: "'Zerrikania Seleleri' (+100)" },
 		paintMerchant:   { desc: "Görev eşyası ('__sidequest.volunteer__'), deri ve __shopkeeper.drinks__ satar." },

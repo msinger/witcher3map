@@ -168,14 +168,13 @@ window.i18nData.en.v = {
 		gildorf: {
 			label: "Gildorf",
 			desc:  "Sells __shopkeeper.alchemy__, __shopkeeper.gemDust__, quest items ('__sidequest.darkness__', " +
-			       "'__sidequest.nobleman__' and '__mainquest.tango__'), and __v:shopkeeper.clearancePotion__."
+			       "'__sidequest.nobleman__' and '__mainquest.tango__'), and __shopkeeper.clearancePotion__."
 		},
 		loanShark:     { label: "Loan Shark" },
 		quartermaster: { label: "Quartermaster" },
 		vivaldi:       { label: "Vimme Vivaldi" },
 		racingBlinders:        { label: "'Racing Horse Blinders' (+40)" },
 		ruggedSaddlebags:      { label: "'Rugged Saddlebags' (+70)" },
-		clearancePotion:       { label: "'Potion of Clearance' (1000 gold)" },
 		emptyBottles:          { label: "empty bottles" },
 		zerrikanianSaddlebags: { label: "'Zerrikanian Saddlebags' (+100)" },
 		paintMerchant:   { desc: "Sells quest item ('__sidequest.volunteer__'), hides, and __shopkeeper.drinks__." },

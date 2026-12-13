@@ -106,7 +106,7 @@ window.i18nData.ru.v = {
 		gildorf: {
 			label: "Gildorf",
 			desc:  "Продаёт __shopkeeper.alchemy__, __shopkeeper.gemDust__, предметы для квеста («__sidequest.darkness__», " +
-			       "«__sidequest.nobleman__» и «__mainquest.tango__») и __v:shopkeeper.clearancePotion__."
+			       "«__sidequest.nobleman__» и «__mainquest.tango__») и __shopkeeper.clearancePotion__."
 		},
 		keira:         { label: "Кейра Мец" },
 		loanShark:     { label: "Ростовщик" },
@@ -114,7 +114,6 @@ window.i18nData.ru.v = {
 		vivaldi:       { label: "Вимме Вивальди" },
 		racingBlinders:        { label: "«Шпоры для скачек» (+40)" },
 		ruggedSaddlebags:      { label: "«Укрепленные седельные сумки» (+70)" },
-		clearancePotion:       { label: "«Элексир очищения» (1000 крон)" },
 		emptyBottles:          { label: "пустые бутылки" },
 		zerrikanianSaddlebags: { label: "«Зерриканскую сумку» (+100)" },
 		paintMerchant:   { desc: "Предмет для задания ('__sidequest.volunteer__'), шкуры и __shopkeeper.drinks__." },

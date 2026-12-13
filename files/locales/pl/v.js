@@ -105,7 +105,7 @@ window.i18nData.pl.v = {
 		gildorf: {
 			label: "Gildorf",
 			desc:  "Sprzedaje __shopkeeper.alchemy__, __shopkeeper.gemDust__, przedmioty zadania („__sidequest.darkness__”, " +
-			       "„__sidequest.nobleman__” i „__mainquest.tango__”) oraz __v:shopkeeper.clearancePotion__."
+			       "„__sidequest.nobleman__” i „__mainquest.tango__”) oraz __shopkeeper.clearancePotion__."
 		},
 		keira:         { label: "Keira Metz" },
 		loanShark:     { label: "Lichwiarz" },
@@ -113,7 +113,6 @@ window.i18nData.pl.v = {
 		vivaldi:       { label: "Vimmego Vivaldiego" },
 		racingBlinders:        { label: '"Wyścigowe klapy dla konia" (+40)' },
 		ruggedSaddlebags:      { label: '"Wzmocnione Juki" (+70)' },
-		clearancePotion:       { label: '"Eliksir Oczyszczenia" (1000 Koron)' },
 		emptyBottles:          { label: "puste butelki" },
 		zerrikanianSaddlebags: { label: '"Zerrikańskie Juki" (+100)' },
 		paintMerchant:   { desc: "Przedmiot misji („__sidequest.volunteer__”), skórki i __shopkeeper.drinks__." },

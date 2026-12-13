@@ -277,7 +277,8 @@ window.i18nData.ru.general = {
 	},
 	herbalist: {
 		label: "Травник",
-		desc:  "Здесь можно купить алхимические ингредиенты."
+		desc:  "__?this.sells:Продает _\\_this.sells[, ]@shopkeeper_\\_.__" +
+		       "__?!this.sells:Здесь можно купить алхимические ингредиенты.__"
 	},
 	hidden: {
 		label: "Спрятанное сокровище",
@@ -520,23 +521,24 @@ window.i18nData.ru.general = {
 	shopkeeper: {
 		label: "Продавец",
 		desc:  "Продает __this.sells[, ]@shopkeeper__.",
-		alchemy:    { label: "алхимические ингредиенты" },
-		armor:      { label: "брони" },
-		clothes:    { label: "одежду" },
-		crafting:   { label: "ингредиенты для крафтинга" },
-		drinks:     { label: "напитки" },
-		dye:        { label: "краску для брони" },
-		dyeRemover: { label: "средство для удаления краски" },
-		fish:       { label: "рыбу" },
-		food:       { label: "еду" },
-		gemDust:    { label: "пыль из самоцветов (материалы для ремесла)" },
-		gwent:      { label: "карты для Гвинт" },
-		jewellery:  { label: "ингредиенты для крафтинга" },
-		maps:       { label: "карты" },
-		paintings:  { label: "картины" },
-		recipes:    { label: "рецепты" },
-		runestones: { label: "рунные камни" },
-		weapons:    { label: "оружие" },
+		alchemy:         { label: "алхимические ингредиенты" },
+		armor:           { label: "брони" },
+		clearancePotion: { label: "«Элексир очищения» (1000 крон)" },
+		clothes:         { label: "одежду" },
+		crafting:        { label: "ингредиенты для крафтинга" },
+		drinks:          { label: "напитки" },
+		dye:             { label: "краску для брони" },
+		dyeRemover:      { label: "средство для удаления краски" },
+		fish:            { label: "рыбу" },
+		food:            { label: "еду" },
+		gemDust:         { label: "пыль из самоцветов (материалы для ремесла)" },
+		gwent:           { label: "карты для Гвинт" },
+		jewellery:       { label: "ингредиенты для крафтинга" },
+		maps:            { label: "карты" },
+		paintings:       { label: "картины" },
+		recipes:         { label: "рецепты" },
+		runestones:      { label: "рунные камни" },
+		weapons:         { label: "оружие" },
 		banker: {
 			label: "Банкир",
 			desc:  "Можно обменять валюту или взять золото в долг."

@@ -14,6 +14,9 @@ window.i18nData.en.s = {
 			desc:  "The Undvik boatyards were once famed for their longships, which, while neither particularly swift nor yare, were extremely durable. Cautious merchants from every corner of the world would order their wares be hauled in vessels made on Undvik."
 		}
 	},
+	herbalist: {
+		yolar: { label: "Yolar" }
+	},
 	innkeep: {
 		arinbjornInn:     { label: "Arinbjorn Inn" },
 		jonas:            { label: "Jonas" },
