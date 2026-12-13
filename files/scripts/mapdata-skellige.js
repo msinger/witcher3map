@@ -2158,6 +2158,7 @@
 		name:        "cyclops",
 		level:       "#21",
 		once:        true,
+		after:       "contract.miners",
 		areas: [{
 			name: "monster.spawn",
 			coords: [[141.563,141.359], [141.797,142.844], [139.453,143.672], [139.188,141.406]]
@@ -2260,6 +2261,7 @@
 		level:       "#18",
 		underground: true,
 		entrances:   "miners_cave",
+		after:       "contract.miners",
 		areas: [{
 			name: "monster.spawn",
 			coords: [[144.938,140.641], [144.938,142.391], [143.234,142.391], [143.234,140.641]]
@@ -2614,6 +2616,7 @@
 		coords:      [142.891,168.813], // 4x-6x Drowned Dead (L18) (in _ard_skellig/ard_skellig_18/drowners_group4)
 		name:        "drowneddead",
 		level:       "#18",
+		notDuring:   "sidequest.blade",
 		areas: [{
 			name: "monster.spawn",
 			coords: [[143.688,168.922], [142.906,170.156], [141.578,169.219], [142.375,167.891]]
@@ -2625,6 +2628,14 @@
 		areas: [{
 			name: "monster.spawn",
 			coords: [[125.516,167.547], [124.563,168.984], [123.047,167.938], [124.047,166.484]]
+		}]
+	}, {
+		coords:      [140.750,168.250], // 7x White Wolf (L15) (in _ard_skellig/ard_skellig_18/wolves_group1)
+		name:        "whitewolf",
+		level:       "#15",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[141.531,167.672], [141.266,169.141], [140.000,169.078], [140.266,167.406]]
 		}]
 	}, {
 		coords:      [136.578,167.172], // 7x White Wolf (L15) (in _ard_skellig/ard_skellig_18/wolves_group2)
