@@ -640,8 +640,11 @@
 	}],
 	// ----------------- Harbors ------------------------
 	harbor: [{
-		coords:      [[159.813,135.391],
-		             [141.344,51.438]]
+		coords:      [159.813,135.391],
+		name:        "s:signpost.ancientCrypt"
+	}, {
+		coords:      [141.344,51.438],
+		name:        "s:signpost.thePaliGapCoast"
 	}, {
 		coords:      [147.422,122.953],
 		name:        "s:signpost.kaerTroldeHarbor"
