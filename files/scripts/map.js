@@ -169,6 +169,7 @@ var draw_colors = {
 	"monster/forktail":       "#91934c",
 	"monster/gargoyle":       "#203712",
 	"monster/garkain":        "#be7976",
+	"monster/ghost":          "#1b1b1b",
 	"monster/ghoul":          "#a8536b",
 	"monster/giantcentipede": "#1a1213",
 	"monster/golem":          "#383430",

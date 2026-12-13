@@ -1140,6 +1140,7 @@ window.i18nData.en.general = {
 		forktail:       { label: "Forktail",        link: "https://witcher.fandom.com/wiki/Forktail" },
 		gargoyle:       { label: "Gargoyle",        link: "https://witcher.fandom.com/wiki/Gargoyle" },
 		garkain:        { label: "Garkain",         link: "https://witcher.fandom.com/wiki/Garkain" },
+		ghost:          { label: "Ghost",           link: "https://witcher.fandom.com/wiki/Ghost" },
 		ghoul:          { label: "Ghoul",           link: "https://witcher.fandom.com/wiki/Ghoul" },
 		giantcentipede: { label: "Giant Centipede", link: "https://witcher.fandom.com/wiki/Giant_centipede" }, // scolopendromorph
 		golem:          { label: "Golem",           link: "https://witcher.fandom.com/wiki/Golem" },

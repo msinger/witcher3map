@@ -906,6 +906,7 @@
 		label:       "s:interior.sunstone_cave.label",
 		floors: [{
 			label:     "interior.levelB3.label",
+			entrances: "sunstone_cave",
 			images: [{
 				bounds: i.sunstone.s01,
 				file:   "s/interiors/skellige_elven_hidden_cave_entrance_tile_17_19_01_merge.png"
@@ -924,6 +925,7 @@
 			}]
 		}, {
 			label:     "interior.levelB1.label",
+			entrances: "sunstone_den",
 			images: [{
 				bounds: i.sunstone.e02,
 				file:   "s/interiors/hidden_elven_cave_exit_route_02.png"
@@ -3502,8 +3504,10 @@
 		coords:      [62.827,192.032],
 		groupId:     "harviken_den"
 	}, {
-		coords:      [150.031,136.219],
-		groupId:     "sunstone_cave"
+		coords:      [150.086,136.016], // 1x Ghost (L31)
+		groupId:     "sunstone_den",
+		name:        "ghost",
+		level:       "#31"
 	}, {
 		coords:      [110.485,128.109],
 		groupId:     "fornhala_den"

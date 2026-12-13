@@ -151,6 +151,7 @@ var monster_map = {
 	drowneddead:     "drowner",
 	ekhidna:         "siren",
 	erynia:          "harpy",
+	ghost:           "wraith",
 	mucknixer:       "drowner",
 	nekkerwarrior:   "nekker",
 	rabidrocktroll:  "rocktroll",
