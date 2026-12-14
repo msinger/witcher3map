@@ -1399,7 +1399,7 @@
 		coords:      [195.391,171.719], // 5x-7x Ekhidna (L19) (in _an_skellig/an_skellig_01/siren_01)
 		name:        "ekhidna",
 		level:       "#19",
-		notDuring:   "sidequest.nowheres",
+		after:       "sidequest.nowheres",
 		areas: [{
 			name: "monster.spawn",
 			coords: [[197.875,171.578], [196.094,173.391], [193.109,173.141], [194.156,170.766], [196.531,169.656]]
@@ -1424,9 +1424,9 @@
 			coords: [[197.297,184.109], [197.375,184.875], [195.859,185.203], [195.922,184.547]]
 		}]
 	}, {
-		coords:      [194.547,175.484], // 1x Cyclops (L16) (in _an_skellig/an_skellig_01/cyclop_01)
+		coords:      [194.547,175.484], // 1x Cyclops (L21) (in _an_skellig/an_skellig_01/cyclop_01)
 		name:        "cyclops",
-		level:       "#16",
+		level:       "#21",
 		once:        true,
 		areas: [{
 			name: "monster.spawn",
@@ -3563,7 +3563,9 @@
 	}],
 	// ----------------- Monster Nests ------------------
 	monsternest: [{
-		coords:      [193.438,170.609]
+		coords:      [193.438,170.609],  // 2x Harpy (L13)
+		name:        "harpy",
+		level:       "#13",
 	}, {
 		coords:      [134.516,125.047],  // 3x Siren (L13), 1x Ekhidna (L19) (in ard_skellig/sk14_boats_shoreline)
 		id:          "sirenNest",
