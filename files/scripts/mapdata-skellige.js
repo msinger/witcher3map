@@ -361,7 +361,7 @@
 	}, {
 		coords:      [153.891,121.656],
 		notInGame:   true,
-		notBefore:   "sidequest.gambit",
+		during:      "sidequest.gambit",
 		groupId:     "trolde_passage"
 	}, {
 		coords:      [95.793,64.699],
@@ -3642,7 +3642,7 @@
 		extraLabel:  "pop.quen.label",
 		underground: true,
 		entrances:   "trolde_passage",
-		notBefore:   "sidequest.gambit"
+		during:      "sidequest.gambit"
 	}, {
 		coords:      [154.875,133.469],
 		id:          "igniPopSunstone",
