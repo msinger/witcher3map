@@ -32,7 +32,7 @@
 	}, {
 		coords:      [137.453,164.062],
 		extraLabel:  "s:alchemy.gremist.label",
-		notBefore:   "sidequest.practicum"
+		after:       "sidequest.practicum"
 	}],
 	// ----------------- Armorers -----------------------
 	armorer: [{
@@ -612,10 +612,10 @@
 	}],
 	// ----------------- Gwent Quests -------------------
 	gwentquest: [{
-		coords:      [135.875,165.063],
+		coords:      [135.672,161.859],
 		name:        "ermion",
 		quest:       "sidequest.gw_skellige",
-		notBefore:   "mainquest.echoes"
+		after:       "mainquest.echoes"
 	}, {
 		coords:      [137.453,164.250],
 		name:        "gremist",
@@ -623,7 +623,7 @@
 		quest:       "sidequest.gw_skellige",
 		afterQuest:  "sidequest.gw_skellige",
 		afterPlayer: "ermion",
-		notBefore:   "sidequest.practicum"
+		after:       "sidequest.practicum"
 	}, {
 		coords:      [151.375,122.390],
 		name:        "crach",
@@ -631,7 +631,8 @@
 		quest:       "sidequest.gw_skellige",
 		afterQuest:  "sidequest.gw_skellige",
 		afterPlayer: "ermion",
-		notBefore:   "mainquest.king"
+		notBefore:   "sidequest.gambit",
+		before:      "mainquest.ice"
 	}, {
 		coords:      [149.141,127.609],
 		name:        "sjusta",
@@ -646,7 +647,8 @@
 		quest:       "sidequest.gw_skellige",
 		afterQuest:  "sidequest.gw_skellige",
 		afterPlayer: "gremist",
-		notBefore:   "mainquest.king"
+		after:       "mainquest.king",
+		weakBefore:  "mainquest.bpreparations"
 	}],
 	// ----------------- Harbors ------------------------
 	harbor: [{
