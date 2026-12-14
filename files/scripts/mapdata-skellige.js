@@ -3714,7 +3714,7 @@
 		school:      "griffin",
 		items:       "silverSword"
 	}, {
-		coords:      [79.991,145.634],
+		coords:      [81.453,143.363],
 		id:          "superiorGriffinSilverSwordDiag",
 		upgrade:     "superior",
 		school:      "griffin",
