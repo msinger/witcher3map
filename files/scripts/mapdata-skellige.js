@@ -304,8 +304,11 @@
 		groupId:     "ice_giant_cave",
 		notBefore:   "sidequest.undvik"
 	}, {
-		coords:      [[78.640,145.688],
-		             [81.547,145.703]],
+		coords:      [78.640,145.688],
+		groupId:     "elverum_lighthouse_cave"
+	}, {
+		coords:      [81.547,145.703],
+		notInGame:   true,
 		groupId:     "elverum_lighthouse_cave"
 	}, {
 		coords:      [81.172,134.750],
