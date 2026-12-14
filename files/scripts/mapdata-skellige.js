@@ -473,7 +473,6 @@
 	// ----------------- Guarded Treasure ---------------
 	guarded: [{
 		coords:      [[72.344,166.219],
-		             [87.718,140.438],
 		             [197.313,106.000],
 		             [199.813,129.937],
 		             [204.875,133.063],
@@ -543,6 +542,10 @@
 		coords:      [81.298,37.812],    // 1x Cyclpos (L21)
 		name:        "cyclops",
 		level:       "#21"
+	}, {
+		coords:      [87.718,140.438],   // 2x Siren (L13), 1x Ekhidna (L19)
+		name:        "ekhidna",
+		level:       "#13 & 19"
 	}],
 	// ----------------- Gwent Players ------------------
 	gwent: [{
@@ -3540,8 +3543,10 @@
 		name:        "ghost",
 		level:       "#31"
 	}, {
-		coords:      [110.485,128.109],
-		groupId:     "fornhala_den"
+		coords:      [110.485,128.109], // multiple Nekker (L6), 1x Nekker Warrior (L12)
+		groupId:     "fornhala_den",
+		name:        "nekker",
+		level:       "#6 & 12"
 	}, {
 		coords:      [144.313,153.000], // 1x Katakan (L29)
 		// On the road before the post: {6h-21h: 1x Noonwraith (L18), 21h-6h: 1x Nightwraith (L18)} (in ard_skellig/sk25_guard_post_ruins)
