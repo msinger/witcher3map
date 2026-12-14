@@ -83,7 +83,6 @@
 		             [110.516,104.891],  // 1x Spear-2H (L14), 1x Club (L13), 1x Axe (L16) (in _ard_skellig/ard_skellig_02)
 		             [99.484,115.359],   // 1x Spear-2H (L14), 1x Club (L13), 1x Axe (L16) (in _ard_skellig/ard_skellig_05)
 		             [81.672,133.594],   // 1x Spear-2H (L14), 1x Club (L13), 1x Axe (L16) (in _ard_skellig/ard_skellig_06)
-		             [117.453,129.281],  // 1x Spear-2H (L14), 1x Club (L13), 1x Axe (L16) (in _ard_skellig/ard_skellig_10)
 		             [146.047,163.813],  // 1x Spear-2H (L14), 1x Club (L13), 1x Axe (L16) (in _ard_skellig/ard_skellig_18)
 		             [57.438,206.867],   // 1x Spear-2H (L14), 1x Club (L13), 1x Axe (L16) (in _faroe/faroe_01)
 		             [57.797,209.242],   // 1x Spear-2H (L14), 1x Club (L13), 1x Axe (L16) (in _faroe/faroe_01)
@@ -98,8 +97,13 @@
 		level:       "#13, 14 & 16",
 		notInGame:   true
 	}, {
-		disabled:    true, // Broken, beacuse the race doesn't enable it.
+		disabled:    true, // Broken, because the race doesn't enable it.
 		coords:      [119.906,150.094],  // 1x Spear-2H (L14), 1x Club (L13), 1x Axe (L16) (in _ard_skellig/ard_skellig_16)
+		level:       "#13, 14 & 16",
+		notInGame:   true
+	}, {
+		disabled:    true, // Broken, because guard area and spawn points have wrong tags.
+		coords:      [117.453,129.281],  // 1x Spear-2H (L14), 1x Club (L13), 1x Axe (L16) (in _ard_skellig/ard_skellig_10)
 		level:       "#13, 14 & 16",
 		notInGame:   true
 	}, {
