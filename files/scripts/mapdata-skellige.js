@@ -4031,7 +4031,7 @@
 		coords:      [114.594,134.672],
 		name:        "brave"
 	}, {
-		coords:      [152.750,122.609],
+		coords:      [150.742,123.039],
 		name:        "coronation"
 	}, {
 		coords:      [160.968,140.782],
