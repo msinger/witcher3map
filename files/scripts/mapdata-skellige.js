@@ -2498,6 +2498,7 @@
 		name:        "nekker",
 		level:       "#12",
 		after:       "event.woe",
+		notDuring:   "contract.wanted",
 		areas: [{
 			name: "monster.spawn",
 			coords: [[115.203,146.016], [113.188,146.391], [112.750,144.500], [114.891,144.203]]
@@ -2546,6 +2547,7 @@
 		coords:      [109.828,154.859], // 5x-6x Nekker (L18) (in _ard_skellig/ard_skellig_16/nekkers_group2_aard_skellig)
 		name:        "nekker",
 		level:       "#18",
+		notDuring:   "contract.wanted",
 		areas: [{
 			name: "monster.spawn",
 			coords: [[110.406,154.172], [110.406,155.703], [109.125,155.703], [109.125,154.172]]
