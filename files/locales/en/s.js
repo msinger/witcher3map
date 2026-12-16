@@ -74,7 +74,7 @@ window.i18nData.en.s = {
 	},
 	shopkeeper: {
 		barber: { desc: "Is also a barber." },
-		broken: { desc: "This shopkeeper is glitched and you can't enter the buy/sell menu." },
+		broken: { desc: "This shopkeeper is glitched and you may not be able to enter the buy/sell menu. Try talking to him at night when he sits at either end of his route." },
 		mastercraftedSaddle: { label: "Mastercrafted Cavalry Saddle (+75)" },
 		sjusta: { label: "Sjusta" }
 	},

@@ -31,6 +31,7 @@
 		weakBefore:  "sidequest.nithing"
 	}, {
 		coords:      [137.453,164.062],
+		sells:       ["alchemy", "recipes", "runestones", "clearancePotion"],
 		extraLabel:  "s:alchemy.gremist.label",
 		after:       "sidequest.practicum"
 	}],
@@ -3938,7 +3939,8 @@
 		}]
 	}, {
 		coords:      [125.609,148.734],
-		desc:        "s:shopkeeper.broken.desc",
+		extraDesc:   "s:shopkeeper.broken.desc",
+		sells:       ["maps", "crafting", "alchemy"],
 		cleared:     "herbalist_pid",
 		after:       "treasurehunt.praised",
 		routes: [{
