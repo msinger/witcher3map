@@ -288,8 +288,11 @@
 		coords:      [193.281,175.422],
 		groupId:     "slide_trophy_cave"
 	}, {
-		coords:      [[164.188,63.828],
-		             [164.719,66.313]],
+		coords:      [164.188,63.828],
+		groupId:     "old_watchtower_cave"
+	}, {
+		coords:      [164.719,66.313],
+		notInGame:   true,
 		groupId:     "old_watchtower_cave"
 	}, {
 		coords:      [140.500,52.875],
