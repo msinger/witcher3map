@@ -3760,7 +3760,7 @@
 		underground: true,
 		entrances:   "fart_cave"
 	}, {
-		coords:      [164.616,63.928],
+		coords:      [165.516,64.547],
 		id:          "ursineCrossbowDiag",
 		upgrade:     "#",
 		school:      "ursine",
