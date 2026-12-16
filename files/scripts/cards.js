@@ -334,12 +334,12 @@ var cards = {
 	}, {
 		id:      "card.nilfgaardian_empire.rider1",
 		name:    "rider",
-		icon:    "soldier",
+		icon:    "hero",
 		sources: "v:perchQuartermaster"
 	}, {
 		id:      "card.nilfgaardian_empire.rider2",
 		name:    "rider",
-		icon:    "soldier",
+		icon:    "hero",
 		sources: ["v:perchMerchant", "v:pitMerchant"]
 	}, {
 		id:      "card.nilfgaardian_empire.rider3",
@@ -533,7 +533,7 @@ var cards = {
 		initial: true
 	}, {
 		name:    "siegfried",
-		icon:    "melee",
+		icon:    "soldier",
 		initial: true
 	}, {
 		name:    "sile",
@@ -541,7 +541,7 @@ var cards = {
 		initial: true
 	}, {
 		name:    "stennis",
-		icon:    "melee",
+		icon:    "soldier",
 		initial: true
 	}, {
 		name:    "thaler",
@@ -743,7 +743,7 @@ var cards = {
 		sources: ["v:sturgeonInnkeep", "v:circusMerchant"]
 	}, {
 		name:    "schirru",
-		icon:    "siege",
+		icon:    "ranged",
 		sources: "v:circusMerchantGwent",
 		hos:     true
 	}, {
@@ -840,22 +840,22 @@ var cards = {
 		baw:     true
 	}, {
 		name:    "draig",
-		icon:    "siege",
+		icon:    "melee",
 		sources: "t:pheasantryInnkeepGwent",
 		baw:     true
 	}, {
 		name:    "ermion",
-		icon:    "ranged",
+		icon:    "melee",
 		sources: "t:scarletInnkeepGwent",
 		baw:     true
 	}, {
 		name:    "hjalmar",
-		icon:    "ranged",
+		icon:    "melee",
 		initial: true,
 		baw:     true
 	}, {
 		name:    "holger",
-		icon:    "siege",
+		icon:    "melee",
 		initial: true,
 		baw:     true
 	}, {
@@ -929,7 +929,7 @@ var cards = {
 		baw:     true
 	}, {
 		name:    "pirate",
-		icon:    "ranged",
+		icon:    "melee",
 		sources: "t:dupontMerchantGwent",
 		baw:     true
 	}, {
@@ -993,13 +993,13 @@ var cards = {
 		id:      "card.skellige.youngBerserker2",
 		name:    "youngBerserker",
 		icon:    "melee",
-		sources: "t:tourneyBlacksmithGwent",
+		sources: ["t:tourneyBlacksmithGwent", "t:pierreGwent"],
 		baw:     true
 	}, {
 		id:      "card.skellige.youngBerserker3",
 		name:    "youngBerserker",
 		icon:    "melee",
-		sources: "t:pierreGwent",
+		sources: ["t:tourneyBlacksmithGwent", "t:pierreGwent"],
 		baw:     true
 	}],
 	neutral: [{
@@ -1033,19 +1033,19 @@ var cards = {
 		id:      "card.neutral.darkness1",
 		name:    "darkness",
 		icon:    "ranged",
-		sources: "v:runewright",
+		sources: ["v:runewright", "v:circusMerchant"],
 		hos:     true
 	}, {
 		id:      "card.neutral.darkness2",
 		name:    "darkness",
 		icon:    "ranged",
-		sources: "v:circusMerchant",
+		sources: ["v:runewright", "v:circusMerchant"],
 		hos:     true
 	}, {
 		id:      "card.neutral.darkness3",
 		name:    "darkness",
 		icon:    "ranged",
-		sources: "v:circusMerchant",
+		sources: ["v:runewright", "v:circusMerchant"],
 		hos:     true
 	}, {
 		id:      "card.neutral.decoy1",
@@ -1064,7 +1064,7 @@ var cards = {
 		sources: "v:sevenCatsInnkeep"
 	}, {
 		name:    "elf",
-		icon:    "melee",
+		icon:    "hero",
 		sources: "gwentquest.gremist"
 	}, {
 		name:    "emiel",
