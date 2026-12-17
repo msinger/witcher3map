@@ -2174,6 +2174,7 @@
 			coords: [[138.328,133.391], [139.844,138.703], [137.875,139.500], [136.313,133.922]]
 		}]
 	}, {
+		disabled:    true, // He doesn't spawn in NextGen and Remastered. I don't know why.
 		coords:      [140.281,142.031], // 1x Cyclops (L21) (in _ard_skellig/ard_skellig_12/cyclops_01)
 		name:        "cyclops",
 		level:       "#21",
@@ -2276,6 +2277,7 @@
 			coords: [[151.000,141.922], [151.844,142.875], [150.609,143.750], [149.922,142.672]]
 		}]
 	}, {
+		disabled:    true, // They don't spawn in NextGen and Remastered. I don't know why.
 		coords:      [144.078,141.391], // 5x-6x Nekker (L18) (in _ard_skellig/ard_skellig_13/nekker_group1)
 		name:        "nekker",
 		level:       "#18",
@@ -2486,6 +2488,7 @@
 			coords: [[112.703,152.781], [111.016,153.734], [109.750,151.750], [111.578,150.688]]
 		}]
 	}, {
+		disabled:    true, // They don't spawn in NextGen and Remastered. I don't know why.
 		coords:      [124.016,150.375], // 4x-6x Mucknixer (L15) (in _ard_skellig/ard_skellig_16/drowners_group1)
 		name:        "mucknixer",
 		level:       "#15",
