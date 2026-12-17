@@ -3822,7 +3822,7 @@
 		school:      "wolven",
 		items:       "boots"
 	}, {
-		coords:      [123.000,136.172],
+		coords:      [122.844,136.297],
 		id:          "mastercraftedWolvenGauntletsDiag",
 		upgrade:     "mastercrafted",
 		school:      "wolven",
