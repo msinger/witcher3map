@@ -274,7 +274,8 @@
 		             [135.687,161.625]],
 		notInGame:   true
 	}, {
-		coords:      [138.875,216.234],
+		coords:      [[138.875,216.234],
+		             [140.891,120.438]],
 		underwater:  true,
 		notInGame:   true
 	}, {
