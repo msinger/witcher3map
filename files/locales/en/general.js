@@ -598,6 +598,10 @@ window.i18nData.en.general = {
 		},
 		hazardous2:   { desc: "", label: "Hazardous Goods (Part 2)", link: "https://witcher.fandom.com/wiki/Hazardous_Goods" },
 		hemdall:      { desc: "", label: "The Four Faces of Hemdall", link: "https://witcher.fandom.com/wiki/The_Four_Faces_of_Hemdall" },
+		ivar: {
+			label: "Ivar",
+			desc:  "You can meet Ivar here again."
+		},
 		karmic:       { desc: "", label: "Karmic Justice", link: "https://witcher.fandom.com/wiki/Karmic_Justice" },
 		looters1:     { desc: "", label: "Looters I - Revolting Peasants", link: "https://witcher.fandom.com/wiki/Looters" },
 		looters2:     { desc: "", label: "Looters II - Ghoulish Gatherers", link: "https://witcher.fandom.com/wiki/Looters" },

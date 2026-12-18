@@ -269,6 +269,10 @@ var quests = {
 		name:       "hemdall",
 		region:     "skellige"
 	}, {
+		name:       "ivar",
+		region:     "velen",
+		after:      "sidequest.spirit"
+	}, {
 		name:       "karmic",
 		region:     "novigrad"
 	}, {
