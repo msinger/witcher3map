@@ -327,7 +327,8 @@
 		groupId:     "fornhala_den"
 	}, {
 		coords:      [134.688,103.407],
-		groupId:     "pearls_cave"
+		groupId:     "pearls_cave",
+		underwater:  true
 	}, {
 		coords:      [102.437,168.375],
 		groupId:     "grotto"
