@@ -3675,9 +3675,15 @@
 	}],
 	// ----------------- Points of Interest -------------
 	poi: [{
-		coords:      [167.500,194.313],
+		coords:      [163.875,195.313],
 		label:       "s:poi.gship.label",
-		extraDesc:   "s:poi.gship.desc"
+		extraDesc:   "s:poi.gship.desc",
+		fromTime:    "#22",
+		toTime:      "#3",
+		areas: [{
+			name: "s:poi.gship.trigger",
+			coords: [[154.000,187.875], [173.750,190.250], [175.063,202.500], [152.875,202.438]]
+		}]
 	}, {
 		coords:      [149.078,152.812],
 		label:       "s:poi.poem.label",

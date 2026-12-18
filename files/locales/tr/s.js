@@ -22,8 +22,7 @@ window.i18nData.tr.s = {
 			desc:  "'__sidequest.price__' görev eşyası."
 		},
 		gship: {
-			label: "Hayalet Gemi",
-			desc:  "Genellikle 01.00 oyun saatinden hemen sonra kısa bir an için görünür."
+			label: "Hayalet Gemi"
 		},
 		horn: {
 			label: "Surboynuz Borusu",

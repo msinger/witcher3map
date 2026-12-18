@@ -22,8 +22,7 @@ window.i18nData.zh.s = {
 			desc:  "「__sidequest.price__」 任務物品。"
 		},
 		gship: {
-			label: "幽靈船",
-			desc:  "它通常在凌晨1點遊戲時間之後出現一小段時間。"
+			label: "幽靈船"
 		},
 		horn: {
 			label: "霍恩沃爾號角",

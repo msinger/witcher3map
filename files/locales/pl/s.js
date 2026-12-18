@@ -22,8 +22,7 @@ window.i18nData.pl.s = {
 			desc:  "Przedmiot zadania „__sidequest.price__”."
 		},
 		gship: {
-			label: "Statek Widmo",
-			desc:  "Zazwyczaj pojawia się to zaraz po 1 godzinie na krótki czas."
+			label: "Statek Widmo"
 		},
 		horn: {
 			label: "Róg Hornwallu",

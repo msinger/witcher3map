@@ -22,8 +22,7 @@ window.i18nData.cz.s = {
 			desc:  "Úkolový předmět „__sidequest.price__“."
 		},
 		gship: {
-			label: "Loď duchů",
-			desc:  "Obvykle se na krátký okamžik objeví těsně po 1 hodině dopoledne."
+			label: "Loď duchů"
 		},
 		horn: {
 			label: "Hradba Roh",

@@ -41,8 +41,12 @@ window.i18nData.en.s = {
 			desc:  "'__sidequest.price__' quest item."
 		},
 		gship: {
-			label: "Ghost Ship",
-			desc:  "It usually appears just after 1 AM game time for a brief moment."
+			label:   "Ghost Ship",
+			desc:    "You must not be within its trigger area when the clock hits 22:00, otherwise it won't spawn. " +
+			         "You can meditate on the island to the west or the big one to the east until 22:00 and then " +
+			         "swim towards it to get it to spawn. Don't meditate on the island south-west of it, because it's " +
+			         "too close and will prevent the spawn.",
+			trigger: "Trigger Area"
 		},
 		horn: {
 			label: "Hornwall Horn",
