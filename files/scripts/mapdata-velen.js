@@ -96,8 +96,7 @@
 		extraLabel:  "craftlevel.amateur",
 		rescueFrom:  "mulbrydale_armorer_pid"
 	}, {
-		coords:      [[82.266,40.422],
-		             [178.781,175.984]],
+		coords:      [82.266,40.422],
 		extraLabel:  "craftlevel.amateur"
 	}, {
 		coords:      [104.906,77.063],
@@ -1252,7 +1251,6 @@
 		after:       "sidequest.never"
 	}, {
 		coords:      [[158.281,166.453],
-		             [178.844,176.203],
 		             [82.453,40.422]],
 		extraLabel:  "armorer.label"
 	}, {
