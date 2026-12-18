@@ -1510,6 +1510,7 @@
 			coords: [[143.266,100.828], [141.984,103.250], [138.922,101.641], [140.109,99.391]]
 		}]
 	}, {
+		disabled:    true, // Broken, I don't know why
 		coords:      [134.164,99.836],  // 7x White Wolf (L15) (in _ard_skellig/ard_skellig_01/wolves_01)
 		name:        "whitewolf",
 		level:       "#15",
@@ -2249,6 +2250,7 @@
 			coords: [[149.828,144.250], [150.813,144.250], [151.453,148.250], [149.156,147.797], [147.625,146.172]]
 		}]
 	}, {
+		disabled:    true, // Broken, I don't know why.
 		coords:      [155.422,137.547], // 6x-8x Harpy (L19) (in _ard_skellig/ard_skellig_13/harpy_group2)
 		name:        "harpy",
 		level:       "#19",
