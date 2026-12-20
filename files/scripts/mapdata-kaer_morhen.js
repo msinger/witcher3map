@@ -112,7 +112,7 @@
 		coords:      [32.063,69.219],   // 1x Bear (L12) (in _km_01/bear_05)
 		name:        "bear",
 		level:       "#12",
-		notDuring:   "mainquest.forktail",
+		after:       "mainquest.forktail",
 		areas: [{
 			name: "monster.spawn",
 			coords: [[30.563,68.531], [32.031,68.000], [33.344,69.500], [31.969,70.719]]
@@ -209,7 +209,7 @@
 		coords:      [49.750,65.578],   // 1x Warg (L8), 6x Wolf (L5) (in _km_01/wolf_group_10)
 		name:        "wolf",
 		level:       "#5 & 8",
-		notDuring:   "mainquest.forktail",
+		after:       "mainquest.forktail",
 		areas: [{
 			name: "monster.spawn",
 			coords: [[47.000,62.875], [51.906,63.422], [52.797,66.516], [51.813,68.281], [47.031,67.516]]
@@ -226,7 +226,7 @@
 		coords:      [42.813,70.094],   // 5x-7x Harpy (L13) (in _km_01/harpies_group_09)
 		name:        "harpy",
 		level:       "#13",
-		notDuring:   "mainquest.forktail",
+		after:       "mainquest.forktail",
 		areas: [{
 			name: "monster.spawn",
 			coords: [[40.500,73.188], [40.500,69.875], [41.656,67.469], [44.125,67.063], [45.563,69.563], [43.813,72.188]]
@@ -243,7 +243,7 @@
 		coords:      [51.641,61.578],   // 1x Bear (L6) (in _km_01/bear_02)
 		name:        "bear",
 		level:       "#6",
-		notDuring:   "mainquest.forktail",
+		after:       "mainquest.forktail",
 		areas: [{
 			name: "monster.spawn",
 			coords: [[52.906,62.078], [51.781,62.563], [50.625,62.531], [51.016,59.906], [52.547,61.141]]
@@ -270,7 +270,7 @@
 		coords:      [62.750,53.000],   // 1x Warg (L8), 6x Wolf (L5) (in _km_01/wolf_group_07)
 		name:        "wolf",
 		level:       "#5 & 8",
-		notDuring:   "mainquest.forktail",
+		after:       "mainquest.forktail",
 		areas: [{
 			name: "monster.spawn",
 			coords: [[65.031,54.313], [59.156,53.750], [61.500,52.094], [64.313,51.469]]
@@ -279,7 +279,7 @@
 		coords:      [56.500,55.063],   // 2x-3x Erynia (L13) (in _km_01/harpies_group_08)
 		name:        "erynia",
 		level:       "#13",
-		notDuring:   "mainquest.forktail",
+		after:       "mainquest.forktail",
 		areas: [{
 			name: "monster.spawn",
 			coords: [[58.125,53.969], [57.906,56.875], [54.625,56.594], [54.938,53.313]]
@@ -288,7 +288,7 @@
 		coords:      [55.719,62.641],   // 2x Bear (L6) (in _km_01/bear_06)
 		name:        "bear",
 		level:       "#6",
-		notDuring:   "mainquest.forktail",
+		after:       "mainquest.forktail",
 		areas: [{
 			name: "monster.spawn",
 			coords: [[57.781,62.781], [57.391,63.313], [55.703,63.656], [54.359,63.250], [54.297,62.094],
@@ -309,8 +309,7 @@
 		coords:      [39.031,76.875],   // 1x Bear (L12) (in _km_01/bear_09)
 		name:        "bear",
 		level:       "#12",
-		after:       "sidequest.greenhouse",
-		notDuring:   "mainquest.forktail",
+		after:       ["sidequest.greenhouse", "mainquest.forktail"],
 		areas: [{
 			name: "monster.spawn",
 			coords: [[40.469,76.359], [39.984,77.859], [38.078,77.516], [38.813,75.953]]
@@ -396,6 +395,7 @@
 			        [85.188,52.188], [81.688,53.063], [81.063,57.938], [78.219,57.250]]
 		}]
 	}, {
+		disabled:    true, // Not accessible, because The Final Trial starts as soon as you return to Kaer Morhen.
 		coords:      [76.125,63.813],   // 1x Warg (L8), 6x Wolf (L5) (in _km_03/wolf_group_04)
 		name:        "wolf",
 		level:       "#5 & 8",
@@ -477,6 +477,7 @@
 			coords: [[85.563,73.656], [80.938,76.156], [77.344,72.250], [79.500,69.625]]
 		}]
 	}, {
+		disabled:    true, // Not accessible, because The Final Trial starts as soon as you return to Kaer Morhen.
 		coords:      [80.625,80.563],   // 5x-7x Harpy (L13), 6x-8x Harpy (L7) (in _km_03/harpies_group_05)
 		name:        "harpy",
 		level:       "#7 & 13",
@@ -515,7 +516,7 @@
 		coords:      [85.156,60.344],   // 2x-4x Drowned Dead (L18) (in _km_03/drowners_group_01)
 		name:        "drowneddead",
 		level:       "#18",
-		notDuring:   "mainquest.trial",
+		after:       "mainquest.trial",
 		areas: [{
 			name: "monster.spawn",
 			coords: [[87.531,57.906], [85.250,62.844], [83.688,63.969], [83.906,59.031]]
@@ -524,8 +525,7 @@
 		coords:      [84.125,66.297],   // 2x-4x Drowned Dead (L18) (in _km_03/drowners_group_02)
 		name:        "drowneddead",
 		level:       "#18",
-		after:       "sidequest.slayer",
-		notDuring:   "mainquest.trial",
+		after:       ["sidequest.slayer", "mainquest.trial"],
 		areas: [{
 			name: "monster.spawn",
 			coords: [[82.234,63.938], [85.281,65.797], [85.281,66.984], [83.703,67.484], [82.234,66.891]]
@@ -596,7 +596,7 @@
 		coords:      [134.500,78.969],  // 2x-4x Nekker Warrior (L12), 6x-8x Nekker (L8) (in _km_04/nekker_group_06)
 		name:        "nekker",
 		level:       "#8 & 12",
-		notDuring:   "mainquest.trial",
+		after:       "mainquest.trial",
 		areas: [{
 			name: "monster.spawn",
 			coords: [[136.016,74.844], [137.563,79.547], [136.125,83.297], [132.438,82.172],
@@ -643,6 +643,7 @@
 			coords: [[123.219,75.563], [123.563,81.438], [121.250,81.219], [121.281,75.531]]
 		}]
 	}, {
+		disabled:    true, // Not accessible, because The Final Trial starts as soon as you return to Kaer Morhen.
 		coords:      [108.125,63.750],  // 12x-16x Harpy (L7) (in _km_04/harpies_group_05)
 		name:        "harpy",
 		level:       "#7",
@@ -667,7 +668,7 @@
 		level:       "#6 & 8",
 		underground: true,
 		// TODO: Add entrances
-		notDuring:   "mainquest.trial",
+		after:       "mainquest.trial",
 		areas: [{
 			name: "monster.spawn",
 			coords: [[116.219,68.469], [118.125,60.750], [133.906,64.563], [132.656,71.281]]
@@ -684,7 +685,7 @@
 		coords:      [112.938,66.344],  // 2x Bear (L12) (in _km_04/bear_group_01)
 		name:        "bear",
 		level:       "#12",
-		notDuring:   "mainquest.trial",
+		after:       "mainquest.trial",
 		areas: [{
 			name: "monster.spawn",
 			coords: [[115.156,65.344], [115.563,66.563], [110.625,67.781], [110.250,66.750],
@@ -694,7 +695,7 @@
 		coords:      [117.719,64.938],  // 1x Bear (L12) (in _km_04/bear_group_02)
 		name:        "bear",
 		level:       "#12",
-		notDuring:   "mainquest.trial",
+		after:       "mainquest.trial",
 		areas: [{
 			name: "monster.spawn",
 			coords: [[118.469,64.063], [119.141,64.906], [116.844,65.969], [116.422,65.297], [116.438,64.828]]
@@ -758,7 +759,7 @@
 		coords:      [123.406,65.938],  // 1x-2x Nekker Warrior (L12), 6x-8x Nekker (L8) (in _km_04/nekker_group_01)
 		name:        "nekker",
 		level:       "#8 & 12",
-		notDuring:   "mainquest.trial",
+		after:       "mainquest.trial",
 		areas: [{
 			name: "monster.spawn",
 			coords: [[123.188,63.344], [126.188,65.469], [123.281,68.656], [120.625,66.219]]
@@ -767,7 +768,7 @@
 		coords:      [125.219,68.641],  // 1x-2x Nekker Warrior (L12) (in _km_04/nekker_group_02)
 		name:        "nekker",
 		level:       "#12",
-		notDuring:   "mainquest.trial",
+		after:       "mainquest.trial",
 		areas: [{
 			name: "monster.spawn",
 			coords: [[126.578,67.141], [126.766,68.109], [126.453,68.938], [124.703,69.297],
@@ -777,7 +778,7 @@
 		coords:      [120.188,69.094],  // 1x-2x Nekker Warrior (L12), 3x-4x Nekker (L8) (in _km_04/nekker_group_03)
 		name:        "nekker",
 		level:       "#8 & 12",
-		notDuring:   "mainquest.trial",
+		after:       "mainquest.trial",
 		areas: [{
 			name: "monster.spawn",
 			coords: [[121.594,68.031], [121.938,70.938], [119.469,71.250], [118.688,68.844], [119.656,66.813]]
@@ -786,7 +787,7 @@
 		coords:      [130.719,71.563],  // 1x-2x Nekker Warrior (L12), 3x-4x Nekker (L8), 6x-8x Nekker (L6) (in _km_04/nekker_group_04)
 		name:        "nekker",
 		level:       "#6, 8 & 12",
-		notDuring:   "mainquest.trial",
+		after:       "mainquest.trial",
 		areas: [{
 			name: "monster.spawn",
 			coords: [[133.625,73.750], [125.875,72.094], [127.031,69.438], [134.250,71.031]]
