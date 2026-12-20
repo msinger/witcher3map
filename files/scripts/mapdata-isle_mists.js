@@ -72,6 +72,89 @@
 		stump:       true,
 		images:      "i/gameplay-loot-_tree_cont_with_gold_10"
 	}],
+	// ----------------- Monsters -----------------------
+	monster: [{
+		coords:      [185.313,268.438], // 1x-2x Tangalore (L19) (in quests/monsters/q402_foglings)
+		name:        "tangalore",
+		level:       "#19",
+		once:        true,
+		areas: [{
+			name: "monster.spawn",
+			coords: [[192.063,270.063], [182.813,276.250], [178.063,267.063], [187.750,261.188]]
+		}]
+	}, {
+		coords:      [181.563,254.500], // 1x-2x Tangalore (L19) (in quests/monsters/q402_foglings)
+		name:        "tangalore",
+		level:       "#19",
+		once:        true,
+		areas: [{
+			name: "monster.spawn",
+			coords: [[174.875,251.063], [185.500,248.438], [187.625,258.375], [177.125,260.938]]
+		}]
+	}, {
+		coords:      [228.313,301.125], // 1x Bilge Hag (L20) (in quests/monsters/q402_water_hags)
+		name:        "bilgehag",
+		level:       "#20",
+		once:        true,
+		areas: [{
+			name: "monster.spawn",
+			coords: [[234.625,306.063], [224.813,306.063], [224.813,296.750], [234.625,296.750]]
+		}]
+	}, {
+		coords:      [200.000,208.375], // 5x-7x Ekhidna (L19) (in quests/monsters/q402_sirens)
+		name:        "ekhidna",
+		level:       "#19",
+		once:        true,
+		areas: [{
+			name: "monster.spawn",
+			coords: [[192.500,201.000], [208.750,201.000], [208.750,216.250], [192.500,216.250]]
+		}]
+	}, {
+		coords:      [219.875,193.125], // 5x-7x Ekhidna (L19) (in quests/monsters/q402_sirens)
+		name:        "ekhidna",
+		level:       "#19",
+		once:        true,
+		areas: [{
+			name: "monster.spawn",
+			coords: [[229.125,195.125], [217.375,204.750], [207.625,192.625], [222.250,182.250]]
+		}]
+	}, {
+		coords:      [215.813,279.500], // 6x-8x Harpy (L19) (in quests/monsters/q402_harpies)
+		name:        "harpy",
+		level:       "#19",
+		once:        true,
+		areas: [{
+			name: "monster.spawn",
+			coords: [[221.625,280.875], [218.563,285.250], [209.625,277.750], [213.688,273.625]]
+		}]
+	}, {
+		coords:      [174.375,207.375], // 5x-7x Ekhidna (L19) (in quests/monsters/q402_sirens)
+		name:        "ekhidna",
+		level:       "#19",
+		once:        true,
+		areas: [{
+			name: "monster.spawn",
+			coords: [[174.000,217.750], [163.125,205.875], [175.125,196.250], [184.125,208.500]]
+		}]
+	}, {
+		coords:      [153.500,257.500], // 5x-7x Ekhidna (L19) (in quests/monsters/q402_sirens)
+		name:        "ekhidna",
+		level:       "#19",
+		once:        true,
+		areas: [{
+			name: "monster.spawn",
+			coords: [[155.750,247.625], [165.000,258.625], [151.625,268.625], [141.625,256.375]]
+		}]
+	}, {
+		coords:      [198.750,327.750], // 5x-7x Ekhidna (L19) (in quests/monsters/q402_sirens)
+		name:        "ekhidna",
+		level:       "#19",
+		once:        true,
+		areas: [{
+			name: "monster.spawn",
+			coords: [[187.375,326.250], [201.125,316.875], [209.125,330.000], [196.000,338.250]]
+		}]
+	}],
 	// ----------------- Points of Interest -------------
 	poi: [{
 		coords:      [205.482,291.189],
