@@ -846,6 +846,10 @@
 		coords:      [46.625,58.875],
 		label:       "k:poi.leoGrave.label",
 		extraDesc:   "k:poi.leoGrave.desc"
+	}, {
+		coords:      [127.406,64.625],
+		label:       "k:poi.deathZone.label",
+		extraDesc:   "k:poi.deathZone.desc"
 	}],
 	// ----------------- Scavenger Hunts ----------------
 	scavengerhunt: [{

@@ -21,6 +21,10 @@ window.i18nData.en.k = {
 			       "'__mainquest.place__' mission. To be able to sleep with her, you have to finish the " +
 			       "'__sidequest.last__' mission and stay in a romantic relationship with her."
 		},
+		deathZone: {
+			label: "Death",
+			desc:  "Don't try to climb this hill. Some lazy level designer just placed an insta death zone here."
+		},
 		earring:   { label: "Triss' Earring" },
 		graveyard: { label: "Kaer Morhen Graveyard" },
 		leoGrave: {
