@@ -33,11 +33,8 @@
 	}, {
 		coords:      [[132.531,70.109],
 		             [88.188,73.125],
-		             [75.422,43.063],
 		             [70.906,67.406],
-		             [50.219,60.594],
-		             [48.688,59.719],
-		             [56.813,60.000]]
+		             [50.219,60.594]]
 	}, {
 		coords:      [117.734,67.469],
 		notInGame:   true,
@@ -52,8 +49,12 @@
 		coords:      [34.844,71.719],
 		groupId:     "forktail_cave"
 	}, {
-		coords:      [132.688,71.203],
+		coords:      [[132.688,71.203],
+		             [48.953,59.156]],
 		notInGame:   true
+	}, {
+		coords:      [75.422,43.063],
+		groupId:     "echoes_cave"
 	}],
 	// ----------------- Events -------------------------
 	event: [{
@@ -871,7 +872,9 @@
 		id:          "superiorWolvenGauntletsDiag",
 		upgrade:     "superior",
 		school:      "wolven",
-		items:       "gauntlets"
+		items:       "gauntlets",
+		underground: true,
+		entrances:   "iron_mine"
 	}, {
 		coords:      [117.031,60.312],
 		id:          "wolvenSilverSwordDiag",
@@ -901,7 +904,9 @@
 		id:          "superiorWolvenTrousersDiag",
 		upgrade:     "superior",
 		school:      "wolven",
-		items:       "trousers"
+		items:       "trousers",
+		underground: true,
+		entrances:   "echoes_cave"
 	}, {
 		coords:      [57.031,58.375],
 		id:          "wolvenArmorDiags",
