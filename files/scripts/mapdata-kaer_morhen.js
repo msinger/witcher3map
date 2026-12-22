@@ -118,6 +118,7 @@
 		coords:      [34.125,52.031],   // 2x Warg (L8), 12x Wolf (L5) (in _km_01/wolf_group_02)
 		name:        "wolf",
 		level:       "#5 & 8",
+		unreachable: true,
 		areas: [{
 			name: "monster.spawn",
 			coords: [[36.375,53.531], [31.719,52.938], [31.156,49.344], [34.656,50.938], [37.219,50.938]]
@@ -126,6 +127,7 @@
 		coords:      [35.531,47.438],   // 1x Warg (L8), 6x Wolf (L5) (in _km_01/wolf_group_03)
 		name:        "wolf",
 		level:       "#5 & 8",
+		unreachable: true,
 		areas: [{
 			name: "monster.spawn",
 			coords: [[35.031,49.938], [34.625,49.344], [34.656,48.188], [32.406,47.188], [33.406,45.406],
@@ -152,6 +154,7 @@
 		coords:      [42.406,50.688],   // 5x-7x Harpy (L13) (in _km_01/harpies_group_01)
 		name:        "harpy",
 		level:       "#13",
+		unreachable: true,
 		areas: [{
 			name: "monster.spawn",
 			coords: [[43.906,52.156], [42.000,53.125], [40.344,49.125], [42.656,48.469]]
@@ -160,6 +163,7 @@
 		coords:      [41.188,44.094],   // 5x-7x Harpy (L13) (in _km_01/harpies_group_02)
 		name:        "harpy",
 		level:       "#13",
+		unreachable: true,
 		areas: [{
 			name: "monster.spawn",
 			coords: [[42.688,45.875], [41.656,46.781], [41.188,46.875], [39.156,43.469], [40.344,41.313], [42.469,43.344]]
@@ -318,7 +322,7 @@
 			        [54.563,61.328], [57.094,62.203]]
 		}]
 	}, {
-		coords:      [46.281,48.875],   // 2x-4x Nekker Warrior (L12) (in _km_01/ug_nekkers_01)
+		coords:      [45.609,49.422],   // 2x-4x Nekker Warrior (L12) (in _km_01/ug_nekkers_01)
 		name:        "nekker",
 		level:       "#12",
 		underground: true,
@@ -376,6 +380,7 @@
 		name:        "drowner",
 		level:       "#10",
 		underwater:  true,
+		unreachable: true,
 		areas: [{
 			name: "monster.spawn",
 			coords: [[65.313,87.266], [66.875,87.906], [69.594,90.156], [68.844,90.984], [66.203,88.781], [65.125,88.234]]
@@ -396,6 +401,7 @@
 		coords:      [71.125,40.813],   // 1x Warg (L8), 6x Wolf (L5) (in _km_03/wolf_group_01)
 		name:        "wolf",
 		level:       "#5 & 8",
+		unreachable: true,
 		areas: [{
 			name: "monster.spawn",
 			coords: [[74.094,42.031], [71.750,45.281], [65.719,44.156], [66.563,38.344], [83.375,36.281], [83.719,40.688]]
@@ -444,9 +450,9 @@
 			coords: [[103.500,68.688], [104.750,72.438], [91.500,73.750], [92.063,71.625], [95.250,69.375]]
 		}]
 	}, {
-		coords:      [95.094,51.594],   // 2x-4x Nekker Warrior (L12) (in _km_03/nekkers_group1)
+		coords:      [95.094,51.594],   // 6x-8x Nekker (L6), 1x-2x Nekker Warrior (L12) (in _km_03/nekkers_group1)
 		name:        "nekker",
-		level:       "#12",
+		level:       "#6 & 12",
 		areas: [{
 			name: "monster.spawn",
 			coords: [[91.406,54.906], [90.344,53.906], [96.156,48.000], [100.625,50.781]]
@@ -455,6 +461,7 @@
 		coords:      [103.625,45.563],  // 1x Warg (L8), 6x Wolf (L5) (in _km_03/wolf_group_06)
 		name:        "wolf",
 		level:       "#5 & 8",
+		unreachable: true,
 		areas: [{
 			name: "monster.spawn",
 			coords: [[106.063,41.438], [106.125,50.625], [101.625,49.688], [100.125,41.500]]
@@ -479,6 +486,7 @@
 		coords:      [88.656,74.844],   // 4x-5x Endrega Worker (L9) (in _km_03/endriagas_group_07)
 		name:        "endrega",
 		level:       "#9",
+		unreachable: true,
 		areas: [{
 			name: "monster.spawn",
 			coords: [[90.813,72.469], [90.750,73.969], [87.156,76.938], [84.875,76.219]]
@@ -487,6 +495,7 @@
 		coords:      [97.438,44.188],   // 5x-7x Harpy (L13) (in _km_03/harpies_group_02)
 		name:        "harpy",
 		level:       "#13",
+		unreachable: true,
 		areas: [{
 			name: "monster.spawn",
 			coords: [[99.469,42.719], [99.344,46.875], [96.406,46.500], [95.375,43.250], [96.000,41.375]]
@@ -495,6 +504,7 @@
 		coords:      [81.063,72.750],   // 5x-7x Harpy (L13) (in _km_03/harpies_group_04)
 		name:        "harpy",
 		level:       "#13",
+		unreachable: true,
 		areas: [{
 			name: "monster.spawn",
 			coords: [[85.563,73.656], [80.938,76.156], [77.344,72.250], [79.500,69.625]]
@@ -526,8 +536,7 @@
 			coords: [[65.531,49.594], [65.813,46.000], [68.438,47.000], [68.875,49.531], [67.000,50.625]]
 		}]
 	}, {
-		disabled:    true, // Broken, because guard area has the name of a spawn point (*sp* instead of *ga*)
-		coords:      [101.469,55.750],  // 3x Bear (L12) (in _km_03/drowners_group_03)
+		coords:      [99.906,55.500],   // 3x Bear (L12) (in _km_03/drowners_group_03)
 		name:        "bear",
 		level:       "#12",
 		areas: [{
@@ -602,6 +611,7 @@
 		coords:      [126.688,58.094],  // 2x Warg (L8), 12x Wolf (L5) (in _km_04/wolf_group_05)
 		name:        "wolf",
 		level:       "#5 & 8",
+		unreachable: true,
 		areas: [{
 			name: "monster.spawn",
 			coords: [[124.906,61.563], [123.625,59.063], [124.500,54.188], [128.656,53.250], [129.844,60.563]]
@@ -620,6 +630,7 @@
 		name:        "nekker",
 		level:       "#8 & 12",
 		after:       "mainquest.trial",
+		unreachable: true,
 		areas: [{
 			name: "monster.spawn",
 			coords: [[136.016,74.844], [137.563,79.547], [136.125,83.297], [132.438,82.172],
@@ -629,6 +640,7 @@
 		coords:      [128.344,80.031],  // 1x-2x Nekker Warrior (L12), 6x-8x Nekker (L8) (in _km_04/nekker_group_07)
 		name:        "nekker",
 		level:       "#8 & 12",
+		unreachable: true,
 		areas: [{
 			name: "monster.spawn",
 			coords: [[131.250,85.375], [126.688,86.656], [125.188,74.906], [128.125,73.938], [129.781,75.063]]
@@ -637,6 +649,7 @@
 		coords:      [121.000,45.125],  // 6x-8x Harpy (L7), 5x-7x Harpy (L13) (in _km_04/harpies_grou_02)
 		name:        "harpy",
 		level:       "#7 & 13",
+		unreachable: true,
 		areas: [{
 			name: "monster.spawn",
 			coords: [[124.156,49.031], [117.719,48.125], [118.625,41.031], [123.125,42.219]]
@@ -645,6 +658,7 @@
 		coords:      [111.406,41.438],  // 5x-7x Harpy (L13) (in _km_04/harpies_group_01)
 		name:        "harpy",
 		level:       "#13",
+		unreachable: true,
 		areas: [{
 			name: "monster.spawn",
 			coords: [[108.906,40.781], [111.500,39.313], [113.625,40.406], [112.563,43.594], [111.313,43.656]]
@@ -653,6 +667,7 @@
 		coords:      [114.969,52.750],  // 5x-7x Harpy (L13) (in _km_04/harpies_group_03)
 		name:        "harpy",
 		level:       "#13",
+		unreachable: true,
 		areas: [{
 			name: "monster.spawn",
 			coords: [[116.656,51.531], [116.844,53.719], [113.375,54.750], [112.969,51.281]]
@@ -700,6 +715,7 @@
 		coords:      [134.156,87.750],  // 10x-14x Harpy (L13) (in _km_04/harpies_group_06)
 		name:        "harpy",
 		level:       "#13",
+		unreachable: true,
 		areas: [{
 			name: "monster.spawn",
 			coords: [[136.750,85.094], [136.094,90.094], [132.938,90.688], [131.375,87.156]]
@@ -736,6 +752,7 @@
 		coords:      [111.391,48.031],  // 2x Warg (L8), 12x Wolf (L5) (in _km_04/wolfs_group_02)
 		name:        "wolf",
 		level:       "#5 & 8",
+		unreachable: true,
 		areas: [{
 			name: "monster.spawn",
 			coords: [[114.453,45.719], [114.453,49.453], [111.078,51.438], [108.672,49.625], [108.672,45.719]]
@@ -757,6 +774,7 @@
 			coords: [[123.344,61.375], [120.281,60.594], [120.375,59.281], [122.781,59.531]]
 		}]
 	}, {
+		disabled:    true, // Broken, because spawn point has the same tag as the guard area.
 		coords:      [118.141,60.031],  // 1x Nightwraith (L15) (in _km_04/ghost_group_01)
 		name:        "nightwraith",
 		level:       "#15",
@@ -768,6 +786,7 @@
 			coords: [[118.219,56.547], [119.844,58.828], [118.578,61.281], [115.703,59.438]]
 		}]
 	}, {
+		disabled:    true, // Broken, because spawn point has the same tag as the guard area.
 		coords:      [118.703,58.766],  // 1x Noonwraith (L15) (in _km_04/ghost_group_01)
 		name:        "noonwraith",
 		level:       "#15",
@@ -823,6 +842,16 @@
 		areas: [{
 			name: "monster.spawn",
 			coords: [[111.641,62.047], [111.641,64.469], [109.281,64.469], [109.281,62.047]]
+		}]
+	}, {
+		// Weird, stupid bear infinity spawner.
+		coords:      [60.422,52.641],   // unlimited (2x-3x at once) Bear (L12) (in quests/q401_konsylium/valley/encounters)
+		name:        "bear",
+		level:       "#12",
+		notAfter:    "mainquest.baby",
+		areas: [{
+			name: "monster.spawn",
+			coords: [[60.969,50.813], [63.469,54.656], [58.031,53.172]]
 		}]
 	}],
 	// ----------------- Places of Power ----------------
