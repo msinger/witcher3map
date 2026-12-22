@@ -855,11 +855,13 @@
 		school:      "wolven",
 		items:       "boots"
 	}, {
-		coords:      [35.000,72.875],
+		coords:      [35.313,74.281],
 		id:          "enhancedWolvenGauntletsDiag",
 		upgrade:     "enhanced",
 		school:      "wolven",
-		items:       "gauntlets"
+		items:       "gauntlets",
+		underground: true,
+		entrances:   "forktail_cave"
 	}, {
 		coords:      [46.062,50.843],
 		id:          "superiorWolvenGauntletsDiag",
