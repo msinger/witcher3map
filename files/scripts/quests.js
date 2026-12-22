@@ -894,7 +894,7 @@ var quests = {
 		name:       "berengar",
 		level:      27,
 		region:     "kaer_morhen",
-		after:      "mainquest.baby",
+		notBefore:  "mainquest.baby",
 		weakBefore: "mainquest.mists", // Cutoff point when you want to talk to Vesemir.
 		before:     "mainquest.battle"
 	}, {
