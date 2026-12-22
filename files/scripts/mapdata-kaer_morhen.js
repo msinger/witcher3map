@@ -883,7 +883,7 @@
 	}],
 	// ----------------- Scavenger Hunts ----------------
 	scavengerhunt: [{
-		coords:      [59.687,89.875],
+		coords:      [58.297,90.828],
 		id:          "superiorWolvenBootsDiag",
 		upgrade:     "superior",
 		school:      "wolven",
@@ -897,7 +897,7 @@
 		underground: true,
 		entrances:   "forktail_cave"
 	}, {
-		coords:      [46.062,50.843],
+		coords:      [46.672,48.656],
 		id:          "superiorWolvenGauntletsDiag",
 		upgrade:     "superior",
 		school:      "wolven",
@@ -929,7 +929,7 @@
 		school:      "wolven",
 		items:       "trousers"
 	}, {
-		coords:      [75.437,42.484],
+		coords:      [72.625,37.438],
 		id:          "superiorWolvenTrousersDiag",
 		upgrade:     "superior",
 		school:      "wolven",
