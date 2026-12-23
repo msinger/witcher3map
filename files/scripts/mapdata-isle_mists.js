@@ -1,12 +1,12 @@
 { let getMapData = function() { return {
 	// ----------------- Entrances ----------------------
 	entrance: [{
-		coords:      [[221.316,301.495],
-		             [215.191,308.217]],
+		coords:      [[221.188,303.563],
+		             [216.938,307.563]],
 		notInGame:   true,
 		groupId:     "cave"
 	}, {
-		coords:      [[210.113,307.620],
+		coords:      [[212.688,309.313],
 		             [198.462,296.715]],
 		notInGame:   true
 	}],
@@ -309,7 +309,7 @@
 		underwater:  true,
 		images:      "i/gameplay-loot-old_chest_unerwater_container__weaponsmith_area__novigrad7"
 	}, {
-		coords:      [214.444,247.423],
+		coords:      [211.938,249.875],
 		during:      "mainquest.mists",
 		special:     false,
 		underwater:  true,
