@@ -4,6 +4,7 @@
 		coords:      [64.563,67.000],
 		extraLabel:  "k:alchemy.keira.label",
 		extraDesc:   "k:alchemy.keira.desc",
+		sells:       ["alchemy", "recipes", "runestones", "clearancePotion"],
 		during:      "mainquest.battle"
 	}],
 	// ----------------- Armorers -----------------------
