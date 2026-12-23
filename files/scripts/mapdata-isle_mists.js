@@ -154,6 +154,57 @@
 			name: "monster.spawn",
 			coords: [[187.375,326.250], [201.125,316.875], [209.125,330.000], [196.000,338.250]]
 		}]
+	}, {
+		coords:      [198.813,263.813], // 2x Tangalore (L19) (in quests/q402_ciri/triggers/q402_monster_encounters)
+		name:        "tangalore",
+		level:       "#19",
+		once:        true,
+		areas: [{
+			name: "monster.spawn",
+			coords: [[198.125,259.938], [202.625,265.188], [199.063,268.063], [194.813,262.688]]
+		}]
+	}, {
+		coords:      [223.063,268.063], // 2x Tangalore (L19) (in quests/q402_ciri/triggers/q402_monster_encounters)
+		name:        "tangalore",
+		level:       "#19",
+		once:        true,
+		areas: [{
+			name: "monster.spawn",
+			coords: [[225.750,266.938], [222.938,272.813], [219.063,270.875], [222.125,264.875]]
+		}]
+	}, {
+		coords:      [236.250,198.500], // 1x Ekhidna (L19) (in quests/q402_ciri/triggers/q402_triggers)
+		name:        "ekhidna",
+		level:       "#19",
+		once:        true
+	}, {
+		coords:      [223.125,239.250], // 3x Ekhidna (L19) (in quests/q402_ciri/triggers/q402_triggers)
+		name:        "ekhidna",
+		level:       "#19",
+		once:        true,
+		areas: [{
+			name: "monster.spawn",
+			coords: [[237.125,239.250], [224.250,254.125], [207.000,238.500], [219.875,225.125]]
+		}]
+	}, {
+		coords:      [177.875,243.938], // 1x Fiend (L22) (in quests/q402_ciri/triggers/q402_triggers)
+		name:        "fiend",
+		level:       "#22",
+		once:        true
+	}, {
+		coords:      [230.000,284.375], // 2x Bilge Hag (L20) (in quests/q402_ciri/triggers/q402_monster_encounters)
+		name:        "bilgehag",
+		level:       "#20",
+		once:        true,
+		areas: [{
+			name: "monster.spawn",
+			coords: [[235.813,278.188], [237.188,289.375], [224.750,291.313], [223.000,279.375]]
+		}]
+	}, {
+		coords:      [214.125,234.125], // 1x Ekhidna (L19)
+		name:        "ekhidna",
+		level:       "#19",
+		once:        true
 	}],
 	// ----------------- Points of Interest -------------
 	poi: [{
