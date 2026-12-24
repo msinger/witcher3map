@@ -706,7 +706,7 @@
 		name:        "nekker",
 		level:       "#6 & 8",
 		underground: true,
-		// TODO: Add entrances
+		entrances:   "speartip_cave",
 		after:       "mainquest.trial",
 		areas: [{
 			name: "monster.spawn",

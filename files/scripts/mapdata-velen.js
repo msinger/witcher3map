@@ -688,12 +688,12 @@
 		groupId:     "escape_well"
 	}, {
 		coords:      [150.109,169.797],
-		during:      "mainquest.escape", // TODO: Is it accessible after the mission?
+		notBefore:   "mainquest.escape",
 		groupId:     "oxenfurt_prison",
 		notInGame:   true
 	}, {
 		coords:      [152.852,168.727],
-		during:      "mainquest.junior", // TODO: Is it accessible after the mission?
+		notBefore:   "mainquest.junior",
 		groupId:     "whoreson_basement",
 		notInGame:   true
 	}, {
@@ -769,7 +769,8 @@
 		coords:      [33.250,132.172],
 		label:       "v:entrance.sabbath_cave.label",
 		notInGame:   true,
-		groupId:     "sabbath_cave"
+		groupId:     "sabbath_cave",
+		notBefore:   "mainquest.bald"
 	}, {
 		coords:      [218.352,101.594],
 		label:       "v:entrance.bath_sewers.label",
@@ -1285,7 +1286,7 @@
 		id:          "perchQuartermasterGwent",
 		extraLabel:  "v:shopkeeper.quartermaster.label"
 	}, {
-		coords:      [105.125,77.000], // TODO: Check if you can play Gwent with her only after she's available as master armorer.
+		coords:      [105.125,77.000],
 		id:          "yoanaGwent",
 		extraLabel:  "v:armorer.yoana.label"
 	}, {
@@ -5019,7 +5020,7 @@
 		coords:      [66.594,57.953],   // 2x-3x Foglet (L10) (in _the_mire/the_mire_02)
 		name:        "foglet",
 		level:       "#10",
-		before:      "sidequest.favor", // TODO: Do the foglets stay disabled after ploughing Keira?
+		before:      "sidequest.favor",
 		areas: [{
 			name: "monster.spawn",
 			coords: [[68.500,56.219], [68.500,60.188], [64.578,60.188], [64.578,56.219]]
@@ -6368,11 +6369,11 @@
 		sells:       ["weapons", "runestones", "crafting"]
 	}, {
 		coords:      [35.406,124.250],
-		sells:       ["runestones", "alchemy"],
-		notBefore:   "mainquest.bald"
+		sells:       ["runestones", "alchemy", "food"],
+		during:      "mainquest.bald"
 	}, {
 		coords:      [28.500,123.875],
-		sells:       ["alchemy", "food"],
+		sells:       ["crafting", "drinks", "fish"],
 		notBefore:   "mainquest.bald"
 	}, {
 		coords:      [133.906,131.266],

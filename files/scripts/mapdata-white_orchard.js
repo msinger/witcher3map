@@ -520,7 +520,7 @@
 		sells:       ["gwent", "drinks", "crafting", "recipes", "w:temerianSet"]
 	}, {
 		coords:      [64.312,17.313],
-		sells:       ["runestones", "alchemy", "food"], // TODO: Check inventory in Redkit. In my game he didn't have runestones. And as food he only sold one single water.
+		sells:       ["alchemy", "food"],
 		liberate:    true
 	}],
 	// ----------------- Sidequests ---------------------
