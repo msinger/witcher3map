@@ -7540,7 +7540,8 @@
 		notBefore:   "sidequest.greedy"
 	}, {
 		coords:      [[153.578,166.875],
-		             [154.500,167.477]],
+		             [154.500,167.477],
+		             [154.297,167.234]],
 		underground: true,
 		entrances:   "escape_well",
 		notBefore:   "mainquest.escape"
@@ -7677,7 +7678,8 @@
 	}, {
 		coords:      [[151.125,163.938],
 		             [151.875,165.313],
-		             [149.359,165.227]],
+		             [149.359,165.227],
+		             [150.688,164.484]],
 		underwater:  true,
 		underground: true,
 		entrances:   "escape_well",
@@ -7742,6 +7744,11 @@
 	}, {
 		coords:      [194.422,100.266],
 		images:      ["v/parkourChest1", "v/parkourChest2"]
+	}, {
+		coords:      [33.805,126.258],
+		underground: true,
+		entrances:   "sabbath_cave",
+		notBefore:   "mainquest.bald"
 	}],
 	// ----------------- Treasure Hunts -----------------
 	treasurehunt: [{
