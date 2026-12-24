@@ -186,7 +186,7 @@
 	}, {
 		coords:      [108.157,73.688],
 		extraLabel:  "craftlevel.amateur",
-		notBefore:   "mainquest.bpreparations"
+		during:      "mainquest.bpreparations"
 	}],
 	// ----------------- Boats --------------------------
 	boat: [{
