@@ -1559,7 +1559,8 @@ var quests = {
 		name:       "stranger",
 		level:      14,
 		region:     "skellige",
-		after:      "contract.eldberg"
+		after:      "contract.eldberg",
+		before:     "sidequest.gambit",
 	}, {
 		name:       "stuff",
 		level:      6,

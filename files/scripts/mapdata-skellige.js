@@ -41,8 +41,11 @@
 		             [192.109,179.656]],
 		extraLabel:  "craftlevel.amateur"
 	}, {
-		coords:      [[94.406,124.938],
-		             [153.859,123.156]],
+		coords:      [94.406,124.938],
+		extraLabel:  "craftlevel.journeyman",
+		weakBefore:  "mainquest.bpreparations"
+	}, {
+		coords:      [153.859,123.156],
 		extraLabel:  "craftlevel.journeyman"
 	}],
 	// ----------------- Armorer's Tables ---------------
@@ -174,7 +177,8 @@
 		extraLabel:  "craftlevel.amateur"
 	}, {
 		coords:      [95.147,124.797],
-		extraLabel:  "craftlevel.journeyman"
+		extraLabel:  "craftlevel.journeyman",
+		weakBefore:  "mainquest.bpreparations"
 	}, {
 		coords:      [123.157,128.984],
 		extraLabel:  "craftlevel.amateur",
@@ -571,7 +575,6 @@
 		             [130.581,224.751],
 		             [193.710,178.917],
 		             [176.804,72.170],
-		             [95.283,124.903],
 		             [121.217,106.604],
 		             [102.380,140.861],
 		             [154.056,122.986]],
@@ -587,7 +590,6 @@
 	}, {
 		coords:      [[130.238,221.986],
 		             [192.174,179.798],
-		             [94.483,125.023],
 		             [153.945,123.298]],
 		extraLabel:  "armorer.label"
 	}, {
@@ -621,6 +623,14 @@
 		coords:      [149.478,126.173],
 		id:          "jonasGwent",
 		extraLabel:  "s:innkeep.jonas.label"
+	}, {
+		coords:      [95.283,124.903],
+		extraLabel:  "blacksmith.label",
+		weakBefore:  "mainquest.bpreparations"
+	}, {
+		coords:      [94.483,125.023],
+		extraLabel:  "armorer.label",
+		weakBefore:  "mainquest.bpreparations"
 	}],
 	// ----------------- Gwent Quests -------------------
 	gwentquest: [{
