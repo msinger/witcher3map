@@ -159,7 +159,8 @@ window.i18nData.en.v = {
 		derby2: { label: "Vegelbud Course 2" },
 		derby3: { label: "Vegelbud Course 3" },
 		keira:  { label: "Race Keira" },
-		palio:  { label: "Palio Curse" }
+		palio:  { label: "Palio Curse" },
+		swift:  { label: "Race Ofier Merchant" }
 	},
 	shopkeeper: {
 		anselm:        { label: "Anselm" },
