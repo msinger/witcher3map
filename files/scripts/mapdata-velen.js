@@ -339,10 +339,15 @@
 		             [260.937,165.437],  // all Fallen Knight: 1x Sword-Shield (L33), 2x Sword (L33), 1x Hammer-2H (L33), 2x Crossbow (L33) (in ep1_poi_12)
 		             [260.625,178.468],  // all Fallen Knight: 1x Sword-Shield (L33), 2x Sword (L33), 1x Hammer-2H (L33), 2x Crossbow (L33) (in ep1_poi_13)
 		             [257.468,208.500],  // all Fallen Knight: 1x Sword-Shield (L33), 1x Sword (L33), 1x Halberd (L33), 1x Mace (L33), 2x Crossbow (L33) (in ep1_poi_14)
-		             [204.500,197.968],  // all Fallen Knight: 1x Sword-Shield (L33), 1x Sword (L33), 3x Hammer-2H (L33), 1x Crossbow (L33) (in ep1_poi_16)
 		             [177.750,195.750],  // all Fallen Knight: 2x Sword (L33), 1x Halberd (L33), 1x Crossbow (L33) (in ep1_poi_17)
 		             [214.656,223.281]], // all Fallen Knight: 1x Sword-Shield (L33), 1x Sword (L33), 1x Mace (L33), 3x Crossbow (L33) (in ep1_poi_23)
 		label:       "v:banditcamp.fallen.label",
+		level:       "#33",
+		hos:         true
+	}, {
+		coords:      [204.500,197.968],  // all Fallen Knight: 1x Sword-Shield (L33), 1x Sword (L33), 3x Hammer-2H (L33), 1x Crossbow (L33) (in ep1_poi_16)
+		label:       "v:banditcamp.fallen.label",
+		extraDesc:   "misc.deadMan",
 		level:       "#33",
 		hos:         true
 	}],
@@ -5622,6 +5627,7 @@
 		level:       "#5 & 6"
 	}, {
 		coords:      [218.687,183.875], // 1x Wyvern (L34) (in ep1_poi_19)
+		extraDesc:   "misc.deadMan",
 		name:        "wyvern",
 		level:       "#34",
 		hos:         true

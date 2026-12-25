@@ -1102,7 +1102,8 @@ window.i18nData.en.general = {
 		acquireInQuest: "Acquirable during '__quest__'",
 		wonFrom:        "Won from __person__",
 		purchasedFrom:  "Purchased from __person__",
-		minPlayerLevel: "Only available if player level is equal to or higher than __this.minPLevel__."
+		minPlayerLevel: "Only available if player level is equal to or higher than __this.minPLevel__.",
+		deadMan:        "Clear this site during '__mainquest.deadman__' to get unique dialogue from Vlodimir."
 	},
 	monster: {
 		label: "__this.name@monster____?this.level: (Level _\\_this.level_\\_)__",
@@ -1583,7 +1584,11 @@ window.i18nData.en.general = {
 		battlefield:    { desc: "", label: "Battlefield Loot", link: "https://witcher.fandom.com/wiki/Battlefield_Loot" },
 		bloodgold:      { desc: "", label: "Blood Gold", link: "https://witcher.fandom.com/wiki/Blood_Gold" },
 		carnarvon:      { desc: "", label: "The Curse of Carnarvon", link: "https://witcher.fandom.com/wiki/The_Curse_of_Carnarvon" },
-		cursed:         { desc: "", label: "The Cursed Chapel", link: "https://witcher.fandom.com/wiki/The_Cursed_Chapel" },
+		cursed: {
+			label: "The Cursed Chapel",
+			desc:  "Do this treasure hunt during '__mainquest.deadman__' to get unique dialogue from Vlodimir.",
+			link:  "https://witcher.fandom.com/wiki/The_Cursed_Chapel"
+		},
 		dare:           { desc: "", label: "Not Only Eagles Dare", link: "https://witcher.fandom.com/wiki/Not_Only_Eagles_Dare" },
 		defense:        { desc: "", label: "The Dead Have No Defense", link: "https://witcher.fandom.com/wiki/The_Dead_Have_No_Defense" },
 		depths:         { desc: "", label: "Hidden in the Depths", link: "https://witcher.fandom.com/wiki/Hidden_in_the_Depths" },
