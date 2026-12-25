@@ -713,7 +713,7 @@
 		groupId:     "whoreson_basement",
 		notInGame:   true
 	}, {
-		coords:      [251.812,134.875],
+		coords:      [252.813,134.281],
 		groupId:     "spider_cave",
 		hos:         true
 	}, {
@@ -7650,7 +7650,7 @@
 		during:      "mainquest.evil",
 		hos:         true
 	}, {
-		coords:      [239.563,76.688],
+		coords:      [240.555,77.703],
 		notBefore:   "mainquest.evil",
 		hos:         true
 	}, {
@@ -7769,7 +7769,7 @@
 		underground: true,
 		entrances:   "mikel_cave"
 	}, {
-		coords:      [238.844,76.656],
+		coords:      [239.891,78.117],
 		underwater:  true,
 		notBefore:   "mainquest.evil",
 		hos:         true
@@ -7818,7 +7818,7 @@
 		coords:      [245.562,212.562],
 		name:        "cursed"
 	}, {
-		coords:      [252.625,133.625],
+		coords:      [253.969,134.094],
 		name:        "redemption",
 		underground: true,
 		entrances:   "spider_cave"
