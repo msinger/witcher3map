@@ -17,8 +17,14 @@ window.i18nData.en.v = {
 		fallen: {
 			label: "Fallen Knights__?this.level: (Level _\\_this.level_\\_)__"
 		},
-		ofierDiag: {
+		ofieriDiag: {
 			desc: "You find diagrams for '__treasurehunt.shores__' here."
+		},
+		ofieriCamp: {
+			label: "Ofieri camp",
+			desc:  "Only appears if you flee from the Ofieri mage and soldiers during '__mainquest.evil__' " +
+			       "and return after talking to Gaunter at the crossroads. They will wait for you at this camp. " +
+			       "You won't get any failed quest objective for fleeing."
 		}
 	},
 	barber: {

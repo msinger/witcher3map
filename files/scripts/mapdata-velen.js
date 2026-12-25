@@ -346,15 +346,22 @@
 		coords:      [[225.812,218.781], // all Fallen Knight: 1x Sword-Shield (L33), 4x Sword (L33), 1x Hammer-2H (L33), 4x Crossbow (L33) (in ep1_poi_09)
 		             [260.937,165.437]], // all Fallen Knight: 1x Sword-Shield (L33), 2x Sword (L33), 1x Hammer-2H (L33), 2x Crossbow (L33) (in ep1_poi_12)
 		label:       "v:banditcamp.fallen.label",
-		extraDesc:   "v:banditcamp.ofierDiag.desc",
+		extraDesc:   "v:banditcamp.ofieriDiag.desc",
 		level:       "#33",
 		hos:         true
 	}, {
 		coords:      [204.500,197.968],  // all Fallen Knight: 1x Sword-Shield (L33), 1x Sword (L33), 3x Hammer-2H (L33), 1x Crossbow (L33) (in ep1_poi_16)
 		label:       "v:banditcamp.fallen.label",
-		extraDesc:   ["misc.deadMan", "v:banditcamp.ofierDiag.desc"],
+		extraDesc:   ["misc.deadMan", "v:banditcamp.ofieriDiag.desc"],
 		level:       "#33",
 		hos:         true
+	}, {
+		coords:      [240.328,76.469],  // Ofieri mage and soldiers (L32)
+		label:       "v:banditcamp.ofieriCamp.label",
+		desc:        "v:banditcamp.ofieriCamp.desc",
+		level:       "#32",
+		hos:         true,
+		notBefore:   "mainquest.evil"
 	}],
 	// ----------------- Barbers ------------------------
 	barber: [{
