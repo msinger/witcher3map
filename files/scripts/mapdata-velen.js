@@ -45,7 +45,7 @@
 		level:       "#9"
 	}, {
 		coords:      [241.125,155.875], // all Fallen Knight: 2x Sword (L33), 1x Sword-Shield (L33), 1x Hammer-2H (L33), 1x Mace (L33), 1x Crossbow (L33) (in ep1_poi_04)
-		level:       "#33", // TODO: Check if this contains diagrams for the 'From Ofier's Distant Shores' quest.
+		level:       "#33",
 		hos:         true
 	}, {
 		coords:      [239.750,69.937],  // 1x Bilge Hag (L34), 3x Drowned Dead (L34) (in ep1_poi_06)
@@ -334,9 +334,7 @@
 		             [72.953,24.188]],  // Cannibal Chief Hammer-2H (L5), 4x Club (L3), 2x Bow (L3)
 		level:       "#3 & 5"
 	}, {
-		coords:      [[225.812,218.781], // all Fallen Knight: 1x Sword-Shield (L33), 4x Sword (L33), 1x Hammer-2H (L33), 4x Crossbow (L33) (in ep1_poi_09)
-		             [252.875,113.687],  // all Fallen Knight: 1x Sword-Shield (L33), 2x Sword (L33), 1x Hammer-2H (L33), 2x Crossbow (L33) (in ep1_poi_11)
-		             [260.937,165.437],  // all Fallen Knight: 1x Sword-Shield (L33), 2x Sword (L33), 1x Hammer-2H (L33), 2x Crossbow (L33) (in ep1_poi_12)
+		coords:      [[252.875,113.687], // all Fallen Knight: 1x Sword-Shield (L33), 2x Sword (L33), 1x Hammer-2H (L33), 2x Crossbow (L33) (in ep1_poi_11)
 		             [260.625,178.468],  // all Fallen Knight: 1x Sword-Shield (L33), 2x Sword (L33), 1x Hammer-2H (L33), 2x Crossbow (L33) (in ep1_poi_13)
 		             [257.468,208.500],  // all Fallen Knight: 1x Sword-Shield (L33), 1x Sword (L33), 1x Halberd (L33), 1x Mace (L33), 2x Crossbow (L33) (in ep1_poi_14)
 		             [177.750,195.750],  // all Fallen Knight: 2x Sword (L33), 1x Halberd (L33), 1x Crossbow (L33) (in ep1_poi_17)
@@ -345,9 +343,16 @@
 		level:       "#33",
 		hos:         true
 	}, {
+		coords:      [[225.812,218.781], // all Fallen Knight: 1x Sword-Shield (L33), 4x Sword (L33), 1x Hammer-2H (L33), 4x Crossbow (L33) (in ep1_poi_09)
+		             [260.937,165.437]], // all Fallen Knight: 1x Sword-Shield (L33), 2x Sword (L33), 1x Hammer-2H (L33), 2x Crossbow (L33) (in ep1_poi_12)
+		label:       "v:banditcamp.fallen.label",
+		extraDesc:   "v:banditcamp.ofierDiag.desc",
+		level:       "#33",
+		hos:         true
+	}, {
 		coords:      [204.500,197.968],  // all Fallen Knight: 1x Sword-Shield (L33), 1x Sword (L33), 3x Hammer-2H (L33), 1x Crossbow (L33) (in ep1_poi_16)
 		label:       "v:banditcamp.fallen.label",
-		extraDesc:   "misc.deadMan",
+		extraDesc:   ["misc.deadMan", "v:banditcamp.ofierDiag.desc"],
 		level:       "#33",
 		hos:         true
 	}],
@@ -5684,7 +5689,7 @@
 	}, {
 		coords:      [198.687,186.906], // all Fallen Knight: 2x Sword (L33), 1x Sword-Shield (L33), 1x Hammer-2H, 1x Crossbow (L33) (in ep1_poi_20)
 		id:          "herbalist_pid",
-		level:       "#33", // TODO: Check if this contains diagrams for the 'From Ofier's Distant Shores' quest.
+		level:       "#33",
 		hos:         true
 	}, {
 		coords:      [142.984,199.375], // // 1x Leader-Axe-2H (L9), 1x Axe-2H (L9), 2x Sword (L9), 1x Ranged (L9)

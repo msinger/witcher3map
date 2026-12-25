@@ -16,6 +16,9 @@ window.i18nData.en.v = {
 		},
 		fallen: {
 			label: "Fallen Knights__?this.level: (Level _\\_this.level_\\_)__"
+		},
+		ofierDiag: {
+			desc: "You find diagrams for '__treasurehunt.shores__' here."
 		}
 	},
 	barber: {
