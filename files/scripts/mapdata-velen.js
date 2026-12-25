@@ -379,7 +379,6 @@
 		coords:      [239.500,214.687],
 		id:          "runewright",
 		label:       "v:blacksmith.rune.label",
-		extraLabel:  "v:blacksmith.dulla.label",
 		desc:        "v:blacksmith.rune.desc",
 		runewright:  true,
 		notBefore:   "sidequest.en_s",
@@ -6395,6 +6394,12 @@
 		label:       "v:shopkeeper.travelingMerchant.label",
 		sells:       "crafting",
 		extraDesc:   "v:shopkeeper.travelingMerchant.desc"
+	}, {
+		coords:      [239.453,213.055],
+		extraLabel:  "v:shopkeeper.dulla.label",
+		sells:       ["gwent", "crafting", "v:ofierSet"],
+		id:          "dulla",
+		hos:         true
 	}, {
 		coords:      [78.125,68.922],
 		sells:       ["alchemy", "crafting", "food"],

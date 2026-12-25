@@ -22,7 +22,6 @@ window.i18nData.en.v = {
 		free: "Cuts Hair for free!"
 	},
 	blacksmith: {
-		dulla:   { label: "Dulla kh'Amanni" },
 		hattori: { label: "Hattori" },
 		rune: {
 			label: "Runewright",
@@ -164,6 +163,7 @@ window.i18nData.en.v = {
 	},
 	shopkeeper: {
 		anselm:        { label: "Anselm" },
+		dulla:         { label: "Dulla kh'Amanni" },
 		elihal:        { label: "Elihal" },
 		fishmonger:    { label: "Fishmonger" },
 		gildorf: {
@@ -184,7 +184,8 @@ window.i18nData.en.v = {
 			label: "Traveling Merchant",
 			desc:  "Not always here. He travels between three spots: Blackbough, Carsten and north of Cunny of the " +
 			       "Goose inn."
-		}
+		},
+		ofierSet: { label: "'Ofier: blinders, saddlebags, tunic, saber, crossbow'" }
 	},
 	signpost: {
 		abandonedTower: {

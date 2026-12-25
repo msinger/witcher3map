@@ -73,7 +73,7 @@ var cards = {
 	}, {
 		name:    "eredinTreacherous",
 		icon:    "hero",
-		sources: "v:runewright",
+		sources: "v:dulla",
 		hos:     true
 	}, {
 		name:    "fiend",
@@ -673,7 +673,7 @@ var cards = {
 	}, {
 		name:    "francescaHope",
 		icon:    "hero",
-		sources: "v:runewright",
+		sources: "v:dulla",
 		hos:     true
 	}, {
 		name:    "francescaPureblood",
@@ -1033,19 +1033,19 @@ var cards = {
 		id:      "card.neutral.darkness1",
 		name:    "darkness",
 		icon:    "ranged",
-		sources: ["v:runewright", "v:circusMerchant"],
+		sources: ["v:dulla", "v:circusMerchant"],
 		hos:     true
 	}, {
 		id:      "card.neutral.darkness2",
 		name:    "darkness",
 		icon:    "ranged",
-		sources: ["v:runewright", "v:circusMerchant"],
+		sources: ["v:dulla", "v:circusMerchant"],
 		hos:     true
 	}, {
 		id:      "card.neutral.darkness3",
 		name:    "darkness",
 		icon:    "ranged",
-		sources: ["v:runewright", "v:circusMerchant"],
+		sources: ["v:dulla", "v:circusMerchant"],
 		hos:     true
 	}, {
 		id:      "card.neutral.decoy1",
