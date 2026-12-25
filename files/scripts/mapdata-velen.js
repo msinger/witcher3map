@@ -6344,7 +6344,7 @@
 		rescueFrom:  "claywich_shopkeeper_pid"
 	}, {
 		coords:      [239.063,156.281],
-		sells:       ["armor", "crafting"],
+		sells:       ["armor", "runestones", "crafting"],
 		liberate:    true,
 		hos:         true
 	}, {
