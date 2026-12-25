@@ -5323,9 +5323,9 @@
 			coords: [[259.969,142.875], [264.906,139.719], [269.250,146.781], [264.375,150.031]]
 		}]
 	}, {
-		coords:      [254.766,158.344], // 1x-2x Drowned Dead (L18) (in ep1_poe_02)
+		coords:      [254.766,158.344], // 3x-5x Drowned Dead (L33) (in ep1_poe_02)
 		name:        "drowneddead",
-		level:       "#18",
+		level:       "#33",
 		hos:         true,
 		areas: [{
 			name: "monster.spawn",
