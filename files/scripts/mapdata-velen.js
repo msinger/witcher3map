@@ -4198,6 +4198,7 @@
 		coords:      [242.891,84.609], // 1x-2x Drowned Dead (L18) (in _gustfields/gf_poe_01)
 		name:        "drowneddead",
 		level:       "#18",
+		notDuring:   "mainquest.evil",
 		areas: [{
 			name: "monster.spawn",
 			coords: [[246.438,80.594], [244.125,90.969], [238.375,90.000], [240.531,80.656]]
@@ -5275,6 +5276,7 @@
 		name:        "boar",
 		level:       "#34",
 		hos:         true,
+		notDuring:   "sidequest.rose",
 		areas: [{
 			name: "monster.spawn",
 			coords: [[254.625,182.625], [261.063,181.625], [257.781,199.344], [254.188,198.594]]
