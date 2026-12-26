@@ -1289,12 +1289,14 @@
 		coords:      [153.563,163.469],
 		id:          "shaniGwent",
 		extraLabel:  "v:gwent.shani.label",
-		hos:         true
+		hos:         true,
+		after:       "mainquest.deadman",
+		notAfter:    "mainquest.whatsoever"
 	}, {
 		coords:      [155.875,164.781],
 		id:          "olgierdGwent",
 		extraLabel:  "v:gwent.olgierd.label",
-		notBefore:   "mainquest.evil",
+		after:       "mainquest.evil",
 		before:      "mainquest.marriage",
 		hos:         true
 	}, {
