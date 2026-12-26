@@ -7523,8 +7523,7 @@
 		entrances:   "wandering_cave_entry",
 		notBefore:   "mainquest.wandering"
 	}, {
-		coords:      [[214.531,193.344],
-		             [216.766,193.875],
+		coords:      [[216.766,193.875],
 		             [216.734,192.906]],
 		underground: true,
 		entrances:   "everec_crypt",
